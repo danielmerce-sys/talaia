@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:36:00.938017+00:00",
+ "generated": "2026-12-26T18:40:45.665875+00:00",
  "sections": {
   "front": [
    {
@@ -974,24 +974,6 @@
     ]
    },
    {
-    "title": "Detenido por hacerse pasar por policía en El Ejido y robar un móvil de alta gama a punta de cuchillo",
-    "summary": "El detenido, que ha ingresado en prisión, amenazó a la víctima con un arma blanca para robarle un móvil valorado en más de 1.000 euros.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/andalucia/almeria/detenido-por-hacerse-pasar-por-policia-ejido-robar-un-movil-alta-gama-punta-cuchillo_7077838_0.html",
-    "why": "Elegimos 20minutos porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T10:42:42+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/26/6b2f8bbfcb9910-80952641.jpeg",
-    "image_source": "20minutos",
-    "others": [
-     {
-      "source": "El Confidencial",
-      "title": "Detenido por hacerse pasar por policía en El Ejido y robar un iPhone a punta de cuchillo",
-      "link": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/detenido-falso-policia-robo-violencia-iphone-1tna-1tps_4494205/"
-     }
-    ]
-   },
-   {
     "title": "Samantha Vallejo-Nágera defiende el debut artístico de su hijo Roscón tras las críticas",
     "summary": "La exjueza de 'MasterChef' ha aprovechado su visita a '¡De viernes!' para responder a quienes cuestionan la exposición pública de su hijo",
     "source": "La Razón",
@@ -1204,6 +1186,18 @@
     "covered_by": 1,
     "date": "2026-12-26T12:51:17+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1522013962-RBxTRcFKla5n8ye8qRAWUzO-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": []
+   },
+   {
+    "title": "El edil del PSOE detenido por el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO",
+    "summary": "Los registros practicados el 14 de diciembre en el marco de la causa por el caso Forestalia han dejado un rastro documental que va mucho más allá de los expedientes ambientales. Entre los efectos intervenidos en el domicilio de Zaragoza del edil Alfonso Gómez Gámez —ex director general de Energía y Minas del Gobierno de Aragón y concejal en el consistorio zaragozano, ya fuera del grupo socialista…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T11:33:24+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/gomez-gamez-U20658988615gPI-RfnhG00ESXfOqXWNrZKbeBJ-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": []
    }
@@ -1503,6 +1497,29 @@
     ]
    },
    {
+    "title": "Al menos 20 muertos más en una segunda estampida por el reparto de alimentos en Nigeria",
+    "summary": "Al menos 20 personas han muerto --la mayoría mujeres-- en una nueva estampida ocurrida en Nigeria durante el reparto de comida, esta vez en Bauchi, después de que el viernes 19 personas más perdieran la vida en una avalancha humana en Calabar, en el sureste de Nigeria.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-menos-20-muertos-mas-segunda-estampida-reparto-alimentos-nigeria-20261226190130.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-26T18:01:30+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226190130_120.jpg",
+    "image_source": "Europa Press",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Al menos 20 muertos en Nigeria por una nueva estampida en un reparto navideño de alimentos",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717255/20-muertos-nigeria-nueva-estampida-reparto-navideno-alimentos.html"
+     },
+     {
+      "source": "Infobae",
+      "title": "Al menos 19 muertos y 12 heridos en Nigeria por una estampida en un reparto de alimentos",
+      "link": "https://www.infobae.com/america/mundo/2026/12/25/al-menos-19-muertos-y-12-heridos-en-nigeria-por-una-estampida-en-un-reparto-de-alimentos/"
+     }
+    ]
+   },
+   {
     "title": "Violencia en Bangladés tras el anuncio del regreso de la ex primera ministra derrocada",
     "summary": "Miles de partidarios de la ex primera ministra de Bangladés Sheikh Hasina protagonizaron el sábado violentas manifestaciones en Bangladés. Las protestas, que incluían ciudadanos armados con machetes, se dan a dos días del anunciado regreso al país de Hasina, quien lleva dos años de exilio en India y está condenada a muerte por crímenes de lesa humanidad.",
     "source": "RFI Español",
@@ -1594,24 +1611,6 @@
       "source": "BBC Mundo",
       "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
       "link": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "title": "Al menos 20 muertos más en una segunda estampida por el reparto de alimentos en Nigeria",
-    "summary": "Al menos 20 personas han muerto --la mayoría mujeres-- en una nueva estampida ocurrida en Nigeria durante el reparto de comida, esta vez en Bauchi, después de que el viernes 19 personas más perdieran la vida en una avalancha humana en Calabar, en el sureste de Nigeria.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-menos-20-muertos-mas-segunda-estampida-reparto-alimentos-nigeria-20261226190130.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T18:01:30+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226190130_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "Infobae",
-      "title": "Al menos 19 muertos y 12 heridos en Nigeria por una estampida en un reparto de alimentos",
-      "link": "https://www.infobae.com/america/mundo/2026/12/25/al-menos-19-muertos-y-12-heridos-en-nigeria-por-una-estampida-en-un-reparto-de-alimentos/"
      }
     ]
    },
@@ -1947,6 +1946,30 @@
     "also": []
    },
    {
+    "title": "Junts acusa Collboni de fer propaganda amb la teleassistència",
+    "summary": "Jordi Martí acusa l’alcalde de Barcelona, Jaume Collboni, d’utilitzar el servei municipal de teleassistència per enviar felicitacions nadalenques personalitzades amb la seva veu i estudia portar el cas a l’Autoritat Catalana de Protecció de Dades.",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-26/6145803-junts-acusa-collboni-fer-propaganda-amb-teleassistncia",
+    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-26T12:07:25+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8287519",
+    "image_source": "Catalunya Press",
+    "others": [
+     {
+      "source": "La Vanguardia Barcelona",
+      "title": "Junts acusa a Collboni de usar la teleasistencia para hacerse propaganda",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717200/junts-acusa-collboni-teleasistencia-hacerse-propaganda.html"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Jordi Martí (Junts) acusa a Collboni de hacer propaganda con la teleasistencia municipal mediante felicitaciones navideñas: \"Lo ha vuelto a hacer\"",
+      "link": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261226/jordi-marti-junts-acusa-collboni-hacer-propaganda-teleasistencia-municipal-mediante-felicitaciones-navidenas-vuelto/1003742823565_0.html"
+     }
+    ],
+    "also": []
+   },
+   {
     "title": "Més de 1.500 persones en el dinar solidari de Nadal de la Comunitat de Sant Egidi",
     "summary": "Aquest any, la celebració s'ha ampliat amb dos nous espais al barri de la Sagrada Família i al barri de la Mina, amb la participació de 500 voluntaris",
     "source": "3CatInfo",
@@ -1989,43 +2012,6 @@
     ],
     "also": [
      "https://www.aldia.cat/gent/noticia-restablertes-r14-r15-r16-r17-torredembarra-sant-vicenc-calders-tarragona-20261226154355.html"
-    ]
-   },
-   {
-    "title": "Casi 300 personas se lanzan al agua en la tradicional Copa Nadal de Barcelona",
-    "summary": "La prueba popular reúne a 277 participantes en el puerto de Barcelona, mientras que Guillem Pujol y Laura Rodríguez se imponen en la competición y amplían sus respectivos récords de victorias Te puede interesar: Colau, sobre el discurso del Rey: \"Mi enhorabuena a Spielberg por la dirección. El actor un poco forzado\"",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261225/personas-lanzan-agua-tradicional-copa-nadal-barcelona/1003742823461_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T16:35:48+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583772.jpg?p=w:1706/h:960&h=yRFmGB8l",
-    "image_source": "Metrópoli Abierta",
-    "others": [
-     {
-      "source": "El Nacional",
-      "title": "Guillem Pujol i Laura Rodríguez regnen de nou en una Copa Nadal amb més de 400 participants",
-      "link": "https://www.elnacional.cat/ca/esports/guillem-pujol-laura-rodriguez-regnen-nou-en-copa-nadal-mes-400-participants_1745181_102.html"
-     }
-    ],
-    "also": []
-   },
-   {
-    "title": "Junts acusa Collboni de fer propaganda amb la teleassistència",
-    "summary": "Jordi Martí acusa l’alcalde de Barcelona, Jaume Collboni, d’utilitzar el servei municipal de teleassistència per enviar felicitacions nadalenques personalitzades amb la seva veu i estudia portar el cas a l’Autoritat Catalana de Protecció de Dades.",
-    "source": "Catalunya Press",
-    "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-26/6145803-junts-acusa-collboni-fer-propaganda-amb-teleassistncia",
-    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T12:07:25+01:00",
-    "image": "https://www.catalunyapress.cat/images/showid/8287519",
-    "image_source": "Catalunya Press",
-    "others": [
-     {
-      "source": "La Vanguardia Barcelona",
-      "title": "Junts acusa a Collboni de usar la teleasistencia para hacerse propaganda",
-      "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717200/junts-acusa-collboni-teleasistencia-hacerse-propaganda.html"
-     }
     ]
    },
    {
@@ -2394,6 +2380,18 @@
     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2eda0d2106d.r_d.2913-2787-876.jpeg",
     "image_source": "La Vanguardia Barcelona",
     "others": []
+   },
+   {
+    "title": "La última noche de Diamond, el teckel de 17 años que salió de urgencias con paracetamol: el Colegio de Veterinarios archiva el caso pese a las dudas de su dueña",
+    "summary": "El Col·legi Oficial de Veterinaris de Barcelona (COVB) descarta mala praxis en la UAB, pero la dueña del perro mantiene las discrepancias en los informes y denuncia que ningún colegio veterinario aporte guías para mascotas ancianas",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261226/ultima-noche-diamond-teckel-anos-salio-urgencias-paracetamol-colegio-veterinarios-archiva-caso-pese-dudas-duena/1003742819278_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 1,
+    "date": "2026-12-26T06:00:00+01:00",
+    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/581305.png?p=w:1706/h:960&h=2_XulDFz",
+    "image_source": "Metrópoli Abierta",
+    "others": []
    }
   ],
   "maresme": [
@@ -2434,8 +2432,52 @@
     "others": []
    }
   ],
-  "mataro": [],
+  "mataro": [
+   {
+    "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
+    "summary": "El blanenc Guillem Pujol (CN Mataró) i la igualadina Laura Rodríguez (CN Barcelona) han revalidat la victòria en la tradicional 117a Copa Nadal que s’ha disputat avui al Port de Barcelona sobre un...",
+    "source": "El Punt Avui",
+    "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html",
+    "why": "Elegimos El Punt Avui porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-25T13:37:09+01:00",
+    "image": "https://www.elnacional.cat/uploads/s1/61/20/42/39/c2b9b3af93f3ba832049277e5d608631d9beda50w.jpeg",
+    "image_source": "El Nacional",
+    "others": [
+     {
+      "source": "El Nacional",
+      "title": "Guillem Pujol i Laura Rodríguez regnen de nou en una Copa Nadal amb més de 400 participants",
+      "link": "https://www.elnacional.cat/ca/esports/guillem-pujol-laura-rodriguez-regnen-nou-en-copa-nadal-mes-400-participants_1745181_102.html"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Casi 300 personas se lanzan al agua en la tradicional Copa Nadal de Barcelona",
+      "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261225/personas-lanzan-agua-tradicional-copa-nadal-barcelona/1003742823461_0.html"
+     }
+    ],
+    "also": []
+   }
+  ],
   "viles": [
+   {
+    "title": "Sant Vicenç de Montalt fija las nuevas tasas de residuos 2027",
+    "summary": "Sant Vicenç de Montalt fija las nuevas tasas de residuos 2027 boletinbien.com",
+    "source": "boletinbien.com",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVV2UXlYN0ZZQXRNMDBRd1ZPcHhTWmhHREFyd3RPTkJZSlFlLS0wQ0U5TGQwRGx1aVNvRGg4T1dJS1lmNmx0anY0emVBYWNVYWlUSDZob0RkSWd6Y1d6cXhrWFQ2SjdjdXdNTmdUS0ZVbGNTTktGUmR1SnB2SWRpbHE4TXdzbElkaXBLeHdR?oc=5",
+    "why": "Elegimos boletinbien.com porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-23T00:45:37+00:00",
+    "image": null,
+    "image_source": null,
+    "others": [
+     {
+      "source": "Ajuntament de Sant Vicenç de Montalt",
+      "title": "Les persones estrangeres residents a Sant Vicenç de Montalt ja poden fer els tràmits per votar a les eleccions municipals",
+      "link": "http://www.svmontalt.cat/document.php?id=24751"
+     }
+    ],
+    "also": []
+   },
    {
     "title": "Sant Vicenç donarà la benvinguda al 2027 amb revetlla i focs artificials",
     "summary": "",
@@ -2444,18 +2486,6 @@
     "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-20T00:00:00+01:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "Sant Vicenç de Montalt fija las nuevas tasas de residuos 2027",
-    "summary": "Sant Vicenç de Montalt fija las nuevas tasas de residuos 2027 boletinbien.com",
-    "source": "boletinbien.com",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVV2UXlYN0ZZQXRNMDBRd1ZPcHhTWmhHREFyd3RPTkJZSlFlLS0wQ0U5TGQwRGx1aVNvRGg4T1dJS1lmNmx0anY0emVBYWNVYWlUSDZob0RkSWd6Y1d6cXhrWFQ2SjdjdXdNTmdUS0ZVbGNTTktGUmR1SnB2SWRpbHE4TXdzbElkaXBLeHdR?oc=5",
-    "why": "Elegimos boletinbien.com porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-23T00:45:37+00:00",
     "image": null,
     "image_source": null,
     "others": []
@@ -2573,18 +2603,6 @@
     "others": []
    },
    {
-    "title": "Les persones estrangeres residents a Sant Vicenç de Montalt ja poden fer els tràmits per votar a les eleccions municipals",
-    "summary": "",
-    "source": "Ajuntament de Sant Vicenç de Montalt",
-    "link": "http://www.svmontalt.cat/document.php?id=24751",
-    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
-    "covered_by": 1,
-    "date": "2026-12-22T00:00:00+01:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
     "title": "Prepara el teu equip i apunta't al Làser Tag de la Festa Major!",
     "summary": "",
     "source": "Ajuntament de Sant Vicenç de Montalt",
@@ -2622,7 +2640,8 @@
     "name": "Europa Press"
    },
    {
-    "name": "El Confidencial"
+    "name": "El Confidencial",
+    "failed": true
    },
    {
     "name": "El Español"
@@ -2733,8 +2752,7 @@
     "name": "La Vanguardia Maresme"
    },
    {
-    "name": "marina360",
-    "failed": true
+    "name": "marina360"
    },
    {
     "name": "Google Noticias Maresme"
@@ -2770,8 +2788,7 @@
   ],
   "catalonia": [
    {
-    "name": "El Punt Avui",
-    "failed": true
+    "name": "El Punt Avui"
    },
    {
     "name": "Ara"
@@ -2806,7 +2823,6 @@
   ]
  },
  "errors": [
-  "marina360: <urlopen error timed out>",
-  "El Punt Avui: not well-formed (invalid token): line 17, column 88"
+  "El Confidencial: la fuente responde pero no publica noticias recientes"
  ]
 }
