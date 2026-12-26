@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:38:07.122190+00:00",
+ "generated": "2026-12-26T17:35:38.088154+00:00",
  "sections": {
   "front": [
    {
@@ -8,7 +8,7 @@
     "source": "ABC",
     "link": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Razón, El Debate aportan menos detalle.",
-    "covered_by": 14,
+    "covered_by": 15,
     "date": "2026-12-26T15:41:50+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/EuropaPress_4411542_imagen_chimenea_parque_etxebarria_bilbao-kmHC-U4010650972750pE-1200x840@diario_abc.jpg",
     "image_source": "ABC",
@@ -17,6 +17,11 @@
       "source": "elDiario.es",
       "title": "Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
       "link": "https://www.eldiario.es/euskadi/tres-ancianos-81-86-91-anos-heridos-apunalados-varon-38-parque-bilbao_1_13760065.html"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
+      "link": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html"
      },
      {
       "source": "laSexta",
@@ -29,19 +34,19 @@
       "link": "https://www.huffingtonpost.es/sociedad/tres-ancianos-apunalados-pleno-centro-bilbao-f202612.html"
      },
      {
-      "source": "El Mundo",
-      "title": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
-      "link": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "Detenido un hombre de 38 años tras apuñalar a tres ancianos en un parque en Bilbao",
-      "link": "https://theobjective.com/sociedad/suceso/2026-12-26/arrestado-hombre-apunalar-bilbao/"
+      "source": "Libertad Digital",
+      "title": "Detenido por apuñalar a tres ancianos en un parque de Bilbao a plena luz del día",
+      "link": "https://www.libertaddigital.com/sucesos/2026-12-26/detenido-por-apunalar-a-tres-ancianos-en-un-parque-de-bilbao-a-plena-luz-del-dia-7509899/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      },
      {
       "source": "Cadena SER",
       "title": "Tres ancianos de 91, 86 y 81 años, heridos tras ser apuñalados en el parque Etxebarria de Bilbao",
       "link": "https://cadenaser.com/euskadi/2026/12/26/tres-ancianos-de-91-86-y-81-anos-heridos-tras-ser-apunalados-en-el-parque-etxebarria-de-bilbao-radio-bilbao/"
+     },
+     {
+      "source": "The Objective",
+      "title": "Detenido un hombre de 38 años tras apuñalar a tres ancianos en un parque en Bilbao",
+      "link": "https://theobjective.com/sociedad/suceso/2026-12-26/arrestado-hombre-apunalar-bilbao/"
      },
      {
       "source": "El País",
@@ -52,6 +57,11 @@
       "source": "El Independiente",
       "title": "Detenido un hombre de 39 años por apuñalar a tres ancianos en Bilbao",
       "link": "https://www.elindependiente.com/sociedad/2026/12/26/detenido-un-hombre-de-39-anos-por-apunalar-a-tres-ancianos-en-bilbao/"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Un hombre apuñala a tres ancianos en un parque de Bilbao",
+      "link": "https://www.antena3.com/noticias/sociedad/hombre-apunala-tres-personas-parque-bilbao_202612266b2fbe82a7447d0a78ca657c.html"
      },
      {
       "source": "20minutos",
@@ -65,75 +75,53 @@
      },
      {
       "source": "El Debate",
-      "title": "Tres ancianos, uno de ellos en estado grave, heridos en un ataque con arma blanca en Bilbao",
+      "title": "Un hombre de origen africano apuñala a tres ancianos en Bilbao, uno de ellos grave",
       "link": "https://www.eldebate.com/sociedad/20261226/tres-ancianos-ellos-estado-grave-heridos-ataque-arma-blanca-bilbao_495486.html"
      },
      {
       "source": "Euronews",
       "title": "Detenido un hombre de 38 años por apuñalar a 3 personas en un parque de Bilbao en España",
       "link": "https://es.euronews.com/2026/12/26/detenido-un-hombre-de-38-anos-por-apunalar-a-3-personas-en-un-parque-de-bilbao-en-espana"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Un hombre apuñala a tres personas en un parque de Bilbao",
-      "link": "https://www.antena3.com/noticias/sociedad/hombre-apunala-tres-personas-parque-bilbao_202612266b2fbe82a7447d0a78ca657c.html"
      }
     ],
-    "also": [
-     "https://cadenaser.com/euskadi/2026/12/26/un-detenido-tras-apunalar-a-tres-personas-en-el-parque-etxebarria-de-bilbao-radio-bilbao/"
-    ],
+    "also": [],
     "section": "national"
    },
    {
-    "title": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
-    "summary": "El objeto volador derribado el pasado 23 de diciembre en el centro de Finlandia era \"probablemente\" un misil de crucero ruso que transportaba explosivos, declaró este 25 el presidente finlandés, quien añadió que, por el momento, nada indicaba que se tratara de un acto deliberado dirigido contra el país nórdico.",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 12,
-    "date": "2026-12-25T20:45:31+00:00",
-    "image": "https://s.france24.com/media/display/157a36be-00a0-11f2-a7ab-b345180e84f4/w:1024/p:16x9/ES-20261225-140853-141043-CS.jpg",
-    "image_source": "France 24",
+    "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+    "summary": "El avión ruso, según precisó Kosiniak-Kamysz, volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, lo que no impidió la intervención de los cazas polacos que despegaron de la base militar de Malbork, en el norte de Polonia Finlandia recibe el respaldo de la UE y la OTAN tras señalar como “probable” misil ruso el objeto derribado esta semana Una pareja de…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 9,
+    "date": "2026-12-26T17:28:19+00:00",
+    "image": "https://static.eldiario.es/clip/45dd40f1-859d-4e16-8258-fbe5de9d7f7c_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
     "others": [
      {
-      "source": "ABC",
-      "title": "Máxima alerta en Finlandia tras la entrada de un misil ruso en su espacio aéreo",
-      "link": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
+      "source": "El Confidencial",
+      "title": "Dos cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+      "link": "https://www.elconfidencial.com/mundo/europa/2026-12-26/polonia-intercepta-avion-ruso-baltico-1tna-1tps_4494311/"
      },
      {
       "source": "Infobae",
-      "title": "Finlandia identificó que el objeto derribado en su territorio como un posible misil de crucero ruso Kh-101",
-      "link": "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/"
+      "title": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/cazas-polacos-interceptaron-un-avion-militar-ruso-en-aguas-internacionales-del-baltico/"
      },
      {
-      "source": "Euronews",
-      "title": "El presidente de Finlandia, Stubb: \"El objeto derribado el miércoles probablemente era un misil ruso\"",
-      "link": "https://es.euronews.com/2026/12/25/finlandia-afirma-que-el-objeto-que-ha-abatido-era-probablemente-un-misil-ruso"
+      "source": "La Vanguardia",
+      "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html"
      },
      {
-      "source": "El País",
-      "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-      "link": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
+      "source": "20minutos",
+      "title": "Polonia intercepta un avión militar ruso sobre aguas internacionales del mar Báltico",
+      "link": "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html"
      },
      {
       "source": "Libertad Digital",
-      "title": "Finlandia derriba un misil de crucero Kh-101 ruso cargado de explosivos y convoca al embajador",
-      "link": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "El Gobierno de Finlandia convoca al embajador ruso tras interceptar un \"probable\" misil en su espacio aéreo",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-25/finlandia-misil-crucero-ruso-espacio-aereo-1tps_4493987/"
-     },
-     {
-      "source": "La Razón",
-      "title": "Helsinki vuelve a convocar al embajador ruso por la violación del espacio aéreo finlandés",
-      "link": "https://www.larazon.es/internacional/helsinki-vuelve-convocar-embajador-ruso-violacion-espacio-aereo-finlandes_202612266b2fccfeca3ee244ee0c06a7.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles era un misil con explosivos",
-      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
+      "title": "Finlandia llama de nuevo al embajador ruso por la presunta violación de su espacio aéreo por un avión militar",
+      "link": "https://www.libertaddigital.com/internacional/europa/2026-12-26/finlandia-convoca-de-nuevo-al-embajador-ruso-por-la-entrada-de-un-avion-militar-en-su-espacio-aereo-7509891/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      },
      {
       "source": "Antena 3",
@@ -141,9 +129,9 @@
       "link": "https://www.antena3.com/noticias/mundo/finlandia-investiga-presunta-violacion-espacio-aereo-avion-militar-ruso_202612266b2f9d1aa7447d0a78ca57c2.html"
      },
      {
-      "source": "La Vanguardia",
-      "title": "Finlandia sospecha que un avión militar ruso violó su espacio aéreo el viernes",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717110/finlandia-sospecha-avion-militar-ruso-espacio-aereo.html"
+      "source": "El Mundo",
+      "title": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html"
      },
      {
       "source": "El Debate",
@@ -152,82 +140,7 @@
      }
     ],
     "also": [
-     "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
-     "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-     "https://www.infobae.com/america/mundo/2026/12/26/finlandia-denuncio-una-nueva-incursion-de-un-avion-militar-ruso-horas-despues-de-confirmar-el-derribo-de-un-misil/",
-     "https://es.euronews.com/2026/12/26/finlandia-detecta-una-nueva-presunta-incursion-aerea-rusa-tras-el-derribo-de-un-misil"
-    ],
-    "section": "international"
-   },
-   {
-    "title": "Los pasajeros de un crucero graban un buque de guerra de EEUU frente a Cuba en plena amenaza de ataque de Donald Trump",
-    "summary": "Reuters verifica las imágenes, tomadas en Nochebuena a 12 kilómetros de la costa. El Mando Sur habla de ejercicios de entrenamiento y La Habana avisa de que un ataque sería \"un verdadero infierno\"",
-    "source": "El Confidencial",
-    "link": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
-    "why": "Elegimos El Confidencial porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 12,
-    "date": "2026-12-26T08:48:00+01:00",
-    "image": "https://images.ecestaticos.com/xnt0nMFfa9ZwuhrpHNxvN993wow=/0x0:2272x1279/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd73%2Fc2f%2F891%2Fd73c2f891bb217c2c088725ac67c7e39.jpg",
-    "image_source": "El Confidencial",
-    "others": [
-     {
-      "source": "France 24",
-      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
-     },
-     {
-      "source": "El País",
-      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
-     },
-     {
-      "source": "Libertad Digital",
-      "title": "Avistan un buque de guerra de Estados Unidos cerca de Cuba",
-      "link": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-26/avistan-un-buque-de-guerra-de-estados-unidos-cerca-de-cuba-7509804/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Avistan un buque de guerra estadounidense a 12 kilómetros de las costas de Cuba ante el temor de un posible ataque militar",
-      "link": "https://www.antena3.com/noticias/mundo/avistan-buque-guerra-estadounidense-12-kilometros-costas-cuba-temor-posible-ataque-militar_202612266b2f93abe379b114e4e4a477.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Los pasajeros de un crucero captan un buque de guerra de EEUU frente a las costas de Cuba",
-      "link": "https://www.20minutos.es/internacional/los-pasajeros-un-crucero-captan-un-buque-guerra-eeuu-frente-las-costas-cuba_7077830_0.html"
-     },
-     {
-      "source": "El Debate",
-      "title": "Los pasajeros de un crucero graban un buque de guerra de Estados Unidos frente a la costa de Cuba",
-      "link": "https://www.eldebate.com/internacional/20261226/pasajeros-crucero-graban-buque-guerra-estados-unidos-frente-costa-cuba_495382.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "EEUU eleva la presión sobre Cuba con un buque de guerra frente a sus costas",
-      "link": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/"
-     },
-     {
-      "source": "ABC",
-      "title": "Trump redobla la presión sobre Cuba con un buque de guerra a apenas 12 km de la isla",
-      "link": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
-     },
-     {
-      "source": "Europa Press",
-      "title": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
-      "link": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html"
-     }
-    ],
-    "also": [
-     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington"
+     "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     ],
     "section": "international"
    },
@@ -289,6 +202,61 @@
     "section": "international"
    },
    {
+    "title": "Los pasajeros de un crucero graban un buque de guerra de EEUU frente a Cuba en plena amenaza de ataque de Donald Trump",
+    "summary": "Reuters verifica las imágenes, tomadas en Nochebuena a 12 kilómetros de la costa. El Mando Sur habla de ejercicios de entrenamiento y La Habana avisa de que un ataque sería \"un verdadero infierno\"",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
+    "why": "Elegimos El Confidencial porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 9,
+    "date": "2026-12-26T08:48:00+01:00",
+    "image": "https://images.ecestaticos.com/xnt0nMFfa9ZwuhrpHNxvN993wow=/0x0:2272x1279/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd73%2Fc2f%2F891%2Fd73c2f891bb217c2c088725ac67c7e39.jpg",
+    "image_source": "El Confidencial",
+    "others": [
+     {
+      "source": "France 24",
+      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
+     },
+     {
+      "source": "El País",
+      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Avistan un buque de guerra de Estados Unidos cerca de Cuba",
+      "link": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-26/avistan-un-buque-de-guerra-de-estados-unidos-cerca-de-cuba-7509804/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Avistan un buque de guerra estadounidense a 12 kilómetros de las costas de Cuba ante el temor de un posible ataque militar",
+      "link": "https://www.antena3.com/noticias/mundo/avistan-buque-guerra-estadounidense-12-kilometros-costas-cuba-temor-posible-ataque-militar_202612266b2f93abe379b114e4e4a477.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "Los pasajeros de un crucero graban un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "link": "https://www.eldebate.com/internacional/20261226/pasajeros-crucero-graban-buque-guerra-estados-unidos-frente-costa-cuba_495382.html"
+     },
+     {
+      "source": "ABC",
+      "title": "Trump redobla la presión sobre Cuba con un buque de guerra a apenas 12 km de la isla",
+      "link": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
+     }
+    ],
+    "also": [],
+    "section": "international"
+   },
+   {
     "title": "El mensaje del Rey alcanza el 66,1% de cuota y reúne a más de 5,5 millones de espectadores",
     "summary": "El decimotercer mensaje navideño de Felipe VI fue seguido por una audiencia media de 5.539.000 espectadores y logró una cuota de pantalla del 66,1% en el […]",
     "source": "The Objective",
@@ -336,6 +304,59 @@
      }
     ],
     "section": "national"
+   },
+   {
+    "title": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
+    "summary": "El objeto volador derribado el pasado 23 de diciembre en el centro de Finlandia era \"probablemente\" un misil de crucero ruso que transportaba explosivos, declaró este 25 el presidente finlandés, quien añadió que, por el momento, nada indicaba que se tratara de un acto deliberado dirigido contra el país nórdico.",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 8,
+    "date": "2026-12-25T20:45:31+00:00",
+    "image": "https://s.france24.com/media/display/157a36be-00a0-11f2-a7ab-b345180e84f4/w:1024/p:16x9/ES-20261225-140853-141043-CS.jpg",
+    "image_source": "France 24",
+    "others": [
+     {
+      "source": "ABC",
+      "title": "Máxima alerta en Finlandia tras la entrada de un misil ruso en su espacio aéreo",
+      "link": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
+     },
+     {
+      "source": "Euronews",
+      "title": "El presidente de Finlandia, Stubb: \"El objeto derribado el miércoles probablemente era un misil ruso\"",
+      "link": "https://es.euronews.com/2026/12/25/finlandia-afirma-que-el-objeto-que-ha-abatido-era-probablemente-un-misil-ruso"
+     },
+     {
+      "source": "El País",
+      "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+      "link": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Finlandia derriba un misil de crucero Kh-101 ruso cargado de explosivos y convoca al embajador",
+      "link": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "La Razón",
+      "title": "Helsinki vuelve a convocar al embajador ruso por la violación del espacio aéreo finlandés",
+      "link": "https://www.larazon.es/internacional/helsinki-vuelve-convocar-embajador-ruso-violacion-espacio-aereo-finlandes_202612266b2fccfeca3ee244ee0c06a7.html"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles era un misil con explosivos",
+      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
+     },
+     {
+      "source": "Infobae",
+      "title": "Finlandia denunció una nueva incursión de un avión militar ruso horas después de confirmar el derribo de un misil",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/finlandia-denuncio-una-nueva-incursion-de-un-avion-militar-ruso-horas-despues-de-confirmar-el-derribo-de-un-misil/"
+     }
+    ],
+    "also": [
+     "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
+     "https://es.euronews.com/2026/12/26/finlandia-detecta-una-nueva-presunta-incursion-aerea-rusa-tras-el-derribo-de-un-misil"
+    ],
+    "section": "international"
    },
    {
     "title": "S’amplien un any els ajuts a les comunitats de propietaris per prohibir els pisos turístics",
@@ -388,49 +409,48 @@
     "section": "barcelona"
    },
    {
-    "title": "Ascienden a 14 los muertos tras un incendio en una residencia de mayores en el sur de Brasil",
-    "summary": "Al menos 14 personas han muerto y otras siete han resultado heridas este viernes a causa de un incendio declarado en una residencia de personas mayores en la localidad de Porto Belo, en el estado de Santa Catarina, en el sur de Brasil, según han informado las autoridades locales.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-menos-13-muertos-ocho-heridos-incendio-residencia-ancianos-sur-brasil-20261226035601.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca",
+    "summary": "El accidente ocurrió poco antes de las 18:00 horas del día de Navidad cuando el niño se precipitó a la piscina, según ha informado la Guardia Civil Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/baleares/2026/12/26/6b2fa21dfdddffd20b8b4581.html",
+    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio. Antena 3, El Debate aportan menos detalle.",
     "covered_by": 7,
-    "date": "2026-12-26T02:56:01+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226035601_120.jpg",
-    "image_source": "Europa Press",
+    "date": "2026-12-26T12:16:47+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982835733950.jpg",
+    "image_source": "El Mundo",
     "others": [
      {
-      "source": "Antena 3",
-      "title": "VÍDEO: Al menos 14 muertos y varios heridos en el incendio en una residencia de mayores en Brasil",
-      "link": "https://www.antena3.com/noticias/mundo/menos-14-muertos-varios-heridos-incendio-residencia-mayores-brasil_202612266b2fc7f1182d56027db8f936.html"
-     },
-     {
-      "source": "El Español",
-      "title": "Un incendio en una residencia de mayores del sur de Brasil causa al menos catorce muertos y siete heridos",
-      "link": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Al menos 14 muertos y ocho heridos en el incendio de una residencia de ancianos en el sur de Brasil",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f8f75e9cf4a4e218b45a5.html"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "Al menos 13 muertos y ocho heridos tras un incendio en una residencia de ancianos en el sur de Brasil",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/"
-     },
-     {
-      "source": "La Razón",
-      "title": "Tragedia en Brasil: catorce muertos en el incendio en una residencia de ancianos",
-      "link": "https://www.larazon.es/internacional/tragedia-brasil-catorce-muertos-incendio-residencia-ancianos_202612266b2fdfc4ca3ee244ee0c0de0.html"
-     },
-     {
       "source": "La Vanguardia",
-      "title": "Catorce muertos en el incendio en una residencia de ancianos en Brasil",
-      "link": "https://www.lavanguardia.com/sucesos/20261226/11717194/catorce-muertos-incendio-residencia-ancianos-brasil.html"
+      "title": "Muere ahogado un niño de 4 años en la piscina de una finca de Son Carrió (Mallorca)",
+      "link": "https://www.lavanguardia.com/sucesos/20261226/11717183/muere-ahogado-nino-4-anos-piscina-finca-son-carrio-mallorca.html"
+     },
+     {
+      "source": "El País",
+      "title": "Muere ahogado un niño de cuatro años en la piscina de una finca de Son Carrió (Mallorca)",
+      "link": "https://elpais.com/espana/2026-12-26/muere-ahogado-un-nino-de-cuatro-anos-en-la-piscina-de-una-finca-de-son-carrio-mallorca.html"
+     },
+     {
+      "source": "HuffPost",
+      "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+      "link": "https://www.huffingtonpost.es/sociedad/muerenano-caer-piscina-medina-sidonia-cadiz-f202612.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Muere un niño de cuatro años tras caer a una piscina en Mallorca",
+      "link": "https://www.antena3.com/noticias/sociedad/muere-nino-cuatro-anos-caer-piscina-mallorca_202612266b2fe08fe379b114e4e4c1d4.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Mallorca",
+      "link": "https://www.20minutos.es/baleares/muere-ahogado-un-nino-cuatro-anos-tras-caer-una-piscina-una-casa-mallorca_7077868_0.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "Muere ahogado un niño de cuatro años en una piscina de Mallorca el día de Navidad",
+      "link": "https://www.eldebate.com/espana/baleares/20261226/muere-ahogado-nino-cuatro-anos-piscina-mallorca-dia-navidad_495525.html"
      }
     ],
-    "also": [],
-    "section": "international"
+    "section": "national"
    },
    {
     "title": "Barcelona bat el rècord de temperatura màxima de desembre amb 22,6 °C durant la nit de Nadal",
@@ -478,109 +498,70 @@
     "section": "barcelona"
    },
    {
-    "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza",
-    "summary": "El Papa León XIV ha llamado al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza, a lo que ha instado durante su mensaje navideño y bendición 'Urbi et Orbi' realizada este viernes, 25 de diciembre, Día de Navidad.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "J. K. Rowling ve el estreno de la serie 'Harry Potter' en HBO con su familia y saca un veredicto claro",
+    "summary": "Navidad es tiempo de celebración, pero también de descanso para los afortunados que tienen vacaciones. En estos días de comidas y cenas copiosas, las grandes plataformas audiovisuales estrenan contenidos para toda la familia en un intento por conquistar los televisores y demás dispositivos caseros. HBO ha hecho lo propio con el estreno de Harry Potter , la nueva serie que recrea la saga literaria…",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/virales/j-k-rowling-ve-estreno-serie-harry-potter-hbo-familia-saca-veredicto-claro-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 6,
-    "date": "2026-12-25T11:48:26+00:00",
-    "image": "https://static.eldiario.es/clip/f02ba3c0-e445-4566-913a-352abefc244b_16-9-discover-aspect-ratio_default_0_x840y327.jpg",
-    "image_source": "elDiario.es",
+    "date": "2026-12-26T10:10:35+01:00",
+    "image": "https://cadenaser.com/resizer/v2/ZJEHBGAJSFKDPIGQ67UNULKZYI.jpg?auth=24ebe6ab79f224355133771997ff6324294e41002b7d1d6478a5581a121ce18e&width=770&height=450&smart=true",
+    "image_source": "Cadena SER",
     "others": [
      {
-      "source": "elDiario.es",
-      "title": "El Papa felicita la Navidad clamando contra “la oscuridad y el frío” de los niños de Ucrania y Gaza",
-      "link": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html"
+      "source": "Cadena SER",
+      "title": "J.K. Rowling revela lo que opina su familia sobre la nueva serie de Harry Potter",
+      "link": "https://cadenaser.com/nacional/2026/12/26/jk-rowling-revela-lo-que-opina-su-familia-sobre-la-nueva-serie-de-harry-potter-cadena-ser/"
      },
      {
-      "source": "El Confidencial",
-      "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como la guerra en Gaza",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-25/papa-leon-xiv-guerras-ucrania-1tps_4494000/"
+      "source": "La Vanguardia",
+      "title": "“Esta vez lo hemos hecho bien”: J.K. Rowling tira de ironía ante el nuevo Harry Potter",
+      "link": "https://www.lavanguardia.com/gente/20261226/11717164/vez-hemos-hecho-j-k-rowling-tira-ironia-nuevo-harry-potter.html"
      },
      {
-      "source": "France 24",
-      "title": "Papa pide por la paz en Ucrania, Gaza y Sudán en su discurso de Navidad",
-      "link": "https://www.france24.com/es/video/20261225-papa-pide-por-la-paz-en-ucrania-gaza-y-sud%C3%A1n-en-su-discurso-de-navidad"
+      "source": "El Independiente",
+      "title": "El dardo de J. K. Rowling a las películas de Harry Potter en plena apoteosis de la serie de HBO: \"Esta vez lo hemos hecho bien\"",
+      "link": "https://www.elindependiente.com/tendencias/2026/12/26/el-dardo-de-j-k-rowling-a-las-peliculas-de-harry-potter-en-plena-apoteosis-de-la-serie-de-hbo-esta-vez-lo-hemos-hecho-bien/"
      },
      {
-      "source": "Euronews",
-      "title": "El Papa León XIV reza por Gaza, Sudán y Ucrania en su bendición navideña",
-      "link": "https://es.euronews.com/2026/12/25/el-papa-leon-xiv-reza-por-gaza-sudan-y-ucrania-en-su-bendicion-navidena"
+      "source": "Libertad Digital",
+      "title": "J.K. Rowling defiende a Paapa Essiedu como Snape en Harry Potter: \"La cantidad de melanina en la piel es irrelevante\"",
+      "link": "https://www.libertaddigital.com/cultura/series/2026-12-26/j-k-rowling-defiende-a-paapa-essiedu-como-snape-en-harry-potter-la-cantidad-de-melanina-en-la-piel-es-irrelevante-7509838/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      },
      {
-      "source": "El Mundo",
-      "title": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
-      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html"
+      "source": "20minutos",
+      "title": "J. K. Rowling defiende a Paapa Essiedu como Severus Snape en la nueva serie de 'Harry Potter'",
+      "link": "https://www.20minutos.es/cinemania/noticias/j-k-rowling-defiende-paapa-essiedu-como-severus-snape-nueva-serie-harry-potter_7077864_0.html"
      }
     ],
     "also": [],
     "section": "national"
    },
    {
-    "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca",
-    "summary": "El accidente ocurrió poco antes de las 18:00 horas del día de Navidad cuando el niño se precipitó a la piscina, según ha informado la Guardia Civil Leer",
-    "source": "El Mundo",
-    "link": "https://www.elmundo.es/baleares/2026/12/26/6b2fa21dfdddffd20b8b4581.html",
-    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio. Antena 3 aporta menos detalle.",
-    "covered_by": 6,
-    "date": "2026-12-26T12:16:47+01:00",
-    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982835733950.jpg",
-    "image_source": "El Mundo",
+    "title": "Lanzarote alerta del riesgo de un barco varado con 1.500 litros de combustible: \"Habría que declarar la emergencia\"",
+    "summary": "Salvamento Marítimo y Capitanía Marítima coordinan las actuaciones para desencallar el barco. Más información: Abraham Riveiro, el 'Steve Jobs' gallego premiado por crear el software que evita los atascos en el mar: \"Faltaba coordinación\"",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/espana/20261226/barco-encallado-lanzarote-litros-combustible-declarar-emergencia-contaminacion/1003744507829_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-26T14:56:07+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432721.avif?p=w:1706/h:960&h=TEfcvLz_",
+    "image_source": "El Español",
     "others": [
      {
-      "source": "La Vanguardia",
-      "title": "Muere ahogado un niño de 4 años en la piscina de una finca de Son Carrió (Mallorca)",
-      "link": "https://www.lavanguardia.com/sucesos/20261226/11717183/muere-ahogado-nino-4-anos-piscina-finca-son-carrio-mallorca.html"
+      "source": "The Objective",
+      "title": "Lanzarote activará la prealerta tras encallar un barco con 1.500 litros de combustible",
+      "link": "https://theobjective.com/espana/2026-12-26/lanzarote-prealerta-combustible-barco/"
      },
      {
-      "source": "El País",
-      "title": "Muere ahogado un niño de cuatro años en la piscina de una finca de Son Carrió (Mallorca)",
-      "link": "https://elpais.com/espana/2026-12-26/muere-ahogado-un-nino-de-cuatro-anos-en-la-piscina-de-una-finca-de-son-carrio-mallorca.html"
-     },
-     {
-      "source": "HuffPost",
-      "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
-      "link": "https://www.huffingtonpost.es/sociedad/muerenano-caer-piscina-medina-sidonia-cadiz-f202612.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Muere un niño de cuatro años tras caer a una piscina en Mallorca",
-      "link": "https://www.antena3.com/noticias/sociedad/muere-nino-cuatro-anos-caer-piscina-mallorca_202612266b2fe08fe379b114e4e4c1d4.html"
+      "source": "El Mundo",
+      "title": "Lanzarote declarará la prealerta por contaminación marítima tras encallar un barco con 1.500 litros de combustible",
+      "link": "https://www.elmundo.es/espana/2026/12/26/6b2fd71be9cf4a6e398b4575.html"
      },
      {
       "source": "20minutos",
-      "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Mallorca",
-      "link": "https://www.20minutos.es/baleares/muere-ahogado-un-nino-cuatro-anos-tras-caer-una-piscina-una-casa-mallorca_7077868_0.html"
-     }
-    ],
-    "section": "national"
-   },
-   {
-    "title": "LeBron James y Bronny James, padre e hijo que hacen historia en la NBA",
-    "summary": "En una rivalidad nunca vista en la competición, la estrella estadounidense participa en el triunfo de los Philadelphia 76ers (104-126) frente a Los Lakers de su descendiente",
-    "source": "El País",
-    "link": "https://elpais.com/deportes/baloncesto/2026-12-26/lebron-james-y-bronny-james-padre-e-hijo-que-hacen-historia-en-la-nba.html",
-    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-26T15:39:58+00:00",
-    "image": "https://imagenes.elpais.com/resizer/v2/G4R4U3O2UBJSJJENO4S3CT2D3Y.jpg?auth=7cc0a8ee114d72fea5a505ff84b580cc3531cae75f08c6ad077420097217b14a",
-    "image_source": "El País",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "LeBron contra LeBron, un duelo de padre e hijo para la historia de la NBA",
-      "link": "https://www.elmundo.es/deportes/baloncesto/nba/2026/12/26/6b2fbc0dfdddff9e4e8b4573.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "LeBron James vuelve a Los Ángeles por Navidad y se enfrenta a su hijo",
-      "link": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261226/11717111/lebron-james-vuelve-angeles-navidad-jugar-hijo.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "LeBron y Bronny James hacen historia en la NBA con el primer duelo entre padre e hijo",
-      "link": "https://theobjective.com/deportes/2026-12-26/lebron-bronny-james-historia-nba/"
+      "title": "Lanzarote activará la prealerta por contaminación marina tras encallar un barco con 1.500 litros de combustible",
+      "link": "https://www.20minutos.es/canarias/lanzarote-activara-prealerta-por-contaminacion-marina-tras-encallar-un-barco-con-1-500-litros-combustible_7077922_0.html"
      }
     ],
     "section": "national"
@@ -618,48 +599,53 @@
   ],
   "national": [
    {
-    "title": "Lanzarote alerta del riesgo de un barco varado con 1.500 litros de combustible: \"Habría que declarar la emergencia\"",
-    "summary": "Salvamento Marítimo y Capitanía Marítima coordinan las actuaciones para desencallar el barco. Más información: Abraham Riveiro, el 'Steve Jobs' gallego premiado por crear el software que evita los atascos en el mar: \"Faltaba coordinación\"",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/espana/20261226/barco-encallado-lanzarote-litros-combustible-declarar-emergencia-contaminacion/1003744507829_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-26T14:56:07+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432721.avif?p=w:1706/h:960&h=TEfcvLz_",
-    "image_source": "El Español",
+    "title": "LeBron James y Bronny James, padre e hijo que hacen historia en la NBA",
+    "summary": "En una rivalidad nunca vista en la competición, la estrella estadounidense participa en el triunfo de los Philadelphia 76ers (104-126) frente a Los Lakers de su descendiente",
+    "source": "El País",
+    "link": "https://elpais.com/deportes/baloncesto/2026-12-26/lebron-james-y-bronny-james-padre-e-hijo-que-hacen-historia-en-la-nba.html",
+    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-26T15:39:58+00:00",
+    "image": "https://imagenes.elpais.com/resizer/v2/G4R4U3O2UBJSJJENO4S3CT2D3Y.jpg?auth=7cc0a8ee114d72fea5a505ff84b580cc3531cae75f08c6ad077420097217b14a",
+    "image_source": "El País",
     "others": [
      {
       "source": "El Mundo",
-      "title": "Lanzarote declarará la prealerta por contaminación marítima tras encallar un barco con 1.500 litros de combustible",
-      "link": "https://www.elmundo.es/espana/2026/12/26/6b2fd71be9cf4a6e398b4575.html"
+      "title": "LeBron contra LeBron, un duelo de padre e hijo para la historia de la NBA",
+      "link": "https://www.elmundo.es/deportes/baloncesto/nba/2026/12/26/6b2fbc0dfdddff9e4e8b4573.html"
      },
      {
-      "source": "20minutos",
-      "title": "Lanzarote activará la prealerta por contaminación marina tras encallar un barco con 1.500 litros de combustible",
-      "link": "https://www.20minutos.es/canarias/lanzarote-activara-prealerta-por-contaminacion-marina-tras-encallar-un-barco-con-1-500-litros-combustible_7077922_0.html"
+      "source": "La Vanguardia",
+      "title": "LeBron James vuelve a Los Ángeles por Navidad y se enfrenta a su hijo",
+      "link": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261226/11717111/lebron-james-vuelve-angeles-navidad-jugar-hijo.html"
+     },
+     {
+      "source": "The Objective",
+      "title": "LeBron y Bronny James hacen historia en la NBA con el primer duelo entre padre e hijo",
+      "link": "https://theobjective.com/deportes/2026-12-26/lebron-bronny-james-historia-nba/"
      }
     ]
    },
    {
-    "title": "Óscar Freire recurre el auto de prisión: la defensa pide su libertad con medidas de control mientras la acusación se opone",
-    "summary": "Su arraigo cántabro y la ausencia de antecedentes graves sustentan la petición, mientras otro abogado alegará riesgo de reincidencia y de huida. Más información: El exciclista Óscar Freire seguirá en prisión provisional y su caso se tramitará por la vía del jurado popular",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/deportes/ciclismo/20261226/oscar-freire-recurre-auto-prision-defensa-pide-libertad-medidas-control-acusacion-opone/1003744507766_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo.",
+    "title": "La línea 6 cierra hasta el 4 de enero entre Ciudad Universitaria y Plaza Elíptica",
+    "summary": "Nuevo corte en la línea 6 para preparar la llegada de los trenes sin conductor . Desde este sábado hasta el 4 de enero, los usuarios de Metro de Madrid no podrán hacer uso de a Circular entre las estaciones de Ciudad Universitaria y Plaza Elíptica durante estos nueve días para continuar con las pruebas y terminar el proceso de instalación de las puertas de andén que permitirán la apertura de la…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/madrid/linea-cierra-enero-ciudad-universitaria-plaza-eliptica-20261226171522-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-26T12:51:31+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432686.jpg?p=c:1809:1020:nowe:0:149/w:1706/h:960&h=aoTnvUsW",
-    "image_source": "El Español",
+    "date": "2026-12-26T17:17:25+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1495454786-RxeZM24il1BwNgpve2VhM5J-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
     "others": [
      {
-      "source": "Antena 3",
-      "title": "Óscar Freire cumple una semana en prisión a la espera de una nueva vista judicial el 13 de enero",
-      "link": "https://www.antena3.com/noticias/deportes/ciclismo/oscar-freire-cumple-semana-prision-espera-nueva-vista-judicial-13-enero_202612256b2e4f21ca3ee244ee0b7c03.html"
+      "source": "Libertad Digital",
+      "title": "Cierra parte de la Línea 6 de Metro hasta el 4 de enero por las pruebas del tren automático",
+      "link": "https://www.libertaddigital.com/madrid/2026-12-26/cierra-parte-de-la-linea-6-de-metro-hasta-el-4-de-enero-por-las-pruebas-del-tren-automatico-7509898/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      },
      {
       "source": "La Vanguardia",
-      "title": "La defensa de Óscar Freire recurre el auto de prisión",
-      "link": "https://www.lavanguardia.com/deportes/20261226/11717143/defensa-oscar-freire-recurre-auto-prision.html"
+      "title": "El metro de Madrid cierra parte de la Línea 6 hasta el 4 de enero",
+      "link": "https://www.lavanguardia.com/local/madrid/20261226/11717067/cierra-linea-6-metro-madrid.html"
      }
     ]
    },
@@ -687,8 +673,26 @@
     ]
    },
    {
+    "title": "Emergencias de la Comunidad de Madrid rectifica las cifras de intervenciones en Nochebuena",
+    "summary": "Emergencias 112 de Comunidad de Madrid ha rectificado en la mañana de este sábado el balance correspondiente a la madrugada de Nochebuena (desde la medianoche y hasta las nueve de la mañana).Las cifras se mantienen en esta nueva actualización, si bien 112 de la Comunidad de Madrid corrige los porcentajes en relación a la primera comunicación .Así, según las cifras facilitadas, el número de…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/madrid/emergencias-madrid-rectifica-cifras-intervenciones-nochebuena-20261226120645-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T14:33:15+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/emergencias-comunidad-madrid-kcAE-U401063165028lAG-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "Libertad Digital",
+      "title": "El 112 de la Comunidad de Madrid corrige los porcentajes de Nochebuena: las agresiones bajaron",
+      "link": "https://www.libertaddigital.com/madrid/2026-12-26/el-112-de-la-comunidad-de-madrid-corrige-los-porcentajes-de-nochebuena-las-agresiones-bajaron-7509893/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     }
+    ]
+   },
+   {
     "title": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
-    "summary": "La Guardia Civil, en el marco de la operación 'Alcahuete Verde', ha detenido a 19 personas y ha desarticulado una organización criminal dedicada al cultivo y elaboración de marihuana en interiores y al tráfico de drogas en la provincia de Toledo. Durante la operación, los agentes han realizado 13 registros domiciliarios, doce en la localidad de Los Navalmorales y uno en Alcaudete de la Jara. La…",
+    "summary": "La Guardia Civil, en el marco de la operación 'Alcahuete Verde', ha detenido a 19 personas y ha desarticulado una organización criminal dedicada al cultivo y elaboración de marihuana en interiores y al tráfico de drogas en la provincia de Toledo.",
     "source": "Europa Press",
     "link": "https://www.europapress.es/castilla-lamancha/noticia-detenidas-19-personas-pertenecer-organizacion-criminal-cultivaba-marihuana-toledo-20261226101349.html",
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
@@ -701,24 +705,6 @@
       "source": "El Independiente",
       "title": "Más de 6.200 plantas de marihuana incautadas en una operación policial con 19 detenidos en Toledo",
       "link": "https://www.elindependiente.com/sociedad/2026/12/26/mas-de-6-200-plantas-de-marihuana-incautadas-en-una-operacion-policial-con-19-detenidos-en-toledo/"
-     }
-    ]
-   },
-   {
-    "title": "La línea 6 cierra hasta el 4 de enero entre Ciudad Universitaria y Plaza Elíptica",
-    "summary": "Nuevo corte en la línea 6 para preparar la llegada de los trenes sin conductor . Desde este sábado hasta el 4 de enero, los usuarios de Metro de Madrid no podrán hacer uso de a Circular entre las estaciones de Ciudad Universitaria y Plaza Elíptica durante estos nueve días para continuar con las pruebas y terminar el proceso de instalación de las puertas de andén que permitirán la apertura de la…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/madrid/linea-cierra-enero-ciudad-universitaria-plaza-eliptica-20261226171522-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T17:17:25+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1495454786-RxeZM24il1BwNgpve2VhM5J-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "El metro de Madrid cierra parte de la Línea 6 hasta el 4 de enero",
-      "link": "https://www.lavanguardia.com/local/madrid/20261226/11717067/cierra-linea-6-metro-madrid.html"
      }
     ]
    },
@@ -742,7 +728,7 @@
    },
    {
     "title": "EH Bildu cree que es \"el enemigo a batir\" de PP y Vox y encara sin miedo la nueva etapa porque \"el muro acabará cayendo\"",
-    "summary": "El portavoz de EH Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será \"el enemigo a batir\" para PP y Vox, lo que considera \"un honor\", y asegura que no afronta esta nueva etapa en el Estado \"con miedo\", sino desde \"la adversidad de saber que ahora es más difícil avanzar a la velocidad\" que querría. \"Nos costará más o menos, pero el muro acabará cayendo\",…",
+    "summary": "El portavoz de EH Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será \"el enemigo a batir\" para PP y Vox, lo que considera \"un honor\", y asegura que no afronta esta nueva etapa en el Estado \"con miedo\", sino desde \"la adversidad de saber que ahora es más difícil avanzar a la velocidad\" que querría.",
     "source": "Europa Press",
     "link": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
@@ -777,6 +763,24 @@
     ]
    },
    {
+    "title": "Muere una mujer en Beas de Segura tras una posible intoxicación de gases en una vivienda",
+    "summary": "Una mujer de 50 años ha perdido la vida en la noche del pasado jueves, durante la Nochebuena, tras una posible una intoxicación por gases en localidad jiennense de Beas de Segura.",
+    "source": "La Vanguardia",
+    "link": "https://www.lavanguardia.com/local/andalucia/20261226/11717168/muere-mujer-beas-segura-posible-intoxicacion-gases-vivienda.html",
+    "why": "Elegimos La Vanguardia porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T14:58:48+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/11/20/691f69034bffc.r_d.438-305-0.jpeg",
+    "image_source": "La Vanguardia",
+    "others": [
+     {
+      "source": "Libertad Digital",
+      "title": "Muere una mujer en Beas de Segura en Nochebuena por una posible intoxicación de gases",
+      "link": "https://www.libertaddigital.com/sucesos/2026-12-26/muere-una-mujer-en-beas-de-segura-en-nochebuena-por-una-posible-intoxicacion-de-gases-7509894/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     }
+    ]
+   },
+   {
     "title": "Bildu pide convertir \"el miedo en rabia\" contra el Gobierno de Feijóo que intentará \"reespañolizar\" el País Vasco",
     "summary": "El diputado de Bildu Oskar Matute asume que, con el nuevo Ejecutivo, a los independentistas vascos les resultará \"más difícil avanzar a la velocidad que querríamos\". Más información: Otegi despide a un miembro de ETA fallecido: \"Ha sido un honor compartir camino\"",
     "source": "El Español",
@@ -791,6 +795,24 @@
       "source": "El Debate",
       "title": "Bildu llama a convertir el «miedo» en «rabia» ante la llegada de PP y Vox al Gobierno",
       "link": "https://www.eldebate.com/espana/pais-vasco/20261226/bildu-llama-convertir-miedo-rabia-ante-llegada-pp-vox-gobierno_495424.html"
+     }
+    ]
+   },
+   {
+    "title": "El vuelo Valencia-Montreal regresa nada más despegar por posible humo a bordo",
+    "summary": "El avión, un Airbus A321, ha aterrizado sin incidencias, mientras el tráfico previsto de llegada orbitaba para dar tiempo a realizar la operación",
+    "source": "La Vanguardia",
+    "link": "https://www.lavanguardia.com/local/valencia/20261226/11717192/vuelo-valencia-montreal-regresa-mas-despegar-posible-humo-bordo.html",
+    "why": "Elegimos La Vanguardia porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-26T16:20:22+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/09/19/68cd47a1ea600.r_d.804-475-0.jpeg",
+    "image_source": "La Vanguardia",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "Un avión con destino a Canadá regresa al aeropuerto de Valencia por una alarma de humo a bordo",
+      "link": "https://www.eldebate.com/espana/comunidad-valenciana/20261226/avion-destino-canada-regresa-aeropuerto-valencia-alarma-humo-bordo_495523.html"
      }
     ]
    },
@@ -849,6 +871,42 @@
     ]
    },
    {
+    "title": "Un choque entre dos coches provoca que uno salga despedido y atropelle a un hombre de 84 años que estaba en una parada de autobús en Madrid",
+    "summary": "Los detalles: El octogenario se encontraba esperando al autobús cuando ha sido atropellado por uno de los turismos implicados en la colisión. Tras ello, ha sido trasladado potencialmente grave al Hospital de la Paz.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/sociedad/choque-dos-coches-provoca-que-uno-salga-despedido-atropelle-hombre-84-anos-que-estaba-parada-autobus-madrid_202612266b2ff555ca3ee244ee0c165b.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 2,
+    "date": "2026-12-26T18:11:49+01:00",
+    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/10/05/4C2E29AC-DDC0-4EF0-AEE7-C9BD53389998/fotografia-archivo-ambulancia-madrid_96.jpg?crop=1920,1080,x0,y150&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "laSexta",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Un choque de dos turismos en Madrid hace que uno salga despedido y atropelle a un octogenario",
+      "link": "https://www.20minutos.es/madrid/un-choque-dos-turismos-madrid-hace-que-uno-salga-despedido-atropelle-un-octogenario-una-parada-bus_7077934_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Juzgan a un anciano de 80 años en Granada por pactar un matrimonio para tener una esclava sexual",
+    "summary": "El hombre quiso organizar un matrimonio entre el novio de su nieto y la joven extranjera para poder aprovecharse de ella como esclava sexual.",
+    "source": "Antena 3",
+    "link": "https://www.antena3.com/noticias/sociedad/juzgan-anciano-80-anos-granada-pactar-matrimonio-tener-esclava-sexual_202612266b2faacfca3ee244ee0bf9f1.html",
+    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T12:53:51+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2023/04/03/4B0BAA2E-C3B4-4916-8B59-754347CC0E95/anciano_96.jpg?crop=5472,3078,x0,y289&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "Antena 3",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Juzgan a un anciano que había pactado un matrimonio para tener una esclava sexual",
+      "link": "https://www.20minutos.es/andalucia/granada/juzgan-un-anciano-que-habia-pactado-un-matrimonio-para-tener-una-esclava-sexual_7077841_0.html"
+     }
+    ]
+   },
+   {
     "title": "Morante de la Puebla toreará seis tardes en la Maestranza de Sevilla en 2027",
     "summary": "Lances de Futuro cierra el cartel del Domingo de Resurrección, el 28 de marzo, con tres toreros que salieron por la Puerta del Príncipe en 2026.",
     "source": "Libertad Digital",
@@ -863,6 +921,24 @@
       "source": "El País",
       "title": "Morante de la Puebla se anunciará seis tardes en el abono de La Maestranza",
       "link": "https://elpais.com/cultura/2026-12-26/morante-de-la-puebla-se-anunciara-seis-tardes-en-el-abono-de-la-maestranza.html"
+     }
+    ]
+   },
+   {
+    "title": "Dos activistas antimilitaristas detenidos en la inauguración de Expojove en València",
+    "summary": "La Feria de la Infancia y la Juventud de València se celebra desde hoy hasta el próximo 4 de enero",
+    "source": "La Vanguardia",
+    "link": "https://www.lavanguardia.com/local/valencia/20261226/11717204/dos-activistas-antimilitaristas-detenidos-inauguracion-expojove-valencia.html",
+    "why": "Elegimos La Vanguardia porque incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-26T17:06:49+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe45d1254d.r_d.378-276-5986.jpeg",
+    "image_source": "La Vanguardia",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "Dos activistas antimilitaristas detenidos en la inauguración de Expojove",
+      "link": "https://www.larazon.es/comunidad-valenciana/valencia/dos-activistas-antimilitaristas-detenidos-inauguracion-expojove_202612266b2fe1bfca3ee244ee0c0eac.html"
      }
     ]
    },
@@ -885,6 +961,24 @@
     ]
    },
    {
+    "title": "Almería conmemora el 537 aniversario de la toma de la ciudad con un desfile de la Legión",
+    "summary": "Los actos han sido unos de los más multitudinarios de los últimos años",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/andalucia/almeria/almeria-conmemora-537-aniversario-toma-ciudad-desfile-legion_202612266b2ff0bba7447d0a78ca7914.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-26T17:52:11+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/065915FD-9ED6-493C-8779-573414F1B581/desfile-legion-almeria_96.jpg?crop=4413,2482,x0,y253&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "La Legión toma las calles de Almería 537 años después de la conquista de los Reyes Católicos",
+      "link": "https://www.eldebate.com/espana/andalucia/20261226/legion-toma-calles-almeria-537-anos-despues-conquista-reyes-catolicos_495480.html"
+     }
+    ]
+   },
+   {
     "title": "Detenido por hacerse pasar por policía en El Ejido y robar un móvil de alta gama a punta de cuchillo",
     "summary": "El detenido, que ha ingresado en prisión, amenazó a la víctima con un arma blanca para robarle un móvil valorado en más de 1.000 euros.",
     "source": "20minutos",
@@ -899,6 +993,24 @@
       "source": "El Confidencial",
       "title": "Detenido por hacerse pasar por policía en El Ejido y robar un iPhone a punta de cuchillo",
       "link": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/detenido-falso-policia-robo-violencia-iphone-1tna-1tps_4494205/"
+     }
+    ]
+   },
+   {
+    "title": "Óscar Freire recurre el auto de prisión: la defensa pide su libertad con medidas de control mientras la acusación se opone",
+    "summary": "Su arraigo cántabro y la ausencia de antecedentes graves sustentan la petición, mientras otro abogado alegará riesgo de reincidencia y de huida. Más información: El exciclista Óscar Freire seguirá en prisión provisional y su caso se tramitará por la vía del jurado popular",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/deportes/ciclismo/20261226/oscar-freire-recurre-auto-prision-defensa-pide-libertad-medidas-control-acusacion-opone/1003744507766_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo.",
+    "covered_by": 2,
+    "date": "2026-12-26T12:51:31+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432686.jpg?p=c:1809:1020:nowe:0:149/w:1706/h:960&h=aoTnvUsW",
+    "image_source": "El Español",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "La defensa de Óscar Freire recurre el auto de prisión",
+      "link": "https://www.lavanguardia.com/deportes/20261226/11717143/defensa-oscar-freire-recurre-auto-prision.html"
      }
     ]
    },
@@ -937,105 +1049,53 @@
       "link": "https://www.20minutos.es/andalucia/jaen/herido-un-hombre-jaen-ser-recogido-por-un-camion-basura-mientras-estaba-dentro-un-contenedor_7077844_0.html"
      }
     ]
-   },
-   {
-    "title": "J.K. Rowling defiende a Paapa Essiedu como Snape en Harry Potter: \"La cantidad de melanina en la piel es irrelevante\"",
-    "summary": "La autora responde a las críticas por la elección de un actor negro para el personaje en la nueva serie de HBO Max, estrenada el día de Navidad.",
-    "source": "Libertad Digital",
-    "link": "https://www.libertaddigital.com/cultura/series/2026-12-26/j-k-rowling-defiende-a-paapa-essiedu-como-snape-en-harry-potter-la-cantidad-de-melanina-en-la-piel-es-irrelevante-7509838/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "why": "Elegimos Libertad Digital porque tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T11:45:12+01:00",
-    "image": "https://s1.staticld.com/2026/12/26/paapaessiedu-harrypotter-premiere-actor-16122026-16-9.jpg",
-    "image_source": "Libertad Digital",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "J. K. Rowling defiende a Paapa Essiedu como Severus Snape en la nueva serie de 'Harry Potter'",
-      "link": "https://www.20minutos.es/cinemania/noticias/j-k-rowling-defiende-paapa-essiedu-como-severus-snape-nueva-serie-harry-potter_7077864_0.html"
-     }
-    ]
-   },
-   {
-    "title": "Las infantas Elena y Cristina reaparecen en Madrid con sus hijos para ver 'Los Miserables'",
-    "summary": "Las hermanas del Rey disfrutan de una tarde cultural en la capital junto a sus hijos, mostrando su gran sintonía familiar.",
-    "source": "Libertad Digital",
-    "link": "https://www.libertaddigital.com/chic/casas-reales/2026-12-26/las-infantas-elena-y-cristina-reaparecen-en-madrid-con-sus-hijos-para-ver-los-miserables-7509846/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "why": "Elegimos Libertad Digital porque tiene un titular claro y sobrio. La Razón usa un tono más sensacionalista.",
-    "covered_by": 2,
-    "date": "2026-12-26T12:10:29+01:00",
-    "image": "https://s1.staticld.com/2026/12/26/infanta-elena-infanta-cristina-torrejon-de-ardoz-recorte.jpg",
-    "image_source": "Libertad Digital",
-    "others": [
-     {
-      "source": "La Razón",
-      "title": "Las infantas Elena y Cristina cambian la sobremesa navideña por \"Los Miserables\": una salida sorpresa con sus hijos",
-      "link": "https://www.larazon.es/gente/casa-real/infantas-elena-cristina-cambian-sobremesa-navidena-miserables-salida-sorpresa-sus-hijos_202612266b2fd359187d0d4959bfdae2.html"
-     }
-    ]
-   },
-   {
-    "title": "2026, el año en el que los precios devoraron la frágil subida de salarios",
-    "summary": "Los gastos de cualquier español han repuntado de tal manera en los últimos 12 meses que la consecución de récords de precios ha acabado por pulverizar los incrementos de sueldos que han tenido los trabajadores en este 2026. El impacto de la guerra de Irán, que convulsionó la economía mundial a partir del 1 de marzo, unido a unas políticas económicas sin el apoyo de unos Presupuestos y sin apenas…",
-    "source": "ABC",
-    "link": "https://www.abc.es/economia/cuentas-corrientes/2027-ano-precios-devoraron-fragil-subida-salarios-20261226150424-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T15:08:29+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/26/precios-1200x840-kDTD-RteToynIEwvUD5ZQ34ji8FK-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Josie y el vestido de Cristina Pedroche en las Campanadas: «Nadie ha llevado nunca algo así»",
-    "summary": "¿Qué llevará Cristina Pedroche ? Cada 31 de diciembre, esta pregunta se abre paso en conversaciones y redes sociales antes de que millones de españoles se preparen para tomar las doce uvas. Desde su debut en las Campanadas de La Sexta, en 2014, junto a Frank Blanco, la presentadora y colaboradora de 38 años ha conseguido convertir su vestido en uno de los grandes protagonistas de la Nochevieja .…",
-    "source": "ABC",
-    "link": "https://www.abc.es/gente/josie-sobre-vestido-cristina-pedroche-campanadas-2026-20261226010114-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T14:42:48+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/23/josie-pedroche-RwznwML97XWFi7PGWRq7VoL-1200x840@diario_abc.JPG",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Emergencias de la Comunidad de Madrid rectifica las cifras de intervenciones en Nochebuena",
-    "summary": "Emergencias 112 de Comunidad de Madrid ha rectificado en la mañana de este sábado el balance correspondiente a la madrugada de Nochebuena (desde la medianoche y hasta las nueve de la mañana).Las cifras se mantienen en esta nueva actualización, si bien 112 de la Comunidad de Madrid corrige los porcentajes en relación a la primera comunicación .Así, según las cifras facilitadas, el número de…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/madrid/emergencias-madrid-rectifica-cifras-intervenciones-nochebuena-20261226120645-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T14:33:15+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/emergencias-comunidad-madrid-kcAE-U401063165028lAG-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Descubren una nueva especie de mamífero terrestre en Estados Unidos tras 88 años sin un hallazgo similar",
-    "summary": "Los investigadores han identificado nueve ejemplares de una pequeña musaraña que apenas pesa tres gramos y habita en las montañas de Colorado Diciembre es la época de mayor protagonismo de los renos, pero en el Ártico tienen problemas mucho más importantes que tirar de un trineo: esto es lo único que hacen Un equipo de investigadores de la Universidad de Colorado Boulder ha identificado una nueva…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/spin/mundo-animal/descubren-nueva-especie-mamifero-terrestre-estados-unidos-88-anos-hallazgo-similar-pm_1_13759945.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T13:30:57+00:00",
-    "image": "https://static.eldiario.es/clip/8ac66b9e-4d94-4675-866e-9d03b1797a7c_16-9-discover-aspect-ratio_default_0.jpg",
-    "image_source": "elDiario.es",
-    "others": []
-   },
-   {
-    "title": "Es la serie más vista de Netflix: un drama español protagonizado por Rodolfo Sancho y Megan Montaner que está arrasando",
-    "summary": "Cada vez es más habitual que las series nacidas en la televisión tradicional acaben llegando a las plataformas de streaming y tengan una segunda vida (incluso mejor que la primera). Es el caso de 'Entre Tierras'.Esta serie española de Atresmedia fue la más vista del 2024 en su estreno en televisión, logrando una media de 1.295.000 espectadores y un 12,3% de cuota de pantalla.Ese éxito se trasladó…",
-    "source": "ABC",
-    "link": "https://www.abc.es/play/series/noticias/serie-vista-netflix-drama-espanol-protagonizado-rodolfo-20261226140000-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T14:26:21+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/26/newspaint-1798117165167-1200x840-Re0oi24sYDk3dGJn4JxeEdN-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
    }
   ],
   "international": [
+   {
+    "title": "Ascienden a 14 los muertos tras un incendio en una residencia de mayores en el sur de Brasil",
+    "summary": "Al menos 14 personas han muerto y otras siete han resultado heridas este viernes a causa de un incendio declarado en una residencia de personas mayores en la localidad de Porto Belo, en el estado de Santa Catarina, en el sur de Brasil, según han informado las autoridades locales.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-menos-13-muertos-ocho-heridos-incendio-residencia-ancianos-sur-brasil-20261226035601.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "covered_by": 7,
+    "date": "2026-12-26T02:56:01+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226035601_120.jpg",
+    "image_source": "Europa Press",
+    "others": [
+     {
+      "source": "Antena 3",
+      "title": "VÍDEO: Al menos 14 muertos y varios heridos en el incendio en una residencia de mayores en Brasil",
+      "link": "https://www.antena3.com/noticias/mundo/menos-14-muertos-varios-heridos-incendio-residencia-mayores-brasil_202612266b2fc7f1182d56027db8f936.html"
+     },
+     {
+      "source": "El Español",
+      "title": "Un incendio en una residencia de mayores del sur de Brasil causa al menos catorce muertos y siete heridos",
+      "link": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Al menos 14 muertos y ocho heridos en el incendio de una residencia de ancianos en el sur de Brasil",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f8f75e9cf4a4e218b45a5.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Al menos 13 muertos y ocho heridos tras un incendio en una residencia de ancianos en el sur de Brasil",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/"
+     },
+     {
+      "source": "La Razón",
+      "title": "Tragedia en Brasil: catorce muertos en el incendio en una residencia de ancianos",
+      "link": "https://www.larazon.es/internacional/tragedia-brasil-catorce-muertos-incendio-residencia-ancianos_202612266b2fdfc4ca3ee244ee0c0de0.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Catorce muertos en el incendio en una residencia de ancianos en Brasil",
+      "link": "https://www.lavanguardia.com/sucesos/20261226/11717194/catorce-muertos-incendio-residencia-ancianos-brasil.html"
+     }
+    ],
+    "also": []
+   },
    {
     "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
     "summary": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
@@ -1083,6 +1143,40 @@
     ]
    },
    {
+    "title": "El brote de ébola declarado en mayo en RDC supera el umbral de los 7.000 muertos",
+    "summary": "El brote de ébola declarado a mediados de mayo en el este de República Democrática del Congo (RDC), que desde entonces se ha expandido a ocho provincias y amenaza con convertirse en el más mortífero documentado hasta ahora en el mundo, ha rebasado ya el umbral de los 7.000 muertos, con casi 14.000 casos confirmados por las autoridades.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-26T11:55:22+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226125522_120.jpg",
+    "image_source": "Europa Press",
+    "others": [
+     {
+      "source": "Infobae",
+      "title": "El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "El Congo afirma que el número de fallecidos por el brote de ébola supera los 7.000",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html"
+     },
+     {
+      "source": "DW Español",
+      "title": "Más de 7.000 muertos por brote de ébola en la RD del Congo",
+      "link": "https://www.dw.com/es/más-de-7-000-muertos-por-brote-de-ébola-en-la-rd-del-congo/a-80298248?maca=spa-rss-sp-top-547-rdf"
+     },
+     {
+      "source": "La Razón",
+      "title": "El brote de ébola declarado en El Congo supera el umbral de los 7.000 muertos",
+      "link": "https://www.larazon.es/sociedad/brote-ebola-declarado-congo-supera-umbral-7000-muertos_202612266b2fb070182d56027db8eff1.html"
+     }
+    ],
+    "also": []
+   },
+   {
     "title": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
     "summary": "Los combates tuvieron lugar el jueves en la noche en la provincia de Lago Chad, bastión de este y otros grupos yihadistas. El Ejército asegura haber abatido a 200 terroristas.",
     "source": "DW Español",
@@ -1116,30 +1210,35 @@
     ]
    },
    {
-    "title": "El brote de ébola declarado en mayo en RDC supera el umbral de los 7.000 muertos",
-    "summary": "El brote de ébola declarado a mediados de mayo en el este de República Democrática del Congo (RDC), que desde entonces se ha expandido a ocho provincias y amenaza con convertirse en el más mortífero documentado hasta ahora en el mundo, ha rebasado ya el umbral de los 7.000 muertos, con casi 14.000 casos confirmados por las autoridades.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-26T11:55:22+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226125522_120.jpg",
-    "image_source": "Europa Press",
+    "title": "EEUU restringe el tráfico aéreo sobre Miami por \"operaciones especiales\" en pleno cerco militar a la dictadura de Cuba",
+    "summary": "La Administración Federal de Aviación redirige los vuelos internacionales hacia el mar durante 24 horas.",
+    "source": "Libertad Digital",
+    "link": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-26/eeuu-restringe-el-trafico-aereo-sobre-miami-por-operaciones-especiales-en-pleno-cerco-militar-a-la-dictadura-de-cuba-7509885/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "why": "Elegimos Libertad Digital porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 5,
+    "date": "2026-12-26T14:34:30+01:00",
+    "image": "https://s1.staticld.com/2026/12/26/aeropuerto-washington.jpg",
+    "image_source": "Libertad Digital",
     "others": [
      {
-      "source": "La Vanguardia",
-      "title": "El Congo afirma que el número de fallecidos por el brote de ébola supera los 7.000",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html"
+      "source": "El Mundo",
+      "title": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
      },
      {
-      "source": "DW Español",
-      "title": "Más de 7.000 muertos por brote de ébola en la RD del Congo",
-      "link": "https://www.dw.com/es/más-de-7-000-muertos-por-brote-de-ébola-en-la-rd-del-congo/a-80298248?maca=spa-rss-sp-top-547-rdf"
+      "source": "El Debate",
+      "title": "Estados Unidos restringe el tráfico aéreo en Miami por «operaciones especiales» en plena tensión con Cuba",
+      "link": "https://www.eldebate.com/internacional/20261226/estados-unidos-restringe-trafico-aereo-miami-operaciones-especiales-plena-tension-cuba_495458.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "EEUU modifica las rutas de llegada de vuelos a Miami por \"operaciones especiales\"",
+      "link": "https://www.20minutos.es/internacional/eeuu-modifica-las-rutas-llegada-vuelos-miami-por-operaciones-especiales_7077940_0.html"
      },
      {
       "source": "La Razón",
-      "title": "El brote de ébola declarado en El Congo supera el umbral de los 7.000 muertos",
-      "link": "https://www.larazon.es/sociedad/brote-ebola-declarado-congo-supera-umbral-7000-muertos_202612266b2fb070182d56027db8eff1.html"
+      "title": "EE UU modifica las rutas de llegada de vuelos a Miami por \"operaciones especiales\" pero no aclara si está relacionado con Cuba",
+      "link": "https://www.larazon.es/internacional/modifica-rutas-llegada-vuelos-miami-operaciones-especiales-pero-aclara-esta-relacionado-cuba_202612266b2fec3fca3ee244ee0c12e3.html"
      }
     ],
     "also": []
@@ -1173,6 +1272,29 @@
     ]
    },
    {
+    "title": "Zelenski advierte de que Rusia prepara un ataque masivo para finales de año: \"Está acumulando misiles\"",
+    "summary": "El presidente ucraniano pide a Estados Unidos que asuma un \"papel más activo\" para salvaguardar los esfuerzos diplomáticos para poner fin a la guerra. Más información: Rusia vuelve a atacar Ucrania tras expirar la primera tregua navideña acordada con la mediación de Trump",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/mundo/europa/20261226/zelenski-advierte-rusia-prepara-ataque-masivo-finales-ano-acumulando-misiles/1003744507877_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-26T17:17:48+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432743.jpg?p=c:2049:1153:nowe:0:70/w:1706/h:960&h=YOSYKn9B",
+    "image_source": "El Español",
+    "others": [
+     {
+      "source": "Europa Press",
+      "title": "Zelenski advierte de un inminente \"ataque masivo\" ruso tras el fin de la tregua navideña",
+      "link": "https://www.europapress.es/internacional/noticia-zelenski-advierte-inminente-ataque-masivo-ruso-fin-tregua-navidena-20261226182146.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "Guerra Rusia - Ucrania, en directo | Zelenski advierte que Rusia prepara un ataque masivo para finales de este año",
+      "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html"
+     }
+    ]
+   },
+   {
     "title": "Violencia en Bangladés tras el anuncio del regreso de la ex primera ministra derrocada",
     "summary": "Miles de partidarios de la ex primera ministra de Bangladés Sheikh Hasina protagonizaron el sábado violentas manifestaciones en Bangladés. Las protestas, que incluían ciudadanos armados con machetes, se dan a dos días del anunciado regreso al país de Hasina, quien lleva dos años de exilio en India y está condenada a muerte por crímenes de lesa humanidad.",
     "source": "RFI Español",
@@ -1197,30 +1319,6 @@
     "also": []
    },
    {
-    "title": "La sucesión de incendios de petroleros por el impacto de minas marítimas sacude el estrecho de Ormuz",
-    "summary": "Los petroleros han provocado un incendio tras chocar contra unas minas en las inmediaciones del estrecho de Ormuz. Más información: Eisenkot cambia de plan contra Irán: asesinatos selectivos frente a los bombardeos de Netanyahu para mejorar la imagen de Israel",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/mundo/oriente-proximo/20261226/petroleros-internacionales-llamas-chocar-minas-marinas-cerca-estrecho-ormuz/1003744507750_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-26T12:48:11+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432680.jpg?p=w:1706/h:960&h=Q3eUvenK",
-    "image_source": "El Español",
-    "others": [
-     {
-      "source": "Infobae",
-      "title": "El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz",
-      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-regimen-de-iran-afirmo-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de-ormuz/"
-     },
-     {
-      "source": "Europa Press",
-      "title": "Un tercer petrolero se incendia tras impactar contra una mina marítima en el este del estrecho de Ormuz",
-      "link": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html"
-     }
-    ],
-    "also": []
-   },
-   {
     "title": "Indignación por un 'selfie' de policías israelíes junto a una mujer palestina inconsciente",
     "summary": "Su hijo contó que los agentes registraron la casa hace unas semanas sin encontrar nada, golpearon a su madre, enferma del corazón, se hicieron la foto con ella y la publicaron \"con orgullo, como si hubieran sometido a un enemigo\" y no avisaron a una ambulancia Leer",
     "source": "El Mundo",
@@ -1240,52 +1338,6 @@
       "source": "20minutos",
       "title": "Indignación en Israel por un selfie de dos policías junto a una palestina inconsciente",
       "link": "https://www.20minutos.es/internacional/indignacion-israel-por-un-selfie-dos-policias-junto-una-palestina-inconsciente_7077845_0.html"
-     }
-    ]
-   },
-   {
-    "title": "EEUU restringe el tráfico aéreo sobre Miami por \"operaciones especiales\" en pleno cerco militar a la dictadura de Cuba",
-    "summary": "La Administración Federal de Aviación redirige los vuelos internacionales hacia el mar durante 24 horas.",
-    "source": "Libertad Digital",
-    "link": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-26/eeuu-restringe-el-trafico-aereo-sobre-miami-por-operaciones-especiales-en-pleno-cerco-militar-a-la-dictadura-de-cuba-7509885/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "why": "Elegimos Libertad Digital porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 3,
-    "date": "2026-12-26T14:34:30+01:00",
-    "image": "https://s1.staticld.com/2026/12/26/aeropuerto-washington.jpg",
-    "image_source": "Libertad Digital",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
-     },
-     {
-      "source": "El Debate",
-      "title": "Estados Unidos restringe el tráfico aéreo en Miami por «operaciones especiales» en plena tensión con Cuba",
-      "link": "https://www.eldebate.com/internacional/20261226/estados-unidos-restringe-trafico-aereo-miami-operaciones-especiales-plena-tension-cuba_495458.html"
-     }
-    ]
-   },
-   {
-    "title": "China prevé \"el caos\" en las cadenas internacionales de producción y suministro si Trump firma la ley de restricción de chips",
-    "summary": "El pasado 20 de diciembre Trump había criticado la aprobación del texto porque consideraba que provocaría un desplome del mercado de chips y desataría una fuerte guerra comercial con China.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/mundo/china-preve-caos-cadenas-internacionales-produccion-suministro-trump-firma-ley-restriccion-chips_202612266b2fbddde379b114e4e4b5a2.html",
-    "why": "Elegimos Antena 3 porque ofrece un resumen más completo, incluye datos concretos.",
-    "covered_by": 3,
-    "date": "2026-12-26T14:17:59+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/11/25/4A39840B-AA85-4AA3-B495-CB93686966F8/donald-trump_96.jpg?crop=1920,1080,x0,y26&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
-    "others": [
-     {
-      "source": "DW Español",
-      "title": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
-      "link": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-top-547-rdf"
-     },
-     {
-      "source": "20minutos",
-      "title": "China prevé el \"caos\" en cadenas de suministro si Trump firma la ley de restricción de chips",
-      "link": "https://www.20minutos.es/internacional/china-preve-caos-cadenas-suministro-si-trump-firma-ley-restriccion-chips_7077846_0.html"
      }
     ]
    },
@@ -1331,13 +1383,13 @@
     ]
    },
    {
-    "title": "Últimas noticias | 26 diciembre 2026 - Mediodía",
+    "title": "Últimas noticias | 26 diciembre 2026 - Tarde",
     "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 26 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
     "source": "Euronews",
-    "link": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-mediodia",
+    "link": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-tarde",
     "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-26T12:00:28+01:00",
+    "date": "2026-12-26T18:00:34+01:00",
     "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/07/19/368D3F00-CEA2-4F87-A5DC-800C529D20AC/noticias-hoy-domingo-19-julio-2026_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
     "image_source": "Antena 3",
     "others": [
@@ -1350,20 +1402,38 @@
     "also": []
    },
    {
-    "title": "Japón: Gobierno aprueba un presupuesto récord para el año fiscal 2027",
-    "summary": "El Gobierno japonés aprobó este viernes una propuesta presupuestaria récord para el próximo año fiscal, impulsada por un gasto en defensa sin precedentes y en un contexto de creciente tensión regional.",
-    "source": "RFI Español",
-    "link": "https://www.rfi.fr/es/asia-pacifico/20261225-jap%C3%B3n-gobierno-aprueba-un-presupuesto-r%C3%A9cord-para-el-a%C3%B1o-fiscal-2027",
-    "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "La sucesión de incendios de petroleros por el impacto de minas marítimas sacude el estrecho de Ormuz",
+    "summary": "Los petroleros han provocado un incendio tras chocar contra unas minas en las inmediaciones del estrecho de Ormuz. Más información: Eisenkot cambia de plan contra Irán: asesinatos selectivos frente a los bombardeos de Netanyahu para mejorar la imagen de Israel",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/mundo/oriente-proximo/20261226/petroleros-internacionales-llamas-chocar-minas-marinas-cerca-estrecho-ormuz/1003744507750_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T11:34:34+00:00",
-    "image": "https://s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg",
-    "image_source": "RFI Español",
+    "date": "2026-12-26T12:48:11+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432680.jpg?p=w:1706/h:960&h=Q3eUvenK",
+    "image_source": "El Español",
     "others": [
      {
-      "source": "Euronews",
-      "title": "Japón aprueba un presupuesto récord de Defensa de 77,3 mil millones de euros",
-      "link": "https://es.euronews.com/2026/12/25/japon-aprueba-un-presupuesto-record-de-defensa-de-773-mil-millones-de-euros"
+      "source": "Infobae",
+      "title": "El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-regimen-de-iran-afirmo-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de-ormuz/"
+     }
+    ]
+   },
+   {
+    "title": "China prevé \"el caos\" en las cadenas internacionales de producción y suministro si Trump firma la ley de restricción de chips",
+    "summary": "El pasado 20 de diciembre Trump había criticado la aprobación del texto porque consideraba que provocaría un desplome del mercado de chips y desataría una fuerte guerra comercial con China.",
+    "source": "Antena 3",
+    "link": "https://www.antena3.com/noticias/mundo/china-preve-caos-cadenas-internacionales-produccion-suministro-trump-firma-ley-restriccion-chips_202612266b2fbddde379b114e4e4b5a2.html",
+    "why": "Elegimos Antena 3 porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 2,
+    "date": "2026-12-26T14:17:59+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/11/25/4A39840B-AA85-4AA3-B495-CB93686966F8/donald-trump_96.jpg?crop=1920,1080,x0,y26&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "Antena 3",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "China prevé el \"caos\" en cadenas de suministro si Trump firma la ley de restricción de chips",
+      "link": "https://www.20minutos.es/internacional/china-preve-caos-cadenas-suministro-si-trump-firma-ley-restriccion-chips_7077846_0.html"
      }
     ]
    },
@@ -1410,6 +1480,30 @@
     "others": []
    },
    {
+    "title": "El asesinato del chino Jacky Liang por menores negros prende el odio interracial en EE.UU.",
+    "summary": "Las últimas semanas de este año en Nueva York han sido un pequeño 'flashback' a las turbulencias de 2020, un regreso a las tensiones raciales agitadas por la pandemia de Covid-19 y que tuvo en la comunidad asiática de Estados Unidos a una de sus grandes protagonistas. La razón: el asesinato atroz, por parte de adolescentes, de un inmigrante chino, que ha vuelto a sacar a la luz debates como el…",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/asesinato-chino-jacky-liang-menores-negros-prende-20261226010355-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T18:20:20+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/26/jacky-RunOkejaoQRkuw0n2mimXNI-1200x840@diario_abc.JPG",
+    "image_source": "ABC",
+    "others": []
+   },
+   {
+    "title": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
+    "summary": "Miles de edificios residenciales de Kiev se han quedado sin calefacción este sábado tras la reanudación de los ataques rusos contra Ucrania nada más finalizar el alto el fuego de Navidad, que había permitido una clara reducción de las hostilidades durante 48 horas, a pesar de las violaciones denunciadas. Quedan por delante dos ceses al fuego pactados para Año Nuevo y la Navidad ortodoxa.",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T16:59:23+00:00",
+    "image": "https://s.france24.com/media/display/783cc826-0144-11f2-903d-93f4f5b28d02/w:1024/p:16x9/AFP-20261226-E3ET29H-v2-HighRes-TopshotUkraineRussiaConflictWar.jpg",
+    "image_source": "France 24",
+    "others": []
+   },
+   {
     "title": "En un contexto de violencia racista, Israel se prepara para nuevas manifestaciones contra Eisenkot",
     "summary": "En Israel, la tensión no remite a pocas horas de una nueva manifestación de la derecha y la extrema derecha, prevista para el sábado 26 de diciembre contra el Gobierno de Gadi Eisenkot. Desde hace dos semanas, las concentraciones se multiplican y degeneran con frecuencia en actos de violencia contra los ciudadanos árabes y los periodistas. Mientras más de 130 antiguos ministros y diputados acaban…",
     "source": "RFI Español",
@@ -1420,6 +1514,24 @@
     "image": "https://s.rfi.fr/media/display/1c458d1a-00f3-11f2-84a4-216aed18483f/w:1024/p:16x9/AP26355670355771.jpg",
     "image_source": "RFI Español",
     "others": []
+   },
+   {
+    "title": "El Papa León XIV reza por Gaza, Sudán y Ucrania en su bendición navideña",
+    "summary": "Al hablar ante una multitud de miles de personas, el Papa dijo que las víctimas civiles en Ucrania eran “cada vez más numerosas” y habló de la “insuficiente ayuda humanitaria” en Gaza y de la “guerra aparentemente interminable” en Sudán.",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/25/el-papa-leon-xiv-reza-por-gaza-sudan-y-ucrania-en-su-bendicion-navidena",
+    "why": "Elegimos Euronews porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T14:16:47+01:00",
+    "image": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/internacional.xml",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "El Mundo",
+      "title": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html"
+     }
+    ]
    },
    {
     "title": "Tragedias y emergencias: así golpea El Niño a los países de Suramérica",
@@ -1434,6 +1546,18 @@
     "others": []
    },
    {
+    "title": "Trump estrecha el cerco sobre Cuba: un buque de transporte de tropas y apoyo logístico de EEUU rodea la isla",
+    "summary": "Desde Washington han asegurado que la embarcación \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe\". La FAA ha modificado durante 24 horas las rutas de llegada de los vuelos internacionales al área de Miami por unas \"operaciones especiales\". Más información: Cuando un turrón cuesta un sueldo completo: la crisis obliga a los cubanos a elegir entre…",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T10:17:32+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432640.jpg?p=w:1706/h:960&h=4nJgkixG",
+    "image_source": "El Español",
+    "others": []
+   },
+   {
     "title": "Kataib Hezbolá amenaza a la Embajada de EEUU en Bagdad y a las empresas del primer ministro Al Zaidi",
     "summary": "La milicia iraquí Kataib Hezbolá ha advertido de ataques contra la Embajada de Estados Unidos en Bagdad, contra las empresas del primer ministro iraquí, Alí al Zaidi, y contra Emiratos Árabes Unidos después del ataque del jueves contra una base estadounidense en Kuwait, en respuesta a la muerte de cuatro personas en un atentado contra esta fuerza proiraní en el sur de Irak el pasado fin de…",
     "source": "Europa Press",
@@ -1442,42 +1566,6 @@
     "covered_by": 1,
     "date": "2026-12-26T15:55:34+00:00",
     "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226165534_120.jpg",
-    "image_source": "Europa Press",
-    "others": []
-   },
-   {
-    "title": "La Guardia Civil desmantela 2 redes de producción industrial de marihuana en España con 37 implicados",
-    "summary": "Las operaciones, desarrolladas en Galicia y Castilla-La Mancha, se han saldado con el desmantelamiento de instalaciones de cultivo y procesamiento de cannabis, importantes incautaciones de droga y dinero en efectivo, y tres ingresos en prisión en el caso de Toledo.",
-    "source": "Euronews",
-    "link": "https://es.euronews.com/2026/12/26/la-guardia-civil-desmantela-2-redes-de-produccion-industrial-de-marihuana-en-espana-con-37",
-    "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T13:54:37+01:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "Tel Aviv se prepara para una noche de protestas contra el Gobierno israelí tras la convocatoria de Netanyahu",
-    "summary": "La cita fue fijada por el ex primer ministro de Israel para este sábado a las 20:30 (horario local) en la calle Kaplan, después de dos semanas de movilizaciones de sus partidarios. El líder opositor insistió en que los participantes no alzarán la mano a nadie ni incitaran a ataques contra efectivos",
-    "source": "Infobae",
-    "link": "https://www.infobae.com/america/mundo/2026/12/26/tel-aviv-se-prepara-para-una-noche-de-protestas-contra-el-gobierno-israeli-tras-la-convocatoria-de-netanyahu/",
-    "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T07:03:04+00:00",
-    "image": "https://www.infobae.com/resizer/v2/65KAO4IS6BFGTHFKOUURFMNCIE.JPG?auth=1089d9c112eef8beae9a80f72bff3f3f243a708f77171382636d2b14b638666c&smart=true&width=5000&height=3333",
-    "image_source": "Infobae",
-    "others": []
-   },
-   {
-    "title": "Al menos dos palestinos muertos en un bombardeo israelí contra Beit Lahia, en el norte de Gaza",
-    "summary": "Al menos dos civiles palestinos han muerto y un número aún por determinar d persona han resultado heridas este sábado en un ataque de artillería de las fuerzas israelíes contra la localidad de Beit Lahia, situada en el norte de la Franja de Gaza, según han informado fuentes médicas del hospital Al Shifa.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-menos-dos-palestinos-muertos-bombardeo-israeli-contra-beit-lahia-norte-gaza-20261226113355.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T10:33:55+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226113355_120.jpg",
     "image_source": "Europa Press",
     "others": []
    }
@@ -1609,24 +1697,6 @@
     "others": []
    },
    {
-    "title": "Muere una persona en el incendio de una caravana en la localidad barcelonesa de Cardedeu",
-    "summary": "Los Bombers han explicado en un comunicado que han recibido el aviso del fuego en una caravana ubicada al lado de la carretera BV-5108.",
-    "source": "20minutos Barcelona",
-    "link": "https://www.20minutos.es/cataluna/barcelona/muere-una-persona-incendio-una-caravana-localidad-barcelonesa-cardedeu_7077711_0.html",
-    "why": "Elegimos 20minutos Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T13:05:49+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2e59a136ca68-36456895.jpeg",
-    "image_source": "20minutos Barcelona",
-    "others": [
-     {
-      "source": "Catalunya Press",
-      "title": "Mor una persona en l’incendi d’una caravana a Cardedeu",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-25/6145403-mor-persona-lincendi-duna-caravana-cardedeu"
-     }
-    ]
-   },
-   {
     "title": "Sant Esteve a la platja, amb gent prenent el sol i algun banyista: “Aquesta calor no és normal”",
     "summary": "Pot semblar una imatge més aviat de mitjans de primavera, però és del 26 de desembre: gent prenent el sol o llegint, esportistes amunt i avall i, fins i tot, algun banyista valent que s’ha capbussat a l’aigua. En aquesta darrera setmana de l’any, la temperatura de l’aigua supera els 15 ºC, mentre a la […]",
     "source": "Betevé",
@@ -1735,6 +1805,18 @@
     "others": []
    },
    {
+    "title": "Ports de l’Estat confirma l’excepcionalitat de Diane amb cinc rècords històrics d’onatge",
+    "summary": "Ports de l’Estat ha confirmat l’excepcional intensitat del temporal marítim provocat per la borrasca Diane, que el passat cap de setmana va ocasionar greus danys en el port del Musel, a Gijón, en registrar cinc de les seves boies oceanogràfiques nous màxims històrics d’onatge en diferents punts del litoral gallec i cantàbric. Les dades difoses … Continued",
+    "source": "Tot Barcelona",
+    "link": "https://www.totbarcelona.cat/general/ports-de-lestat-confirma-lexcepcionalitat-de-diane-amb-cinc-records-historics-donatge-763516/",
+    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T16:47:40+00:00",
+    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/a1-1413762708-1.jpg",
+    "image_source": "Tot Barcelona",
+    "others": []
+   },
+   {
     "title": "Barcelona va tenir dues estacions de metro separades per només 145 metres i una va acabar desapareixent",
     "summary": "La xarxa de metro de Barcelona ha experimentat nombroses transformacions d'ençà que va entrar en funcionament el 1924. Algunes estacions han canviat de nom, d'altres han estat traslladades i unes quantes han desaparegut definitivament dels mapes del transport públic. Entre aquestes últimes en trobem una que va protagonitzar una de les situacions més curioses de la història del suburbà barceloní:…",
     "source": "El Nacional",
@@ -1795,6 +1877,18 @@
     "others": []
    },
    {
+    "title": "Barcelona vive la noche de Navidad más calurosa en los últimos 113 años: 22,6 ºC",
+    "summary": "A las 22:24 horas del 25 de diciembre el Observatori Fabra de Barcelona tomó el registro más alto de todos los días de Navidad anotados en los últimos 113 años",
+    "source": "La Vanguardia Barcelona",
+    "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717208/barcelona-vive-noche-navidad-mas-calurosa-ultimos-113-anos-22-6-c.html",
+    "why": "Elegimos La Vanguardia Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T17:24:12+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe690ad145.r_d.2067-1378-1086.jpeg",
+    "image_source": "La Vanguardia Barcelona",
+    "others": []
+   },
+   {
     "title": "Barcelona adaptarà 50 vivendes per prevenir la dependència i millorar l'autonomia personal",
     "summary": "La Fundació Mutual Mèdica i l'Associació per a la Vida Independent engeguen un projecte pilot que combina l'adaptació de les llars amb la coordinació dels professionals d'atenció primària.",
     "source": "Catalunya Press",
@@ -1817,18 +1911,6 @@
     "image": "https://www.elnacional.cat/uploads/s1/50/21/53/16/punts-d-interes-districte-sant-marti29.jpeg",
     "image_source": "El Nacional",
     "others": []
-   },
-   {
-    "title": "El 54% dels contractes de lloguer habitual a Catalunya supera el límit legal de preus",
-    "summary": "Un estudi de l'IDRA i la Universitat Pompeu Fabra xifra en 115 milions d'euros anuals el sobrepreu del lloguer als municipis analitzats. A Barcelona, els nous contractes haurien estat un 6,7% més barats si s'haguessin respectat els límits.",
-    "source": "Catalunya Press",
-    "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-25/6139726-54-dels-contractes-lloguer-habitual-catalunya-supera-limit-legal-preus",
-    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T15:00:00+01:00",
-    "image": "https://www.catalunyapress.cat/images/showid/8280203",
-    "image_source": "Catalunya Press",
-    "others": []
    }
   ],
   "maresme": [
@@ -1845,6 +1927,18 @@
     "others": []
    },
    {
+    "title": "Ball de tarda - Actuació del Duet Lazena",
+    "summary": "Nadals a l'Ateneu - Sant Esteve 2026 - Lloc: Ateneu Arenyenc",
+    "source": "Ajuntament d'Arenys de Mar",
+    "link": "http://arenysdemar.cat/document.php?id=50661",
+    "why": "Elegimos Ajuntament d'Arenys de Mar porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T19:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
     "title": "CreuBlanca crece un 15% por el Hospital del Maresme",
     "summary": "La compañía familiar alcanza los 55 millones de ventas",
     "source": "La Vanguardia Maresme",
@@ -1854,6 +1948,18 @@
     "date": "2026-12-25T06:00:00+01:00",
     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d321ac8195.r_d.2176-1450-1031.jpeg",
     "image_source": "La Vanguardia Maresme",
+    "others": []
+   },
+   {
+    "title": "Els Pastorets",
+    "summary": "Un imprescindible de cada Nadal - Lloc: Seràfics Casa de Teatre",
+    "source": "Ajuntament d'Arenys de Mar",
+    "link": "http://arenysdemar.cat/document.php?id=51289",
+    "why": "Elegimos Ajuntament d'Arenys de Mar porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-26T19:00:00+01:00",
+    "image": null,
+    "image_source": null,
     "others": []
    }
   ],
