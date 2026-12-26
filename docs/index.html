@@ -480,10 +480,21 @@ function fill(sec) {
     sec.append(more);
   }
 }
+const unreadStories = () => Object.values(data.sections).flat().filter(s => !isRead(s));
 function countAll() {
-  const all = Object.values(data.sections).flat(), n = all.filter(s => !isRead(s)).length;
-  $('total').textContent = !n ? `Has leído las ${all.length} noticias` : n === all.length ? `${n} noticias por leer` : `${n} por leer de ${all.length} noticias`;
+  const n = unreadStories().length, fresh = countNew();
+  $('total').textContent = !n ? 'No te queda nada por leer' : `${n} por leer` + (fresh ? ` · ${fresh} ${fresh === 1 ? 'nueva' : 'nuevas'}` : '');
 }
+// Nuevas: las pendientes que no estaban en la versión anterior que vio este dispositivo.
+const SHOWN = 'version_vista', marks = s => [...linksOf(s), plain(s.title)];
+let before = null;
+function compareVersions() {
+  const last = load(SHOWN);
+  if (last?.generated === data.generated) { before = last.before && new Set(last.before); return; }
+  before = last && new Set(last.now);
+  save(SHOWN, {generated: data.generated, before: last?.now, now: Object.values(data.sections).flat().flatMap(marks)});
+}
+const countNew = () => before ? unreadStories().filter(s => !marks(s).some(m => before.has(m))).length : 0;
 // Aplica los cambios de leídas sin mover lo que se está leyendo.
 function refresh(fixed) {
   if (!data) return;
@@ -533,7 +544,7 @@ const request=(url,opts={})=>fetch(url,{...opts,signal:AbortSignal.timeout(15000
 const published=()=>request('data.json?'+Date.now()).then(r=>r.json());
 function loadData(news){
   return (news?Promise.resolve(news):published()).then(d=>{
-    data=d;
+    data=d; compareVersions();
     document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
     render();return d;
   });
@@ -564,7 +575,7 @@ async function waitForNews(tok,before,previous){
       await wait(4000);
       const news=await github('contents/docs/data.json?ref=main&t='+Date.now(),tok,{},'application/vnd.github.raw+json')
         .then(r=>r.ok?r.json():published()).catch(()=>null);
-      if(news&&(!before||news.generated>before)){await loadData(news);return 'Noticias actualizadas.';}
+      if(news&&(!before||news.generated>before)){await loadData(news);const n=countNew();return n?`${n} ${n===1?'noticia nueva':'noticias nuevas'}.`:'Actualizado: no hay noticias nuevas.';}
       if(n%3===0){
         const run=await lastRun(tok);
         if(run&&run.id!==previous&&run.status==='completed'&&run.conclusion!=='success') return 'La actualización ha fallado en GitHub. Inténtalo otra vez dentro de unos minutos.';

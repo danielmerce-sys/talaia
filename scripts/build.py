@@ -277,7 +277,7 @@ def build_section(items, now, limit=None):
 # Sección "internacional" en la dirección del artículo: .../internacional/..., .../mundo/...
 FOREIGN_URL = re.compile(r"^https?://[^/]+/(?:[^?#]*/)?(internacional|mundo|international)/", re.I)
 FRONT_QUOTA = {"national": 5, "international": 4, "local": 3}  # 12 noticias: llena la cuadrícula
-PER_SECTION = 24  # se ven 9; el resto entra al marcar noticias como leídas o con «Ver más»
+PER_SECTION = 35  # se ven 9; el resto entra al marcar noticias como leídas o con «Ver más»
 
 
 def split_foreign(national, international):
@@ -337,7 +337,7 @@ def group_vec(story):
     return c
 
 
-def one_per_story(sections, threshold=0.32, depth=40):
+def one_per_story(sections, threshold=0.32, depth=60):
     """Quita las noticias repetidas en toda la página: se queda la más relevante, con los medios de todas."""
     pool = sorted(((name, s) for name, ss in sections.items() for s in ss[:depth]), key=lambda x: -x[1]["rank"])
     vecs = [group_vec(s) for _, s in pool]
