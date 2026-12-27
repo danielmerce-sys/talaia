@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:27:09.578009+00:00",
+ "generated": "2026-12-27T10:54:39.697710+00:00",
  "sections": {
   "front": [
    {
@@ -8,7 +8,7 @@
     "source": "El Mundo",
     "link": "https://www.elmundo.es/internacional/2026/12/26/6b30224dfdddffff2a8b4574.html",
     "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 19,
+    "covered_by": 18,
     "date": "2026-12-27T10:10:41+01:00",
     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983621093601.jpg",
     "image_source": "El Mundo",
@@ -97,11 +97,6 @@
       "source": "ABC",
       "title": "Primer golpe de efecto de Eisenkot al eliminar en Beirut al jefe del estado mayor de Hizbolá",
       "link": "https://www.abc.es/internacional/primer-golpe-efecto-eisenkot-eliminar-beirut-jefe-20261227002216-nt.html"
-     },
-     {
-      "source": "RFI Español",
-      "title": "Líbano: Israel reanuda sus ataques tras haber matado al jefe militar de Hezbolá",
-      "link": "https://www.rfi.fr/es/oriente-medio/20261227-l%C3%ADbano-israel-reanuda-sus-ataques-tras-haber-matado-al-jefe-militar-de-hezbol%C3%A1"
      }
     ],
     "also": [
@@ -113,77 +108,12 @@
     "section": "international"
    },
    {
-    "title": "Díaz-Canel Díaz-Canel asegura que no habrá «rendición, ni sorpresas» en Cuba tras amenazas de EE.UU.",
-    "summary": "El presidente de Cuba, Miguel Díaz-Canel , aseguró este sábado que en su país son conscientes del «peligro latente de agresión» por parte de Estados Unidos, pero sostuvo que no habrá «rendición, ni sorpresas», en medio del despliegue naval y las maniobras militares estadounidenses cerca a la isla y las amenazas desde Washington de una posible intervención.«Estamos sumamente conscientes de los…",
-    "source": "ABC",
-    "link": "https://www.abc.es/internacional/diazcanel-insiste-dialogo-solucion-diferencias-eeuu-20261226230823-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 11,
-    "date": "2026-12-27T10:10:01+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/26/1512059385-kycH-U401068530360NQF-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Miguel Díaz-Canel: \"Aquí no habrá ni rendición ni sorpresas\"",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b303f2ee4d4d8d3088b458f.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Díaz-Canel asegura que no habrá “rendición, ni sorpresas” en Cuba tras amenazas de EE.UU.",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717355/diaz-canel-asegura-habra-rendicion-sorpresas-cuba-amenazas-ee-uu.html"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "Díaz-Canel asegura que no habrá \"rendición ni sorpresas\" en Cuba tras las amenazas de EEUU",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/cuba-agresion-militar-estados-unidos-1tps_4494376/"
-     },
-     {
-      "source": "France 24",
-      "title": "\"No va a haber rendición, ni sorpresas\": el presidente de Cuba responde a las advertencias de Trump",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington"
-     },
-     {
-      "source": "elDiario.es",
-      "title": "El presidente cubano responde a las amenazas militares de EEUU: \"No va a haber rendición, ni sorpresas\"",
-      "link": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "El presidente de Cuba responde a las amenazas militares de EEUU: \"No va a haber rendición\"",
-      "link": "https://cadenaser.com/nacional/2026/12/26/el-presidente-de-cuba-responde-a-las-amenazas-militares-de-eeuu-no-va-a-haber-rendicion-cadena-ser/"
-     },
-     {
-      "source": "Euronews",
-      "title": "Díaz-Canel asegura que Cuba no se rendirá ante una posible agresión militar de Estados Unidos",
-      "link": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni"
-     },
-     {
-      "source": "El Debate",
-      "title": "Díaz Canel reta a Trump y le recalca que Cuba «no se rendirá» ante una agresión estadounidense",
-      "link": "https://www.eldebate.com/internacional/20261227/diaz-canel-reta-trump-le-recalca-cuba-no-rendira-ante-agresion-estadounidense_495562.html"
-     },
-     {
-      "source": "Europa Press",
-      "title": "Díaz-Canel insiste en el diálogo para una \"solución\" a las \"diferencias\" con EEUU",
-      "link": "https://www.europapress.es/internacional/noticia-diaz-canel-insiste-dialogo-solucion-diferencias-eeuu-20261226225020.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "Díaz-Canel insiste en el diálogo como \"solución\" a las \"diferencias\" con EEUU: \"Cuba no desea la confrontación\"",
-      "link": "https://www.lasexta.com/noticias/internacional/diazcanel-insiste-dialogo-como-solucion-diferencias-eeuu-cuba-desea-confrontacion_202612266b303ac6187d0d4959bffefb.html"
-     }
-    ],
-    "also": [],
-    "section": "international"
-   },
-   {
     "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
     "summary": "El avión ruso, según precisó Kosiniak-Kamysz, volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, lo que no impidió la intervención de los cazas polacos que despegaron de la base militar de Malbork, en el norte de Polonia Finlandia recibe el respaldo de la UE y la OTAN tras señalar como “probable” misil ruso el objeto derribado esta semana Una pareja de…",
     "source": "elDiario.es",
     "link": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Mundo, El Debate aportan menos detalle.",
-    "covered_by": 10,
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
+    "covered_by": 11,
     "date": "2026-12-26T17:28:19+00:00",
     "image": "https://static.eldiario.es/clip/45dd40f1-859d-4e16-8258-fbe5de9d7f7c_16-9-discover-aspect-ratio_default_0.jpg",
     "image_source": "elDiario.es",
@@ -224,71 +154,134 @@
       "link": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html"
      },
      {
-      "source": "El Debate",
-      "title": "Polonia afirma que un dron ruso violó su espacio aéreo al ser desviado por Ucrania",
-      "link": "https://www.eldebate.com/internacional/20261226/polonia-afirma-dron-ruso-violo-espacio-aereo-desviado-ucrania_495561.html"
-     },
-     {
       "source": "Libertad Digital",
       "title": "Polonia intercepta un avión de reconocimiento ruso en el Báltico y halla otro dron caído",
       "link": "https://www.libertaddigital.com/defensa/2026-12-27/polonia-intercepta-un-avion-de-reconocimiento-ruso-en-el-baltico-y-halla-otro-dron-caido-7509966/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Finlandia investiga una presunta violación de su espacio aéreo por un avión militar ruso",
+      "link": "https://www.antena3.com/noticias/mundo/finlandia-investiga-presunta-violacion-espacio-aereo-avion-militar-ruso_202612266b2f9d1aa7447d0a78ca57c2.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Finlandia sospecha que un avión militar ruso violó su espacio aéreo el viernes",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717110/finlandia-sospecha-avion-militar-ruso-espacio-aereo.html"
+     }
+    ],
+    "also": [
+     "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    ],
+    "section": "international"
+   },
+   {
+    "title": "Díaz-Canel Díaz-Canel asegura que no habrá «rendición, ni sorpresas» en Cuba tras amenazas de EE.UU.",
+    "summary": "El presidente de Cuba, Miguel Díaz-Canel , aseguró este sábado que en su país son conscientes del «peligro latente de agresión» por parte de Estados Unidos, pero sostuvo que no habrá «rendición, ni sorpresas», en medio del despliegue naval y las maniobras militares estadounidenses cerca a la isla y las amenazas desde Washington de una posible intervención.«Estamos sumamente conscientes de los…",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/diazcanel-insiste-dialogo-solucion-diferencias-eeuu-20261226230823-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 10,
+    "date": "2026-12-27T10:10:01+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/26/1512059385-kycH-U401068530360NQF-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "El Mundo",
+      "title": "Miguel Díaz-Canel: \"Aquí no habrá ni rendición ni sorpresas\"",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b303f2ee4d4d8d3088b458f.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Díaz-Canel asegura que no habrá “rendición, ni sorpresas” en Cuba tras amenazas de EE.UU.",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717355/diaz-canel-asegura-habra-rendicion-sorpresas-cuba-amenazas-ee-uu.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Díaz-Canel asegura que no habrá \"rendición ni sorpresas\" en Cuba tras las amenazas de EEUU",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/cuba-agresion-militar-estados-unidos-1tps_4494376/"
+     },
+     {
+      "source": "Euronews",
+      "title": "Díaz-Canel asegura que Cuba no se rendirá ante una posible agresión militar de Estados Unidos",
+      "link": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni"
+     },
+     {
+      "source": "El Debate",
+      "title": "Díaz Canel reta a Trump y le recalca que Cuba «no se rendirá» ante una agresión estadounidense",
+      "link": "https://www.eldebate.com/internacional/20261227/diaz-canel-reta-trump-le-recalca-cuba-no-rendira-ante-agresion-estadounidense_495562.html"
+     },
+     {
+      "source": "France 24",
+      "title": "\"No va a haber rendición, ni sorpresas\": el presidente de Cuba responde a las advertencias de Trump",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington"
+     },
+     {
+      "source": "elDiario.es",
+      "title": "El presidente cubano responde a las amenazas militares de EEUU: \"No va a haber rendición, ni sorpresas\"",
+      "link": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "Díaz-Canel insiste en el diálogo para una \"solución\" a las \"diferencias\" con EEUU",
+      "link": "https://www.europapress.es/internacional/noticia-diaz-canel-insiste-dialogo-solucion-diferencias-eeuu-20261226225020.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "Díaz-Canel insiste en el diálogo como \"solución\" a las \"diferencias\" con EEUU: \"Cuba no desea la confrontación\"",
+      "link": "https://www.lasexta.com/noticias/internacional/diazcanel-insiste-dialogo-como-solucion-diferencias-eeuu-cuba-desea-confrontacion_202612266b303ac6187d0d4959bffefb.html"
      }
     ],
     "also": [],
     "section": "international"
    },
    {
-    "title": "Cientos de seguidores de Netanyahu se enfrentan a la Policía y dejan 31 agentes heridos",
-    "summary": "La Policía ha solicitado a los manifestantes que cumplan la ley y \"no conviertan una protesta legal en desórdenes violentos\", y ha advertido que no tolerará \"bloqueos ilegales de carreteras ni acciones que pongan en peligro vidas humanas\" Netanyahu recurre al racismo para incendiar la calle contra el nuevo Gobierno de Israel Cientos de manifestantes que protestaban este sábado en Tel Aviv contra…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/internacional/cientos-seguidores-netanyahu-enfrentan-policia-cortan-autopista-tel-aviv_1_13760216.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
+    "summary": "El grupo estará integrado por 12 senadores y senadoras y será el tercero con mayor representación de la Cámara Alta. Más información: El BNG se une a Adelante Andalucía en el Congreso y forma grupo parlamentario propio",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 8,
-    "date": "2026-12-26T20:22:09+00:00",
-    "image": "https://static.eldiario.es/clip/9ce2e249-8141-4970-89ab-eb217fce430d_16-9-discover-aspect-ratio_default_0_x1345y981.jpg",
-    "image_source": "elDiario.es",
+    "date": "2026-12-27T10:25:51+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432831.jpg?p=w:1706/h:960&h=B58NcGg4",
+    "image_source": "El Español",
     "others": [
      {
-      "source": "laSexta",
-      "title": "Enfrentamientos con la policía y cortes de autopista: Netanyahu arenga a sus seguidores contra el \"Gobierno del engaño\" de Eisenkot",
-      "link": "https://www.lasexta.com/noticias/internacional/enfrentamientos-policia-cortes-autopista-netanyahu-arenga-sus-seguidores-gobierno-engano-eisenkot_202612266b30238fca3ee244ee0c268c.html"
+      "source": "elDiario.es",
+      "title": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+      "link": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html"
      },
      {
-      "source": "La Vanguardia",
-      "title": "Netanyahu clama contra el Gobierno israelí ante sus seguidores, que se enfrentan a la policía",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html"
+      "source": "Cadena SER",
+      "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+      "link": "https://cadenaser.com/nacional/2026/12/27/erc-eh-bildu-y-bng-constituyen-un-grupo-conjunto-en-el-senado-naciones-por-la-soberania-cadena-ser/"
+     },
+     {
+      "source": "20minutos",
+      "title": "EH Bildu, ERC y BNG constituyen un grupo conjunto en el Senado: se llamará Naciones por la Soberanía",
+      "link": "https://www.20minutos.es/nacional/eh-bildu-erc-bng-constituyen-un-grupo-conjunto-senado-se-llamara-naciones-por-soberania_7078006_0.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado bajo el nombre 'Naciones por la Soberanía'",
+      "link": "https://www.lasexta.com/noticias/nacional/erc-bildu-bng-constituyen-grupo-conjunto-senado-nombre-naciones-soberania_202612276b30e0cce379b114e4e5abda.html"
      },
      {
       "source": "El Confidencial",
-      "title": "Seguidores de Netanyahu se enfrentan a la policía y bloquean una autopista durante las protestas contra el Gobierno de Eisenkot",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/seguidores-netanyahu-policia-israel-eisenkot_4494373/"
+      "title": "EH Bildu, ERC y BNG se alían en el Senado y forman el tercer grupo más numeroso de la Cámara",
+      "link": "https://www.elconfidencial.com/espana/2026-12-27/erc-congreso-psoe-senado-frente-amplio_4494410/"
      },
      {
       "source": "La Razón",
-      "title": "Las protestas alentadas por Netanyahu dejan 31 policías heridos y 100 manifestantes detenidos",
-      "link": "https://www.larazon.es/internacional/protestas-alentadas-netanyahu-dejan-31-policias-heridos-100-manifestantes-detenidos_202612276b30c8c8187d0d4959c0c5b1.html"
+      "title": "ERC, BNG y EH-Bildu consolidan su alianza estratégica en el Senado",
+      "link": "https://www.larazon.es/espana/erc-bng-ehbildu-consolidan-alianza-estrategica-senado_202612276b30ea74187d0d4959c0dd6f.html"
      },
      {
       "source": "El Debate",
-      "title": "Las protestas en Tel Aviv contra Eisenkot se saldan con 31 policías heridos y un centenar de detenidos",
-      "link": "https://www.eldebate.com/internacional/20261227/protestas-tel-aviv-contra-eisenkot-saldan-31-policias-heridos-centenar-detenidos_495564.html"
-     },
-     {
-      "source": "El Español",
-      "title": "Netanyahu llama a luchar \"hasta que caiga el Gobierno\" de Eisenkot y sus seguidores se enfrentan a la policía",
-      "link": "https://www.elespanol.com/mundo/oriente-proximo/20261226/netanyahu-llama-luchar-caiga-gobierno-eisenkot-seguidores-enfrentan-policia/1003744507980_0.html"
-     },
-     {
-      "source": "El País",
-      "title": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
-      "link": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
+      "title": "Bildu, ERC y BNG constituyen un grupo conjunto en el Senado denominado 'Naciones por la Soberanía'",
+      "link": "https://www.eldebate.com/espana/20261227/bildu-erc-bng-constituyen-grupo-conjunto-senado-denominado-naciones-soberania_495588.html"
      }
     ],
-    "also": [
-     "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html",
-     "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html"
-    ],
-    "section": "international"
+    "section": "national"
    },
    {
     "title": "El derrumbe parcial de una fachada en Mataró obliga a desalojar tres edificios sin heridos",
@@ -343,86 +336,48 @@
     "section": "mataro"
    },
    {
-    "title": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
-    "summary": "El grupo estará integrado por 12 senadores y senadoras y será el tercero con mayor representación de la Cámara Alta. Más información: El BNG se une a Adelante Andalucía en el Congreso y forma grupo parlamentario propio",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "title": "Illa reivindica el autogobierno y tiende la mano para \"acordar aquello que sea bueno\" para Catalunya",
+    "summary": "El presidente de la Generalitat, Salvador Illa, ha reivindicado el autogobierno y ha llamado a reforzarlo, junto con la lengua y la convivencia, como aquello que es propio de Catalunya: \"Tenderemos la mano para acordar aquello que sea bueno para el país. Sin renunciar a nada de lo que somos. Con serenidad y con firmeza\".",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/catalunya/noticia-illa-reivindica-autogobierno-tiende-mano-acordar-aquello-sea-bueno-catalunya-20261226210645.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 7,
-    "date": "2026-12-27T10:25:51+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432831.jpg?p=w:1706/h:960&h=B58NcGg4",
-    "image_source": "El Español",
+    "date": "2026-12-26T20:06:45+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226210645_120.jpg",
+    "image_source": "Europa Press",
     "others": [
      {
       "source": "elDiario.es",
-      "title": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
-      "link": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
-      "link": "https://cadenaser.com/nacional/2026/12/27/erc-eh-bildu-y-bng-constituyen-un-grupo-conjunto-en-el-senado-naciones-por-la-soberania-cadena-ser/"
-     },
-     {
-      "source": "20minutos",
-      "title": "EH Bildu, ERC y BNG constituyen un grupo conjunto en el Senado: se llamará Naciones por la Soberanía",
-      "link": "https://www.20minutos.es/nacional/eh-bildu-erc-bng-constituyen-un-grupo-conjunto-senado-se-llamara-naciones-por-soberania_7078006_0.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado bajo el nombre 'Naciones por la Soberanía'",
-      "link": "https://www.lasexta.com/noticias/nacional/erc-bildu-bng-constituyen-grupo-conjunto-senado-nombre-naciones-soberania_202612276b30e0cce379b114e4e5abda.html"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "EH Bildu, ERC y BNG se alían en el Senado y forman el tercer grupo más numeroso de la Cámara",
-      "link": "https://www.elconfidencial.com/espana/2026-12-27/erc-congreso-psoe-senado-frente-amplio_4494410/"
+      "title": "Illa se compromete a reforzar el autogobierno, el catalán y la convivencia en su mensaje de Navidad",
+      "link": "https://www.eldiario.es/catalunya/illa-compromete-reforzar-autogobierno-catalan-convivencia-mensaje-navidad_1_13760183.html"
      },
      {
       "source": "El Debate",
-      "title": "Bildu, ERC y BNG constituyen un grupo conjunto en el Senado denominado 'Naciones por la Soberanía'",
-      "link": "https://www.eldebate.com/espana/20261227/bildu-erc-bng-constituyen-grupo-conjunto-senado-denominado-naciones-soberania_495588.html"
-     }
-    ],
-    "section": "national"
-   },
-   {
-    "title": "Muere un montañero en la cumbre del Veleta en Sierra Nevada y su hijo resulta herido",
-    "summary": "Un montañero de 53 años de edad ha muerto y su hijo, de 18, ha resultado herido tras sufrir ambos una caída mientras realizaban senderismo en la cumbre del Veleta en Sierra Nevada (Granada) . El accidente se produjo en la tarde del sábado, como ha informado a primera hora de la mañana en un comunicado el 112, servicio perteneciente a la Agencia de Emergencias de Andalucía. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/sociedad/muere-montanero-cumbre-veleta-sierra-nevada-hijo-resulta-herido-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 6,
-    "date": "2026-12-27T10:26:26+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2026/12/27/6F678ED3-69E7-4A6A-9CBF-4A107C7EC3B0/imagen-archivo-rescate_96.jpg?crop=1371,771,x0,y13&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
-    "others": [
-     {
-      "source": "Antena 3",
-      "title": "Muere un montañero de 53 años en Sierra Nevada y su hijo resulta herido",
-      "link": "https://www.antena3.com/noticias/deportes/muere-montanero-53-anos-sierra-nevada-hijo-resulta-herido_202612276b30d43ea7447d0a78cb684e.html"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "Muere un montañero de 53 años en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
-      "link": "https://www.elconfidencial.com/espana/2026-12-27/montanero-muere-caida-veleta-son-nevada-1tna-1tps_4494401/"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Muere un montañero en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
-      "link": "https://www.elmundo.es/andalucia/2026/12/27/6b30d2fafc6c835a658b4570.html"
+      "title": "Illa usa su mensaje de Navidad para advertir a Feijóo de su compromiso con el «autogobierno» y el catalán",
+      "link": "https://www.eldebate.com/espana/cataluna/20261227/illa-usa-mensaje-navidad-advertir-feijoo-compromiso-autogobierno-catalan_495605.html"
      },
      {
       "source": "20minutos",
-      "title": "Muere un montañero en Sierra Nevada y su hijo resulta herido tras permanecer varias horas colgado de una cuerda",
-      "link": "https://www.20minutos.es/andalucia/granada/muere-un-montanero-sierra-nevada-su-hijo-resulta-herido-tras-permanecer-varias-horas-colgado-una-cuerda_7078004_0.html"
+      "title": "Illa reivindica el autogobierno en su mensaje de Navidad y tiende la mano para \"acordar aquello que sea bueno\" para Cataluña",
+      "link": "https://www.20minutos.es/cataluna/illa-reivindica-autogobierno-su-mensaje-navidad-tiende-mano-para-acordar-aquello-que-sea-bueno-para-cataluna_7077973_0.html"
      },
      {
-      "source": "El Debate",
-      "title": "Muere un montañero al sufrir una caída en la cumbre del Veleta de Sierra Nevada",
-      "link": "https://www.eldebate.com/espana/andalucia/20261227/muere-montanero-sufrir-caida-cumbre-veleta-sierra-nevada_495577.html"
+      "source": "HuffPost",
+      "title": "Illa promete reforzar el autogobierno y el catalán ante la llegada de PP y Vox al Gobierno y reivindica una Cataluña \"normalizada\"",
+      "link": "https://www.huffingtonpost.es/politica/illa-promete-reforzar-autogobierno-catalan-llegada-pp-vox-gobierno-reivindica-cataluna-normalizada-f202612.html"
+     },
+     {
+      "source": "El País",
+      "title": "Salvador Illa promete “serenidad y firmeza” para “reforzar el autogobierno” ante un pacto del PP y Vox",
+      "link": "https://elpais.com/espana/catalunya/2026-12-26/salvador-illa-promete-serenidad-y-firmeza-para-reforzar-el-autogobierno-ante-un-pacto-del-pp-y-vox.html"
+     },
+     {
+      "source": "Catalunya Press",
+      "title": "Illa crida a acordar allò que sigui bo per a Catalunya",
+      "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-26/6145990-illa-crida-acordar-all-sigui-bo-per-catalunya"
      }
     ],
+    "also": [],
     "section": "national"
    },
    {
@@ -465,44 +420,44 @@
     "section": "national"
    },
    {
-    "title": "Illa reivindica el autogobierno y tiende la mano para \"acordar aquello que sea bueno\" para Catalunya",
-    "summary": "El presidente de la Generalitat, Salvador Illa, ha reivindicado el autogobierno y ha llamado a reforzarlo, junto con la lengua y la convivencia, como aquello que es propio de Catalunya: \"Tenderemos la mano para acordar aquello que sea bueno para el país. Sin renunciar a nada de lo que somos. Con serenidad y con firmeza\".",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/catalunya/noticia-illa-reivindica-autogobierno-tiende-mano-acordar-aquello-sea-bueno-catalunya-20261226210645.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
+    "summary": "Serbia elige este domingo a su nuevo presidente en unos comicios que deberían confirmar el dominio de la Lista Estudiantil, mayoritaria en el Parlamento desde noviembre, en medio de las dudas y el impacto por la reciente explosión de una fábrica de armamento que dejó veinte muertos.Los 8.300 puestos electorales abrieron a las 07H00 (06H00 GMT) para acoger a los 6,4 millones de electores de este…",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 6,
-    "date": "2026-12-26T20:06:45+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226210645_120.jpg",
-    "image_source": "Europa Press",
+    "date": "2026-12-27T10:56:08+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/27/serbia-R3qzYX65oNM4YZ92KSphVQM-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
     "others": [
      {
-      "source": "elDiario.es",
-      "title": "Illa se compromete a reforzar el autogobierno, el catalán y la convivencia en su mensaje de Navidad",
-      "link": "https://www.eldiario.es/catalunya/illa-compromete-reforzar-autogobierno-catalan-convivencia-mensaje-navidad_1_13760183.html"
+      "source": "France 24",
+      "title": "Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
+      "link": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil"
      },
      {
-      "source": "20minutos",
-      "title": "Illa reivindica el autogobierno en su mensaje de Navidad y tiende la mano para \"acordar aquello que sea bueno\" para Cataluña",
-      "link": "https://www.20minutos.es/cataluna/illa-reivindica-autogobierno-su-mensaje-navidad-tiende-mano-para-acordar-aquello-que-sea-bueno-para-cataluna_7077973_0.html"
+      "source": "RFI Español",
+      "title": "Serbia elige presidente tras la mortífera explosión y ola de cambio en las legislativas",
+      "link": "https://www.rfi.fr/es/europa/20261226-serbia-elige-presidente-tras-la-mort%C3%ADfera-explosi%C3%B3n-y-ola-de-cambio-en-las-legislativas"
      },
      {
-      "source": "HuffPost",
-      "title": "Illa promete reforzar el autogobierno y el catalán ante la llegada de PP y Vox al Gobierno y reivindica una Cataluña \"normalizada\"",
-      "link": "https://www.huffingtonpost.es/politica/illa-promete-reforzar-autogobierno-catalan-llegada-pp-vox-gobierno-reivindica-cataluna-normalizada-f202612.html"
+      "source": "Euronews",
+      "title": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
+      "link": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d"
      },
      {
       "source": "El País",
-      "title": "Salvador Illa promete “serenidad y firmeza” para “reforzar el autogobierno” ante un pacto del PP y Vox",
-      "link": "https://elpais.com/espana/catalunya/2026-12-26/salvador-illa-promete-serenidad-y-firmeza-para-reforzar-el-autogobierno-ante-un-pacto-del-pp-y-vox.html"
+      "title": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
+      "link": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html"
      },
      {
-      "source": "Catalunya Press",
-      "title": "Illa crida a acordar allò que sigui bo per a Catalunya",
-      "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-26/6145990-illa-crida-acordar-all-sigui-bo-per-catalunya"
+      "source": "Cadena SER",
+      "title": "Los estudiantes serbios buscan completar su acceso al poder en las elecciones presidenciales",
+      "link": "https://cadenaser.com/nacional/2026/12/27/los-estudiantes-serbios-buscan-completar-su-ascenso-al-poder-en-las-elecciones-presidenciales-cadena-ser/"
      }
     ],
     "also": [],
-    "section": "national"
+    "section": "international"
    },
    {
     "title": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
@@ -545,6 +500,107 @@
     "section": "barcelona"
    },
    {
+    "title": "Muere un montañero en la cumbre del Veleta en Sierra Nevada y su hijo resulta herido",
+    "summary": "Un montañero de 53 años de edad ha muerto y su hijo, de 18, ha resultado herido tras sufrir ambos una caída mientras realizaban senderismo en la cumbre del Veleta en Sierra Nevada (Granada) . El accidente se produjo en la tarde del sábado, como ha informado a primera hora de la mañana en un comunicado el 112, servicio perteneciente a la Agencia de Emergencias de Andalucía. ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/sociedad/muere-montanero-cumbre-veleta-sierra-nevada-hijo-resulta-herido-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-27T10:26:26+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2026/12/27/6F678ED3-69E7-4A6A-9CBF-4A107C7EC3B0/imagen-archivo-rescate_96.jpg?crop=1371,771,x0,y13&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "Antena 3",
+    "others": [
+     {
+      "source": "Antena 3",
+      "title": "Muere un montañero de 53 años en Sierra Nevada y su hijo resulta herido",
+      "link": "https://www.antena3.com/noticias/deportes/muere-montanero-53-anos-sierra-nevada-hijo-resulta-herido_202612276b30d43ea7447d0a78cb684e.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Muere un montañero de 53 años en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
+      "link": "https://www.elconfidencial.com/espana/2026-12-27/montanero-muere-caida-veleta-son-nevada-1tna-1tps_4494401/"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Muere un montañero en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
+      "link": "https://www.elmundo.es/andalucia/2026/12/27/6b30d2fafc6c835a658b4570.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Muere un montañero en Sierra Nevada y su hijo resulta herido tras permanecer varias horas colgado de una cuerda",
+      "link": "https://www.20minutos.es/andalucia/granada/muere-un-montanero-sierra-nevada-su-hijo-resulta-herido-tras-permanecer-varias-horas-colgado-una-cuerda_7078004_0.html"
+     }
+    ],
+    "section": "national"
+   },
+   {
+    "title": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
+    "summary": "El líder del PP señala que \"es compatible la discrepancia ideológica con el respeto\". Más información: Adelante Andalucía debutará en el Congreso boicoteando las consultas del Rey como un partido separatista más",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-27T11:18:21+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432846.jpg?p=c:2786:1569:nowe:711:169/w:1706/h:960&h=HXx1uVxp",
+    "image_source": "El Español",
+    "others": [
+     {
+      "source": "The Objective",
+      "title": "Feijóo critica el plantón al Rey: «No se puede disfrazar de rebeldía lo que es mala educación»",
+      "link": "https://theobjective.com/espana/politica/2026-12-27/feijoo-consultas-rey-postura/"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "Feijóo reclama a los partidos que no acudirán a la ronda de consultas que se reúnan con el rey: \"No se puede disfrazar de rebeldía lo que es mala educación\"",
+      "link": "https://cadenaser.com/nacional/2026/12/27/feijoo-reclama-a-los-partidos-que-no-acudiran-a-la-ronda-de-consultas-que-se-reunan-con-el-rey-no-se-puede-disfrazar-de-rebeldia-lo-que-es-mala-educacion-cadena-ser/"
+     },
+     {
+      "source": "laSexta",
+      "title": "Feijóo pide a los grupos que darán plantón al rey que \"reconsideren su posición\": \"No hay épica en la desconsideración\"",
+      "link": "https://www.lasexta.com/noticias/nacional/feijoo-pide-grupos-que-daran-planton-rey-que-reconsideren-posicion-hay-epica-desconsideracion_202612276b30e7cf182d56027db9f816.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "Feijóo pide a los grupos que no van a ir a la ronda de consultas del Rey que reconsideren su posición",
+      "link": "https://www.eldebate.com/espana/casa-real/20261227/feijoo-pide-grupos-no-ronda-consultas-rey-reconsideren-posicion_495590.html"
+     }
+    ],
+    "also": [],
+    "section": "national"
+   },
+   {
+    "title": "Barcelona obre expedient a Vandor per 516.000 euros",
+    "summary": "L’Ajuntament ha incoat un expedient sancionador al fons Vandor per un presumpte incompliment de la reserva del 30% d’habitatge protegit en un bloc del carrer Rocafort, a l’Eixample, amb una proposta de multa de 516.000 euros.",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/municipis/2026-12-27/6146222-barcelona-obre-expedient-vandor-per-516000-euros",
+    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Ajuntament de Barcelona usa un tono más sensacionalista.",
+    "covered_by": 4,
+    "date": "2026-12-27T11:50:28+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8288036",
+    "image_source": "Catalunya Press",
+    "others": [
+     {
+      "source": "Ajuntament de Barcelona",
+      "title": "[INCLOU MATERIAL AUDIOVISUAL] Barcelona incoa una multa nova de 516.000€ al fons Vandor per incompliment de la reserva del 30% en una finca del carrer de Rocafort",
+      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/27/inclou-material-audiovisual-barcelona-incoa-una-multa-nova-de-516-000e-al-fons-vandor-per-incompliment-de-la-reserva-del-30-en-una-finca-del-carrer-de-rocafort/"
+     },
+     {
+      "source": "Betevé",
+      "title": "S’inicia el procés per multar amb mig milió d’euros el fons Vandor per incomplir la reserva del 30 %",
+      "link": "https://beteve.cat/economia/barcelona-obre-expedient-sancionador-vandor-reserva-30-per-cent-rocafort/"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Multa de medio millón de euros en Barcelona: el Ayuntamiento acorrala al fondo Vandor por saltarse la reserva del 30% de vivienda protegida",
+      "link": "https://metropoliabierta.elespanol.com/eixample/20261227/multa-medio-millon-euros-barcelona-ayuntamiento-acorrala-fondo-vandor-saltarse-reserva-vivienda-protegida/1003742823618_0.html"
+     }
+    ],
+    "also": [],
+    "section": "barcelona"
+   }
+  ],
+  "national": [
+   {
     "title": "Detenido en Teruel por captar a menores con falsas ofertas para obtener fotos sexuales",
     "summary": "La Guardia Civil ha detenido a un hombre de 29 años en la provincia de Teruel como presunto autor de un delito de corrupción de menores […]",
     "source": "The Objective",
@@ -570,70 +626,6 @@
       "title": "Detenido en Teruel un hombre de 29 años por utilizar falsas ofertas de modelaje para conseguir imágenes sexuales de menores",
       "link": "https://cadenaser.com/aragon/2026/12/27/detenido-en-teruel-un-hombre-de-29-anos-por-utilizar-falsas-ofertas-de-modelaje-para-conseguir-imagenes-sexuales-de-menores-ser-teruel/"
      }
-    ],
-    "section": "national"
-   },
-   {
-    "title": "Barcelona bat el rècord de temperatura màxima de desembre amb 22,6 °C durant la nit de Nadal",
-    "summary": "L’Observatori Fabra de Barcelona va batre el seu rècord de temperatura màxima de desembre amb 22,6 °C durant la nit de Nadal, segons ha informat el Servei Meteorològic de Catalunya.",
-    "source": "Ara",
-    "link": "https://www.ara.cat/societat/canvi-climatic/barcelona-bat-record-temperatura-maxima-desembre-22-6oc-durant-nit-nadal_25_5954131.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-26T10:47:11+00:00",
-    "image": "https://static1.ara.cat/clip/838f17a8-17a8-4e20-97b9-3548513fea03_source-aspect-ratio_default_0.jpg",
-    "image_source": "Ara",
-    "others": [
-     {
-      "source": "Catalunya Press",
-      "title": "Barcelona bat el seu rècord de calor al desembre",
-      "link": "https://www.catalunyapress.cat/article/municipis/2026-12-26/6145791-barcelona-bat-seu-rcord-calor-desembre"
-     },
-     {
-      "source": "El Nacional",
-      "title": "Nadal amb rècord de temperatura a Catalunya: nit tropical a l'Empordà",
-      "link": "https://www.elnacional.cat/ca/sostenibilitat/nadal-record-temperatura-catalunya-nit-tropical-emporda_1745262_102.html"
-     },
-     {
-      "source": "Tot Barcelona",
-      "title": "Barcelona ha tingut el Nadal més calorós de la seva història",
-      "link": "https://www.totbarcelona.cat/societat/nadal-mes-calor-hostoria-barcelona-763502/"
-     }
-    ],
-    "also": [],
-    "section": "barcelona"
-   }
-  ],
-  "national": [
-   {
-    "title": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
-    "summary": "El líder del PP señala que \"es compatible la discrepancia ideológica con el respeto\". Más información: Adelante Andalucía debutará en el Congreso boicoteando las consultas del Rey como un partido separatista más",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-27T11:18:21+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432846.jpg?p=c:2786:1569:nowe:711:169/w:1706/h:960&h=HXx1uVxp",
-    "image_source": "El Español",
-    "others": [
-     {
-      "source": "Cadena SER",
-      "title": "Feijóo reclama a los partidos que no acudirán a la ronda de consultas que se reúnan con el rey: \"No se puede disfrazar de rebeldía lo que es mala educación\"",
-      "link": "https://cadenaser.com/nacional/2026/12/27/feijoo-reclama-a-los-partidos-que-no-acudiran-a-la-ronda-de-consultas-que-se-reunan-con-el-rey-no-se-puede-disfrazar-de-rebeldia-lo-que-es-mala-educacion-cadena-ser/"
-     },
-     {
-      "source": "laSexta",
-      "title": "Feijóo pide a los grupos que darán plantón al rey que \"reconsideren su posición\": \"No hay épica en la desconsideración\"",
-      "link": "https://www.lasexta.com/noticias/nacional/feijoo-pide-grupos-que-daran-planton-rey-que-reconsideren-posicion-hay-epica-desconsideracion_202612276b30e7cf182d56027db9f816.html"
-     },
-     {
-      "source": "El Debate",
-      "title": "Feijóo pide a los grupos que no van a ir a la ronda de consultas del Rey que reconsideren su posición",
-      "link": "https://www.eldebate.com/espana/casa-real/20261227/feijoo-pide-grupos-no-ronda-consultas-rey-reconsideren-posicion_495590.html"
-     }
-    ],
-    "also": [
-     "https://www.elespanol.com/espana/politica/20261227/adelante-andalucia-debutara-congreso-boicoteando-consultas-rey-partido-separatista/1003744507892_0.html"
     ]
    },
    {
@@ -656,6 +648,52 @@
       "source": "20minutos",
       "title": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
       "link": "https://www.20minutos.es/andalucia/malaga/un-hombre-muere-atropellado-tras-sufrir-un-accidente-un-tunel-7-malaga_7077978_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Investigadores de la UPV desarrollan una tecnología que mejora la calidad de las resonancias cerebrales clínicas",
+    "summary": "CAHAL es una herramienta de IA capaz de recuperar detalles anatómicos difíciles de distinguir en imágenes de baja resolución, sin alterar las estructuras cerebrales originales",
+    "source": "Cadena SER",
+    "link": "https://cadenaser.com/comunitat-valenciana/2026/12/27/investigadores-de-la-upv-desarrollan-una-tecnologia-que-mejora-la-calidad-de-las-resonancias-cerebrales-clinicas-radio-valencia/",
+    "why": "Elegimos Cadena SER porque tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-27T09:39:52+00:00",
+    "image": "https://cadenaser.com/resizer/v2/3UC2267FTJHLTID4IKLVSRN6R4.JPG?auth=3c4576cde92c893ea617137b0eeef3a7594dcf31a51cfb3196e0d7a5e3a72d81&width=3872&height=2592&smart=true",
+    "image_source": "Cadena SER",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "La UPV mejora con IA la calidad de las resonancias cerebrales para detectar el alzheimer",
+      "link": "https://www.larazon.es/comunidad-valenciana/upv-mejora-calidad-resonancias-cerebrales-detectar-alzheimer_202612276b30e10ae379b114e4e5abf7.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "La IA mejora las resonancias cerebrales para detectar el alzhéimer gracias a investigadores españoles",
+      "link": "https://www.eldebate.com/sociedad/20261227/ia-mejora-resonancias-cerebrales-detectar-alzheimer-gracias-investigadores-espanoles_495586.html"
+     }
+    ]
+   },
+   {
+    "title": "Muere una mujer atropellada en la autopista de Llucmajor, a la altura del aeropuerto de Palma",
+    "summary": "El accidente, ocurrido en sentido Palma, ha provocado una colisión múltiple entre cinco vehículos que ha dejado varios heridos leves",
+    "source": "Cadena SER",
+    "link": "https://cadenaser.com/baleares/2026/12/27/muere-una-mujer-atropellada-en-la-autopista-de-llucmajor-a-la-altura-del-aeropuerto-de-palma-radio-mallorca/",
+    "why": "Elegimos Cadena SER porque tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-27T10:40:25+00:00",
+    "image": "https://cadenaser.com/resizer/v2/OBG2XXKS7NOFVBAGIUIECMISQU.jpg?auth=16460905caa909d81b4c8bc4fcdaae3b98a29becfa6049249436329a798b3661&width=770&height=578&smart=true",
+    "image_source": "Cadena SER",
+    "others": [
+     {
+      "source": "El Confidencial",
+      "title": "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor (Palma)",
+      "link": "https://www.elconfidencial.com/espana/2026-12-27/mujer-atropellada-autopista-llucmajor-1tna-1tps_4494400/"
+     },
+     {
+      "source": "20minutos",
+      "title": "Muere atropellada una mujer que deambulaba por la autopista en Mallorca",
+      "link": "https://www.20minutos.es/baleares/muere-atropellada-una-mujer-que-deambulaba-por-autopista-mallorca_7078000_0.html"
      }
     ]
    },
@@ -696,6 +734,42 @@
     ]
    },
    {
+    "title": "La lucha contra el yihadismo marca récord en 2026 con 125 detenidos, nueve de ellos menores de edad",
+    "summary": "La legislatura deja un total de 338 detenidos en la lucha contra el yihadismo y otros 32 relacionados con otros grupos terroristas de carácter internacional.",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/espana/lucha-yihadismo-marca-record-2026-125-detenidos-nueve-ellos-menores-edad_202612276b30ea69182d56027db9fa4b.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-27T11:37:29+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2020/10/02/ADEAA420-2ABB-4C9D-8C0B-1D91BBCBB7B3/96.jpg?crop=720,405,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "El yihadismo marca récords en España en 2026: 125 detenidos, nueve de ellos menores de edad",
+      "link": "https://www.eldebate.com/espana/20261227/yihadismo-marca-records-espana-2026-125-detenidos-nueve-ellos-menores-edad_495595.html"
+     }
+    ]
+   },
+   {
+    "title": "Denunciado el piloto de MotoGP Diogo Moreira por conducir ebrio y embestir a media docena de vehículos en Lleida",
+    "summary": "El piloto brasileño superaba la tasa de alcoholemia permitida y recibió una sanción de 500 euros y cuatro puntos en su carné de conducir",
+    "source": "Cadena SER",
+    "link": "https://cadenaser.com/nacional/2026/12/27/denunciado-el-piloto-de-motogp-diogo-moreira-por-conducir-ebrio-y-embestir-a-media-docena-de-vehiculos-en-lleida-cadena-ser/",
+    "why": "Elegimos Cadena SER porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T10:41:09+00:00",
+    "image": "https://cadenaser.com/resizer/v2/3RWKOBXZMRGZJC2SPOGRPRV7BY.jpg?auth=e80a0ec0a0c1c3895be69627f9194810dc6175cffbd6c6e41145fa72ad7de201&width=7000&height=4666&smart=true",
+    "image_source": "Cadena SER",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "El piloto de MotoGP Diogo Moreira, denunciado por conducir ebrio y chocar contra media docena de vehículos en Lleida",
+      "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/piloto-motogp-diogo-moreira-denunciado-por-conducir-ebrio-chocar-contra-media-docena-vehiculos-lleida_7078008_0.html"
+     }
+    ]
+   },
+   {
     "title": "Herido un joven tras caer desde un puente a un torrente en Palma",
     "summary": "Un joven de 25 años ha resultado herido la madrugada de este domingo al precipitarse desde un puente de unos tres metros de altura y caer […]",
     "source": "The Objective",
@@ -710,6 +784,42 @@
       "source": "El Confidencial",
       "title": "Herido un joven al precipitarse desde un puente de tres metros de altura y caer a un torrente en Palma",
       "link": "https://www.elconfidencial.com/espana/2026-12-27/joven-herido-caida-puente-palma-1tna-1tps_4494385/"
+     }
+    ]
+   },
+   {
+    "title": "Muere en el hospital el hombre de 30 años apuñalado en plena calle en Madrid",
+    "summary": "Los hechos ocurrieron sobre las 21.50 horas del sábado en el cruce entre el paseo Marcelino Camacho y la calle Carlos Paíno",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/madrid/muere-hospital-hombre-30-anos-apunalado-plena-calle-madrid_202612276b30e853187d0d4959c0db22.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T11:28:35+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/56272BF8-67A6-4789-8888-3B5979D068B2/96.jpg?crop=1600,900,x0,y150&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Muere en el hospital el hombre de 30 años apuñalado en el cuello en plena calle de Madrid",
+      "link": "https://www.20minutos.es/madrid/herido-gravedad-un-hombre-30-anos-madrid-tras-recibir-una-punalada-paseo-marcelino-camacho_7077988_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Muere un motorista de 32 años en Fuente Álamo (Murcia)",
+    "summary": "Los sanitarios que se desplazaron en el lugar de los hechos no pudieron reanimarlo y se investigan las causas del suceso",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/espana/2026-12-27/motorista-muere-accidente-trafico-murcia-1tna-1tps_4494404/",
+    "why": "Elegimos El Confidencial porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T11:29:00+01:00",
+    "image": "https://images.ecestaticos.com/DecTJvevpzOmj_fEbeVgUT440-g=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5ec%2Ff0f%2Fddf%2F5ecf0fddf4df2146cbe2870e12276108.jpg",
+    "image_source": "El Confidencial",
+    "others": [
+     {
+      "source": "Cadena SER",
+      "title": "Fallece un motorista de 32 años en Fuente Álamo",
+      "link": "https://cadenaser.com/murcia/2026/12/27/fallece-un-motorista-de-32-anos-en-fuente-alamo-radio-murcia/"
      }
     ]
    },
@@ -732,20 +842,38 @@
     ]
    },
    {
-    "title": "Investigadores de la UPV desarrollan una tecnología que mejora la calidad de las resonancias cerebrales clínicas",
-    "summary": "CAHAL es una herramienta de IA capaz de recuperar detalles anatómicos difíciles de distinguir en imágenes de baja resolución, sin alterar las estructuras cerebrales originales",
-    "source": "Cadena SER",
-    "link": "https://cadenaser.com/comunitat-valenciana/2026/12/27/investigadores-de-la-upv-desarrollan-una-tecnologia-que-mejora-la-calidad-de-las-resonancias-cerebrales-clinicas-radio-valencia/",
-    "why": "Elegimos Cadena SER porque tiene un titular claro y sobrio.",
+    "title": "Muere un joven de 35 años tras salirse con su coche de la carretera y dar varias vueltas de campana en Segovia",
+    "summary": "El fatal siniestro se ha producido esta madrugada en la SG -211 a la altura del municipio segoviano de Mozoncillo",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/castilla-y-leon/muere-joven-35-anos-salirse-coche-carretera-dar-varias-vueltas-campana-segovia_202612276b30df55187d0d4959c0d38d.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 2,
-    "date": "2026-12-27T09:39:52+00:00",
-    "image": "https://cadenaser.com/resizer/v2/3UC2267FTJHLTID4IKLVSRN6R4.JPG?auth=3c4576cde92c893ea617137b0eeef3a7594dcf31a51cfb3196e0d7a5e3a72d81&width=3872&height=2592&smart=true",
-    "image_source": "Cadena SER",
+    "date": "2026-12-27T10:50:13+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2021/07/25/2FA9A26C-6465-4BA1-BBC6-13A71E6B7F78/96.jpg?crop=680,383,x0,y37&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
     "others": [
      {
-      "source": "La Razón",
-      "title": "La UPV mejora con IA la calidad de las resonancias cerebrales para detectar el alzheimer",
-      "link": "https://www.larazon.es/comunidad-valenciana/upv-mejora-calidad-resonancias-cerebrales-detectar-alzheimer_202612276b30e10ae379b114e4e5abf7.html"
+      "source": "El Debate",
+      "title": "Muere un hombre tras salirse de la carretera con su coche en Mozoncillo (Segovia)",
+      "link": "https://www.eldebate.com/espana/castilla-y-leon/20261227/muere-hombre-salirse-carretera-coche-mozoncillo-segovia_495598.html"
+     }
+    ]
+   },
+   {
+    "title": "La Guardia Civil detiene a tres personas por cometer multitud de estafas en el ámbito de las apuestas deportivas",
+    "summary": "La actividad desarrollada por este grupo criminal habría generado un beneficio en torno a 160.000 euros",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/madrid/guardia-civil-detiene-tres-personas-cometer-multitud-estafas-ambito-apuestas-deportivas_202612276b30edc4a7447d0a78cb7d0c.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T11:51:48+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/4DC8B8C8-534C-41BE-9F9D-77CCA2BA474E/96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "The Objective",
+      "title": "Tres detenidos en Barcelona y Alicante por estafas en apuestas deportivas",
+      "link": "https://theobjective.com/sociedad/suceso/2026-12-27/detenidos-barcelona-alicante-estafas-apuestas/"
      }
     ]
    },
@@ -786,40 +914,16 @@
     ]
    },
    {
-    "title": "Buscan al autor del apuñalamiento mortal de un hombre en Carabanchel",
-    "summary": "En el lugar fue localizado un cuchillo de grandes dimensiones con el que, al parecer, se había llevado a cabo la agresión",
-    "source": "La Razón",
-    "link": "https://www.larazon.es/madrid/buscar-autor-apunalamiento-mortal-hombre-carabanchel_202612276b30de93ca3ee244ee0cfdeb.html",
-    "why": "Elegimos La Razón porque tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-27T10:46:59+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/26/C486E144-5A3F-4D5A-9AF1-7BF263304FA1/96.jpg?crop=682,384,x0,y64&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "La Razón",
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "Se busca al autor de un apuñalamiento mortal de un hombre en el distrito de Carabanchel",
-      "link": "https://www.lavanguardia.com/local/madrid/20261227/11717570/busca-autor-apunalamiento-mortal-hombre-distrito-carabanchel.html"
-     }
-    ]
-   },
-   {
-    "title": "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor",
-    "summary": "También se produjo un choque en cadena con otros tres vehículos; la Guardia Civil intenta esclarecer lo ocurrido",
-    "source": "El Confidencial",
-    "link": "https://www.elconfidencial.com/espana/2026-12-27/mujer-muere-atropellada-autopista-llucmajor-1tna-1tps_4494393/",
-    "why": "Elegimos El Confidencial porque tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-27T09:40:00+01:00",
-    "image": "https://images.ecestaticos.com/r-mAL-17h2nrDboEBkZ373q6X10=/0x0:1920x1097/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff00%2Fa47%2F467%2Ff00a474670f90303dd215c6df4afa368.jpg",
-    "image_source": "El Confidencial",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Muere atropellada una mujer que deambulaba por la autopista en Mallorca",
-      "link": "https://www.20minutos.es/baleares/muere-atropellada-una-mujer-que-deambulaba-por-autopista-mallorca_7078000_0.html"
-     }
-    ]
+    "title": "Récord Guinness para el muérdago de Navidad: posee el genoma vegetal más grande secuenciado y ensamblado hasta ahora",
+    "summary": "Con una cifra de 94.000 millones de letras de ADN, la información genética de esta especie supera en más de 30 veces el tamaño del genoma humano Un extraño molusco lleva miles de bacterias en pequeñas esferas y los científicos acaban de descubrirlo El árbol de Navidad más grande del mundo está en Italia: conoce la peculiar tradición y localidad que lo alberga El muérdago europeo ( Viscum album ),…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/spin/record-guinness-muerdago-navidad-posee-genoma-vegetal-grande-secuenciado-ensamblado-ahora-pm_1_13759582.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T10:30:07+00:00",
+    "image": "https://static.eldiario.es/clip/2e7ebec9-b678-494b-8b05-cfb099554f91_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
+    "others": []
    },
    {
     "title": "Juzgan a un anciano de 80 años en Granada por pactar un matrimonio para tener una esclava sexual",
@@ -840,14 +944,14 @@
     ]
    },
    {
-    "title": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-    "summary": "Pedro Sánchez adelantó las elecciones generales con un planteamiento plebiscitario. O yo o la extrema derecha. La movilización masiva y el contundente resultado de las urnas: 13,7 millones de personas optaron por una mayoría de PP-Vox lanzaron un mensaje nítido. Un voto de castigo, un voto destituyente para que el hasta entonces presidente abandonara el poder. Sánchez supo leer el veredicto…",
+    "title": "Luis Zahera: «A mi generación nos enseñaron a trabajar de un modo en el que descansar no es una opción»",
+    "summary": "A sus 60 años, Luis Zahera atraviesa uno de los mejores momentos de su carrera profesional. Ganador de dos premios Goya y convertido en uno de los rostros más habituales del cine y las series españolas, el actor gallego reconoce que tiene una asignatura pendiente: aprender a decir que no.Sobre ello reflexionó el pasado mes de abril durante una entrevista con Pablo Motos en 'El Hormiguero', en…",
     "source": "ABC",
-    "link": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
+    "link": "https://www.abc.es/gente/luis-zahera-anos-generacion-ensenaron-trabajar-modo-20261227103000-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-27T11:15:25+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg",
+    "date": "2026-12-27T11:24:34+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/27/1-RmUI00jKa0w11Dl6EazcoUI-1200x840@diario_abc.PNG",
     "image_source": "ABC",
     "others": []
    },
@@ -868,6 +972,18 @@
       "link": "https://www.larazon.es/sociedad/hombre-intenta-apunalar-otro-cuchillo-cocina-robarle-movil-fiesta_202612276b30de26a7447d0a78cb6eeb.html"
      }
     ]
+   },
+   {
+    "title": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
+    "summary": "Pedro Sánchez adelantó las elecciones generales con un planteamiento plebiscitario. O yo o la extrema derecha. La movilización masiva y el contundente resultado de las urnas: 13,7 millones de personas optaron por una mayoría de PP-Vox lanzaron un mensaje nítido. Un voto de castigo, un voto destituyente para que el hasta entonces presidente abandonara el poder. Sánchez supo leer el veredicto…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T11:15:25+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1520905374-R8xBuHd2n1xNYjAPGaYN38J-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": []
    },
    {
     "title": "El forense que hizo la autopsia a Maradona: «Siempre creí que se le podía haber salvado. Le dejaron morir»",
@@ -946,6 +1062,24 @@
     "image": "https://s1.abcstatics.com/abc/www/multimedia/loteria-de-navidad/2026/12/27/kiko-pantoja-navidad-RFNVqfYbWPJRjJgQoQztK3O-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": []
+   },
+   {
+    "title": "El mensaje de Navidad del rey Felipe VI alcanza el 66,1% de audiencia, su mejor cuota desde 2020",
+    "summary": "El decimotercer mensaje de Nochebuena del rey Felipe VI fue seguido por una audiencia media de 5.539.000 espectadores y obtuvo […]",
+    "source": "El Independiente",
+    "link": "https://www.elindependiente.com/series-y-television/2026/12/26/el-mensaje-de-navidad-de-felipe-vi-alcanza-el-661-de-audiencia-su-mejor-cuota-desde-2020/",
+    "why": "Elegimos El Independiente porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T08:01:52+00:00",
+    "image": "https://www.elindependiente.com/wp-content/uploads/2026/12/rey-mansaje-navidad-20261224-03-1400x808.jpg",
+    "image_source": "El Independiente",
+    "others": [
+     {
+      "source": "Libertad Digital",
+      "title": "El discurso de Nochebuena de Felipe VI firma su mejor cuota de pantalla desde 2020",
+      "link": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-firma-su-mejor-cuota-de-pantalla-desde-2020-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     }
+    ]
    },
    {
     "title": "Rubén López, experto en nutrición, explica las repercusiones nocivas sobre las bebidas energéticas en adolescentes",
@@ -1030,149 +1164,44 @@
     "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/26/precios-1200x840-kDTD-RteToynIEwvUD5ZQ34ji8FK-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": []
-   },
-   {
-    "title": "Las farmacias rurales de Madrid incorporan el control de diabetes para los vecinos",
-    "summary": "Los pueblos más pequeños de la Comunidad de Madrid siguen dando pasos adelante para mejorar la calidad de vida de sus vecinos. Las protagonistas en este caso son las farmacias rurales de los municipios de menos de 2.500 en la región, unos 70 del total de 179 de toda la región, con unos 64.000 vecinos censados. Las farmacias de esos pueblos van a incorporar el control de la diabetes tipo 2 a sus…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/madrid/farmacias-rurales-madrid-incorporan-control-diabetes-vecinos-20261227012605-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T08:23:57+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/farmacia-cenicientos-RQQQcdfBJOTlPn7KNCxvFqJ-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "El mensaje de Navidad del rey Felipe VI alcanza el 66,1% de audiencia, su mejor cuota desde 2020",
-    "summary": "El decimotercer mensaje de Nochebuena del rey Felipe VI fue seguido por una audiencia media de 5.539.000 espectadores y obtuvo […]",
-    "source": "El Independiente",
-    "link": "https://www.elindependiente.com/series-y-television/2026/12/26/el-mensaje-de-navidad-de-felipe-vi-alcanza-el-661-de-audiencia-su-mejor-cuota-desde-2020/",
-    "why": "Elegimos El Independiente porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T08:01:52+00:00",
-    "image": "https://www.elindependiente.com/wp-content/uploads/2026/12/rey-mansaje-navidad-20261224-03-1400x808.jpg",
-    "image_source": "El Independiente",
-    "others": [
-     {
-      "source": "Libertad Digital",
-      "title": "El discurso de Nochebuena de Felipe VI firma su mejor cuota de pantalla desde 2020",
-      "link": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-firma-su-mejor-cuota-de-pantalla-desde-2020-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     }
-    ]
-   },
-   {
-    "title": "Un autónomo sin empleados pierde 170 euros al día si enferma y hasta 9.000 si su baja se alarga",
-    "summary": "«Si un autónomo se pone malo no come», es la más que repetida frase entre los trabajadores por cuenta propia. Es una situación que afecta especialmente a aquellos que no tienen empleados a su cargo y que no pueden ejercer su actividad profesional durante su convalencencia. La Unión de Profesionales, Trabajadoras y Trabajadores Autónomos (UPTA España) ha concretado en qué se traduce esa afirmación…",
-    "source": "ABC",
-    "link": "https://www.abc.es/economia/cuentas-corrientes/autonomo-empleados-pierde-170-euros-dia-enferma-20261227014851-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T08:03:22+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/27/autonomo--758x531.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Gigantesco en extensión pero de escasa población, este pueblo es conocido como \"la villa de los seis museos\"",
-    "summary": "Villadiego, en la provincia de Burgos, destaca tanto por su patrimonio arquitectónico como por su densidad cultural Esta escultura de siete metros, dos toneladas y hecha en bronce llegó a esta ciudad hace 40 años Pintoresco, con dos calles y 400 habitantes, fue el primer pueblo del mundo en ser reconocido Patrimonio de la Humanidad por la UNESCO Al oeste de la provincia de Burgos , en la comarca…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/viajes/gigantesco-extension-escasa-poblacion-pueblo-conocido-villa-seis-museos-pm_1_13759538.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T07:00:48+00:00",
-    "image": "https://static.eldiario.es/clip/9fa2b306-e2e8-4bb0-8a9f-c2de399a1057_16-9-discover-aspect-ratio_default_0.jpg",
-    "image_source": "elDiario.es",
-    "others": []
-   },
-   {
-    "title": "La vivienda encara un 2027 con precios en máximos y una demanda al límite",
-    "summary": "Entre los propósitos para el nuevo año y por el que brindarán muchos españoles al sonar las campanadas, buscar una vivienda será de los recurrentes, y no será de los más fáciles por cumplir. Si dejar de fumar o correr los 10km en los próximos doce meses dependerá del esfuerzo y la constancia, encontrar piso en el mismo periodo será realmente una carrera de obstáculos en la que los precios avanzan…",
-    "source": "ABC",
-    "link": "https://www.abc.es/economia/vivienda-encara-2027-marcado-precios-maximos-demanda-20261227015316-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T07:59:10+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/27/vivienda1-RhvhDrfdwJNeKev4dKTYrBK-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Ibi, el pueblo de Alicante que celebra el Día de los Inocentes con una batalla de harina y huevos",
-    "summary": "Cada 28 de diciembre, un grupo de vecinos toma simbólicamente el control del municipio en una celebración que combina humor, tradición y solidaridad Una escapada al Bierzo cuando llega el frío: bosques de castaños, pueblos de piedra y una gastronomía de invierno El Día de los Santos Inocentes suele estar acompañado de bromas, pero en la localidad alicantina de Ibi esta tradición va un paso más…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/viajes/ibi-pueblo-alicante-celebra-dia-inocentes-batalla-harina-huevos-pm_1_13760210.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T06:30:28+00:00",
-    "image": "https://static.eldiario.es/clip/37d8f112-854c-4664-83f5-6e8bb35663f8_16-9-discover-aspect-ratio_default_0_x736y420.jpg",
-    "image_source": "elDiario.es",
-    "others": []
-   },
-   {
-    "title": "Juan Carlos Arana deja el Racing y pone rumbo al Oviedo",
-    "summary": "El delantero canario se marcha después de casi cuatro temporadas, 99 partidos y 31 goles como verdiblanco. Su salida abre la puerta a la llegada de nuevos atacantes, con el mercado ucraniano y jugadores con experiencia en Primera División entre las opciones que maneja el club",
-    "source": "Cadena SER",
-    "link": "https://cadenaser.com/cantabria/2026/12/27/juan-carlos-arana-deja-el-racing-y-pone-rumbo-al-oviedo-radio-santander/",
-    "why": "Elegimos Cadena SER porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T10:15:32+00:00",
-    "image": "https://cadenaser.com/resizer/v2/ULANVB3ICVDS3LFWKNMTPTZXD4.jpg?auth=c7131130951b0c874806c0a2bd815764ed80c7b75e8e12d52c7959703f65a208&width=1519&height=833&smart=true",
-    "image_source": "Cadena SER",
-    "others": []
-   },
-   {
-    "title": "Un inventor chino convierte en realidad la tabla voladora del Duende Verde en Spider-Man",
-    "summary": "Song Xingyu, un inventor autodidacta de 26 años, ha diseñado una plataforma voladora con diez motores eléctricos con la que ha sobrevolado el río Yangtsé y atravesado un cañón de más de 300 metros. Su invento, que apenas tiene 16 minutos de autonomía, nació en un viejo cobertizo y tras varios experimentos fallidos.",
-    "source": "La Vanguardia",
-    "link": "https://www.lavanguardia.com/lugaresdeaventura/20261227/11715456/inventor-chino-convierte-realidad-tabla-voladora-duende-verde-spider-man.html",
-    "why": "Elegimos La Vanguardia porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T06:30:00+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2ba3db1cfe7.r_d.336-357-6762.jpeg",
-    "image_source": "La Vanguardia",
-    "others": []
    }
   ],
   "international": [
    {
-    "title": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
-    "summary": "Serbia elige este domingo a su nuevo presidente en unos comicios que deberían confirmar el dominio de la Lista Estudiantil, mayoritaria en el Parlamento desde noviembre, en medio de las dudas y el impacto por la reciente explosión de una fábrica de armamento que dejó veinte muertos.Los 8.300 puestos electorales abrieron a las 07H00 (06H00 GMT) para acoger a los 6,4 millones de electores de este…",
-    "source": "ABC",
-    "link": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 6,
-    "date": "2026-12-27T10:56:08+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/27/serbia-R3qzYX65oNM4YZ92KSphVQM-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
+    "title": "Guerra en Irán en directo | Al menos 31 policías heridos y 100 detenidos en las protestas a favor de Netanyahu en Tel Aviv",
+    "summary": "Al menos 67 personas han resultado heridas, entre ellas 31 policías, durante las manifestaciones registradas en Tel Aviv contra Eisenkot, y alentadas por la oposición ultraconservadora que lidera Netanyahu. Además, hay 100 detenidos.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos. El Debate aporta menos detalle.",
+    "covered_by": 5,
+    "date": "2026-12-27T11:53:38+01:00",
+    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/1F480152-74C1-4F98-BE45-D7FF0AA44895/protestas-primer-ministro-israeli-defensa-netanyahu-tel-aviv_96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "laSexta",
     "others": [
      {
-      "source": "France 24",
-      "title": "Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
-      "link": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil"
+      "source": "La Vanguardia",
+      "title": "Las protestas a favor de Netanyahu en Tel Aviv dejan 31 policías heridos y un centenar de detenidos",
+      "link": "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html"
      },
      {
-      "source": "RFI Español",
-      "title": "Serbia elige presidente tras la mortífera explosión y ola de cambio en las legislativas",
-      "link": "https://www.rfi.fr/es/europa/20261226-serbia-elige-presidente-tras-la-mort%C3%ADfera-explosi%C3%B3n-y-ola-de-cambio-en-las-legislativas"
+      "source": "El Debate",
+      "title": "Las protestas en Tel Aviv contra Eisenkot se saldan con 31 policías heridos y un centenar de detenidos",
+      "link": "https://www.eldebate.com/internacional/20261227/protestas-tel-aviv-contra-eisenkot-saldan-31-policias-heridos-centenar-detenidos_495564.html"
      },
      {
-      "source": "Euronews",
-      "title": "Serbia celebra elecciones presidenciales tras la explosión en Baric y en medio de la ola de cambio",
-      "link": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d"
+      "source": "elDiario.es",
+      "title": "Cientos de seguidores de Netanyahu se enfrentan a la Policía y dejan 31 agentes heridos",
+      "link": "https://www.eldiario.es/internacional/cientos-seguidores-netanyahu-enfrentan-policia-cortan-autopista-tel-aviv_1_13760216.html"
      },
      {
-      "source": "El País",
-      "title": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
-      "link": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "Los estudiantes serbios buscan completar su acceso al poder en las elecciones presidenciales",
-      "link": "https://cadenaser.com/nacional/2026/12/27/los-estudiantes-serbios-buscan-completar-su-ascenso-al-poder-en-las-elecciones-presidenciales-cadena-ser/"
+      "source": "Infobae",
+      "title": "Eisenkot liderará una junta del Consejo de Seguridad israelí tras las protestas en Tel Aviv que dejaron 100 detenidos",
+      "link": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/"
      }
     ],
-    "also": []
+    "also": [
+     "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html"
+    ]
    },
    {
     "title": "Paraguay evacúa la ciudad de Alberdi tras fuertes lluvias asociadas al fenómeno de El Niño",
@@ -1245,40 +1274,6 @@
     "also": []
    },
    {
-    "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-    "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
-    "source": "BBC Mundo",
-    "link": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-    "why": "Elegimos BBC Mundo porque tiene un titular claro y sobrio. El Debate usa un tono más sensacionalista. El Debate aporta menos detalle.",
-    "covered_by": 5,
-    "date": "2026-12-27T09:21:42+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
-    "image_source": "BBC Mundo",
-    "others": [
-     {
-      "source": "El Debate",
-      "title": "Así es el buque de guerra USS Hershel «Woody» Williams que ha sido avistado frente a la costa de Cuba",
-      "link": "https://www.eldebate.com/internacional/20261227/asi-buque-guerra-uss-hershel-woody-williams-sido-avistado-frente-costa-cuba_495408.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Avistan un buque de guerra estadounidense a 12 kilómetros de las costas de Cuba ante el temor de un posible ataque militar",
-      "link": "https://www.antena3.com/noticias/mundo/avistan-buque-guerra-estadounidense-12-kilometros-costas-cuba-temor-posible-ataque-militar_202612266b2f93abe379b114e4e4a477.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
-     },
-     {
-      "source": "ABC",
-      "title": "Trump redobla la presión sobre Cuba con un buque de guerra a apenas 12 km de la isla",
-      "link": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
-     }
-    ],
-    "also": []
-   },
-   {
     "title": "Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos dos muertos y 15 heridos",
     "summary": "El alcalde de Kiev, Vitali Klitschko, alertó sobre una ofensiva con misiles balísticos y pidió a los habitantes buscar refugio, tras dos detonaciones constatadas por periodistas de AFP en la capital ucraniana",
     "source": "Infobae",
@@ -1310,6 +1305,64 @@
       "link": "https://www.antena3.com/noticias/mundo/fin-tregua-navidena-ucrania-ataque-rusos-kiev-dejan-11-heridos_202612266b2f74e7187d0d4959bfb399.html"
      }
     ]
+   },
+   {
+    "title": "Netanyahu llama a luchar \"hasta que caiga el Gobierno\" de Eisenkot y sus seguidores se enfrentan a la policía",
+    "summary": "El ahora líder de la oposición Netanyahu asegura que el nuevo Ejecutivo actúa \"bajo los dictados\" del partido árabe Raam y de la Lista Conjunta. Más información: Los fieles de Netanyahu sumen a Israel en el caos y avivan la huelga general por los ataques contra los trabajadores árabes",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/mundo/oriente-proximo/20261226/netanyahu-llama-luchar-caiga-gobierno-eisenkot-seguidores-enfrentan-policia/1003744507980_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-26T21:56:18+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432788.jpg?p=c:1917:1080:nowe:2:0/w:1706/h:960&h=dPD_704J",
+    "image_source": "El Español",
+    "others": [
+     {
+      "source": "El País",
+      "title": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+      "link": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "Enfrentamientos con la policía y cortes de autopista: Netanyahu arenga a sus seguidores contra el \"Gobierno del engaño\" de Eisenkot",
+      "link": "https://www.lasexta.com/noticias/internacional/enfrentamientos-policia-cortes-autopista-netanyahu-arenga-sus-seguidores-gobierno-engano-eisenkot_202612266b30238fca3ee244ee0c268c.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Graves disturbios en Tel Aviv contra el \"Gobierno del engaño\" de Eisenkot",
+      "link": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-26/graves-disturbios-en-tel-aviv-contra-el-gobierno-del-engano-de-eisenkot-7509943/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+    "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+    "source": "BBC Mundo",
+    "link": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+    "why": "Elegimos BBC Mundo porque tiene un titular claro y sobrio. El Debate usa un tono más sensacionalista. El Debate aporta menos detalle.",
+    "covered_by": 4,
+    "date": "2026-12-27T09:21:42+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
+    "image_source": "BBC Mundo",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "Así es el buque de guerra USS Hershel «Woody» Williams que ha sido avistado frente a la costa de Cuba",
+      "link": "https://www.eldebate.com/internacional/20261227/asi-buque-guerra-uss-hershel-woody-williams-sido-avistado-frente-costa-cuba_495408.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Avistan un buque de guerra estadounidense a 12 kilómetros de las costas de Cuba ante el temor de un posible ataque militar",
+      "link": "https://www.antena3.com/noticias/mundo/avistan-buque-guerra-estadounidense-12-kilometros-costas-cuba-temor-posible-ataque-militar_202612266b2f93abe379b114e4e4a477.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+     }
+    ],
+    "also": []
    },
    {
     "title": "VÍDEO: Al menos 14 muertos y varios heridos en el incendio en una residencia de mayores en Brasil",
@@ -1461,6 +1514,25 @@
     ]
    },
    {
+    "title": "Guerra Rusia - Ucrania, en directo | Más de 50.000 hogares ucranianos se quedan sin luz tras un ataque ruso en Zaporiyia",
+    "summary": "Más de 50.000 hogares ucranianos se han quedado sin suministro eléctrico este domingo en la región de Zaporiyia, como consecuencia de un ataque ruso, según ha informado el jefe interino de la Administración Militar Regional, Mijailo Semikin.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T10:58:33+01:00",
+    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/DC0339C1-4B18-464F-BE87-A4214FBF6CAD/ataque-ruso-zaporiyia_96.jpg?crop=1915,1077,x4,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "laSexta",
+    "others": [
+     {
+      "source": "Infobae",
+      "title": "Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zaporizhzhia",
+      "link": "https://www.infobae.com/america/mundo/2026/12/27/un-ataque-ruso-dejo-sin-electricidad-a-mas-de-50000-hogares-en-la-region-ucraniana-de-zaporizhzhia/"
+     }
+    ],
+    "also": []
+   },
+   {
     "title": "El aeropuerto de Beirut reanudó sus vuelos de este domingo tras el levantamiento de las protestas de Hezbollah",
     "summary": "La aerolínea Middle East Airlines canceló 36 viajes con origen o destino a la capital de Líbano a última hora del sábado antes de que el grupo terrorista anunciara el fin de los cortes que interrumpían las actividades en la terminal aérea",
     "source": "Infobae",
@@ -1516,6 +1588,24 @@
     ]
    },
    {
+    "title": "La Fiscalía polaca descarta que el dron ruso que cayó en Polonia fuera un misil",
+    "summary": "Los investigadores del Ministerio Fiscal también descartaron \"riesgos químicos, radiológicos y pirotécnicos\" en el área en la que cayó el objeto, una zona que abarca 100 metros cuadrados Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/27/6b30e9e3e9cf4aae428b4582.html",
+    "why": "Elegimos El Mundo porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T11:35:17+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983676161310.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "La Fiscalía polaca descarta que el dron ruso que cayó en Polonia fuera un misil",
+      "link": "https://www.larazon.es/internacional/fiscalia-polaca-descarta-que-dron-ruso-que-cayo-polonia-fuera-misil_202612276b30e814ca3ee244ee0d0550.html"
+     }
+    ]
+   },
+   {
     "title": "Últimas noticias | 27 diciembre 2026 - Mañana",
     "summary": "Ponte al día con las noticias más importantes de Europa y el mundo este 27 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
     "source": "Euronews",
@@ -1553,24 +1643,6 @@
     ]
    },
    {
-    "title": "Congresistas de EEUU lanzan una iniciativa bipartidista para intentar evitar una intervención militar en Cuba",
-    "summary": "Varios congresistas demócratas y republicanos han lanzado una iniciativa para intentar evitar que el Gobierno estadounidense lance una intervención militar en Cuba sin autorización del Congreso como ya hizo en Irán o Venezuela.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-congresistas-eeuu-lanzan-iniciativa-bipartidista-intentar-evitar-intervencion-militar-cuba-20261226215946.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-26T20:59:46+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226215946_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "El Debate",
-      "title": "Congresistas de ambos partidos de Estados Unidos se unen para evitar una intervención militar en Cuba",
-      "link": "https://www.eldebate.com/internacional/20261227/congresistas-ambos-partidos-estados-unidos-unen-evitar-intervencion-militar-cuba_495585.html"
-     }
-    ]
-   },
-   {
     "title": "Cuba rechaza ser una \"amenaza\" y advierte del pretexto para una \"posible agresión militar\" de EEUU",
     "summary": "\"El Gobierno cubano ha reiterado su disposición a dialogar y discutir diferencias, siempre sobre la base del respeto a la soberanía y la independencia nacionales\", afirma el régimen",
     "source": "La Razón",
@@ -1603,24 +1675,6 @@
       "source": "El Mundo",
       "title": "Dinamarca crea una nueva unidad en sus Fuerzas Armadas para Groenlandia",
       "link": "https://www.elmundo.es/internacional/2026/12/26/6b2ff727e4d4d8fd1f8b4583.html"
-     }
-    ]
-   },
-   {
-    "title": "Extremistas ultraortodoxos atacan con gas pimienta al rabino del Muro de las Lamentaciones en Jerusalén",
-    "summary": "Rabinovich y varios de sus familiares tuvieron que refugiarse en una vivienda cercana tras ser agredidos cuando regresaban a casa. Eisenkot y los grandes rabinos condenan un incidente que podría estar vinculado a una disputa por el santuario de Merón",
-    "source": "El Confidencial",
-    "link": "https://www.elconfidencial.com/mundo/2026-12-26/gas-pimienta-ataque-rabino-muro-lamentaciones_4494369/",
-    "why": "Elegimos El Confidencial porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T20:15:00+01:00",
-    "image": "https://images.ecestaticos.com/GcgzE7jL3ecS6rGNzl3yf8YfR7A=/0x32:2272x1310/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F710%2F2d4%2F9b5%2F7102d49b5c0fced7405d08a3662d538d.jpg",
-    "image_source": "El Confidencial",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Atacan con gas pimienta al rabino del Muro de las Lamentaciones",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b30164cfc6c83db1c8b459c.html"
      }
     ]
    },
@@ -1685,18 +1739,6 @@
     "others": []
    },
    {
-    "title": "Eisenkot liderará una junta del Consejo de Seguridad israelí tras las protestas en Tel Aviv que dejaron 100 detenidos",
-    "summary": "El primer ministro de Israel convocó para este domingo la reunión especial ante los disturbios de las últimas manifestaciones en el país tanto a favor y en contra del nuevo Gobierno. El mandatario cuestionó una campaña de desinformación que apunta a su administración",
-    "source": "Infobae",
-    "link": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/",
-    "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T07:05:00+00:00",
-    "image": "https://www.infobae.com/resizer/v2/4MDZSMYGIFHZRNSNMJTAB4EFQE.jpg?auth=2502615551c98d59e11641b4a7ecccbe46cb49997e59d08e2090c88add807941&smart=true&width=5062&height=3375",
-    "image_source": "Infobae",
-    "others": []
-   },
-   {
     "title": "Travesía hasta el «sueño americano» y deportación a México, dos veces en una vida",
     "summary": "En 1998 Gustavo Lavariega , en ese entonces de 25 años, caminó durante casi dos días en el desierto de Sonora, al norte de México, para luego entrar a Estados Unidos por el estado de Arizona. «Bienvenido al sueño americano», le dijo el 'coyote' (en México, aquellas personas que actúan de forma clandestina o irregular para cruzar inmigrantes sin documentos o agilizar trámites burocráticos a cambio…",
     "source": "ABC",
@@ -1745,18 +1787,6 @@
     "others": []
    },
    {
-    "title": "Guerra Rusia - Ucrania, en directo | Más de 50.000 hogares ucranianos se quedan sin luz tras un ataque ruso en Zaporiyia",
-    "summary": "Más de 50.000 hogares ucranianos se han quedado sin suministro eléctrico este domingo en la región de Zaporiyia, como consecuencia de un ataque ruso, según ha informado el jefe interino de la Administración Militar Regional, Mijailo Semikin.",
-    "source": "laSexta",
-    "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html",
-    "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T10:58:33+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/DC0339C1-4B18-464F-BE87-A4214FBF6CAD/ataque-ruso-zaporiyia_96.jpg?crop=1915,1077,x4,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "laSexta",
-    "others": []
-   },
-   {
     "title": "Trump cerca a Cuba sin encontrar la fórmula para doblegarla",
     "summary": "El 3 de enero es una fecha doblemente significativa para Donald Trump. Ese día se cumplirá un año de la operación militar estadounidense en Venezuela que culminó con el secuestro de Nicolás Maduro y su detención en EEUU. Ese mismo día, los demócratas asumirán el control del Congreso y podrán tratar de limitar el margen de maniobra militar del presidente. Entre ambos acontecimientos cobra fuerza…",
     "source": "infoLibre",
@@ -1766,6 +1796,18 @@
     "date": "2026-12-26T23:07:50+00:00",
     "image": "https://static.infolibre.es/clip/be993a10-49cc-4352-81d3-b94f475d2e87_16-9-aspect-ratio_default_0.jpg",
     "image_source": "infoLibre",
+    "others": []
+   },
+   {
+    "title": "Eisenkot promete \"mano dura\" tras otra noche de violencia de los seguidores de Netanyahu en Israel",
+    "summary": "El primer ministro israelí ha recurrido al Consejo de Seguridad Nacional ante la escalada de las agresiones racistas; los disturbios de este sábado en Tel Aviv se han saldado con 123 heridos y un centenar de detenidos",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/mundo/2026-12-27/eisenkot-promete-mano-dura-tras-otra-noche-de-violencia-de-los-seguidores-de-netanyahu-en-israel_4494427/",
+    "why": "Elegimos El Confidencial porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T11:41:00+01:00",
+    "image": "https://images.ecestaticos.com/nptSkEaLszU7I4QxSUrtzUIAnrY=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F10b%2Fa98%2Ff6a%2F10ba98f6a1e82c4f9f8a20e203bb4d47.jpg",
+    "image_source": "El Confidencial",
     "others": []
    },
    {
@@ -1818,6 +1860,35 @@
    }
   ],
   "barcelona": [
+   {
+    "title": "Barcelona bat el rècord de temperatura màxima de desembre amb 22,6 °C durant la nit de Nadal",
+    "summary": "L’Observatori Fabra de Barcelona va batre el seu rècord de temperatura màxima de desembre amb 22,6 °C durant la nit de Nadal, segons ha informat el Servei Meteorològic de Catalunya.",
+    "source": "Ara",
+    "link": "https://www.ara.cat/societat/canvi-climatic/barcelona-bat-record-temperatura-maxima-desembre-22-6oc-durant-nit-nadal_25_5954131.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-26T10:47:11+00:00",
+    "image": "https://static1.ara.cat/clip/838f17a8-17a8-4e20-97b9-3548513fea03_source-aspect-ratio_default_0.jpg",
+    "image_source": "Ara",
+    "others": [
+     {
+      "source": "Catalunya Press",
+      "title": "Barcelona bat el seu rècord de calor al desembre",
+      "link": "https://www.catalunyapress.cat/article/municipis/2026-12-26/6145791-barcelona-bat-seu-rcord-calor-desembre"
+     },
+     {
+      "source": "El Nacional",
+      "title": "Nadal amb rècord de temperatura a Catalunya: nit tropical a l'Empordà",
+      "link": "https://www.elnacional.cat/ca/sostenibilitat/nadal-record-temperatura-catalunya-nit-tropical-emporda_1745262_102.html"
+     },
+     {
+      "source": "Tot Barcelona",
+      "title": "Barcelona ha tingut el Nadal més calorós de la seva història",
+      "link": "https://www.totbarcelona.cat/societat/nadal-mes-calor-hostoria-barcelona-763502/"
+     }
+    ],
+    "also": []
+   },
    {
     "title": "El Grup Focus garanteix les funcions de Cap d’Any als teatres Condal i Goya malgrat la convocatòria de vaga de la CNT",
     "summary": "El Grup Focus ha assegurat aquest dissabte que es mantindran les representacions previstes als teatres Condal i Goya de Barcelona el 31 de desembre, malgrat la convocatòria de vaga de la CNT . En un comunicat, Focus afirma que les productores dels dos espectacles garanteixen les funcions i facilitaran una adreça de correu electrònic als espectadors per resoldre possibles dubtes. El 31 de desembre…",
@@ -1915,7 +1986,7 @@
    },
    {
     "title": "Albiol (PP) creu que Illa podrà entendre's amb Feijóo si no actua com a \"dirigent de Sánchez\"",
-    "summary": "L'alcalde de Badalona (Barcelona) i diputat del PP al Congrés, Xavier Garcia Albiol, ha afirmat que el president de la Generalitat, Salvador Illa, es podrà entendre amb el president del PP, Alberto Núñez Feijóo, si aquest és investit president del Govern: \"Contactarà amb el president de la Generalitat per concretar una trobada.",
+    "summary": "L'alcalde de Badalona (Barcelona) i diputat del PP al Congrés, Xavier Garcia Albiol, ha afirmat que el president de la Generalitat, Salvador Illa, es podrà entendre amb el president del PP, Alberto Núñez Feijóo, si aquest és investit president del Govern: \"Contactarà amb el president de la Generalitat per concretar una trobada. Si Illa hi acudeix com a president i no com a dirigent de Sánchez, es…",
     "source": "Europa Press Catalunya",
     "link": "https://www.aldia.cat/espanya/noticia-albiol-pp-creu-illa-podra-entendres-amb-feijoo-si-no-actua-com-dirigent-sanchez-20261227112636.html",
     "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
@@ -1950,16 +2021,22 @@
     ]
    },
    {
-    "title": "S’inicia el procés per multar amb mig milió d’euros el fons Vandor per incomplir la reserva del 30 %",
-    "summary": "L’Ajuntament de Barcelona ha obert un expedient sancionador al fons Vandor per un presumpte incompliment de la llei d’habitatge que obliga a reservar-ne el 30 % a habitatge protegit. Aquesta irregularitat presumptament es va produir a l’edifici del carrer de Rocafort, 219, i preveu una sanció de 516.000 euros. A principis de desembre, el consistori […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/economia/barcelona-obre-expedient-sancionador-vandor-reserva-30-per-cent-rocafort/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T10:09:36+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/bloc-rocafort-2019-vandor-2026-12-26.jpg",
-    "image_source": "Betevé",
-    "others": []
+    "title": "Octavi Vilà apel·la a un \"ampli consens\" polític en habitatge, educació, sanitat i pensions",
+    "summary": "L'arquebisbe de Barcelona, Octavi Vilà, ha apel·lat a crear un \"ampli consens\" polític en el que considera grans temes, entre els quals ha citat l'habitatge, l'educació, la sanitat i les pensions, àmbits que, considera, no deurien estar lligats a la pugna electoral.",
+    "source": "Europa Press Catalunya",
+    "link": "https://www.aldia.cat/gent/noticia-octavi-vila-apella-ampli-consens-politic-habitatge-educacio-sanitat-pensions-20261227112835.html",
+    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T10:28:35+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227112835_120.jpg",
+    "image_source": "Europa Press Catalunya",
+    "others": [
+     {
+      "source": "Catalunya Press",
+      "title": "Octavi Vilà demana consens en habitatge, educació i sanitat",
+      "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-27/6146197-octavi-vil-demana-consens-habitatge-educacio-i-sanitat"
+     }
+    ]
    },
    {
     "title": "Un còmic sobre l’ocupació del cinema Princesa 30 anys després: “Encara tenim els mateixos problemes”",
@@ -2031,6 +2108,18 @@
     "date": "2026-12-26T20:00:52+00:00",
     "image": "https://static1.ara.cat/clip/de296ed2-e0cb-4835-9963-51ee26fa1d30_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
+    "others": []
+   },
+   {
+    "title": "Canvis i devolucions, un tràmit que les botigues no tenen l’obligació d’acceptar",
+    "summary": "El període nadalenc acostuma a ser temps de regals i obsequis que tenen l’objectiu d’agradar. La intenció sempre és la millor, però a vegades no s’encerta i, aleshores, arriben els canvis i les devolucions. En aquest moment, molts donem per fet que la botiga ha d’acceptar el canvi o el retorn dels diners si conservem […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/economia/canvis-devolucions-botigues-no-tenen-obligacio-acceptar/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T10:38:39+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2024/12/compres-campanya-nadal-181224.jpg",
+    "image_source": "Betevé",
     "others": []
    },
    {
@@ -2127,18 +2216,6 @@
     "date": "2026-12-27T06:00:00+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583595.jpg?p=w:1706/h:960&h=lJZSj1qT",
     "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
-    "title": "Sant Esteve a la platja, amb gent prenent el sol i algun banyista: “Aquesta calor no és normal”",
-    "summary": "Pot semblar una imatge més aviat de mitjans de primavera, però és del 26 de desembre: gent prenent el sol o llegint, esportistes amunt i avall i, fins i tot, algun banyista valent que s’ha capbussat a l’aigua. En aquesta darrera setmana de l’any, la temperatura de l’aigua supera els 15 ºC, mentre a la […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/sant-esteve-2026-platja-prendre-sol-banyistes/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T12:19:28+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/platja-somorrostro-desembre-20-2026-12-26.jpg",
-    "image_source": "Betevé",
     "others": []
    },
    {
@@ -2259,18 +2336,6 @@
     "date": "2026-12-27T05:30:00+01:00",
     "image": "https://www.elnacional.cat/uploads/s1/61/11/04/56/carles-puigdemont-president-arriba-al-parlament-primer-ple-retorn-exili-josel-rull-salvador-verges-monica-sales-junts-foto-montse-giralt-1.jpeg",
     "image_source": "El Nacional",
-    "others": []
-   },
-   {
-    "title": "Barrios periféricos impulsan el crecimiento de población de Barcelona",
-    "summary": "El Besòs i el Maresme es el barrio que registra el mayor incremento en los últimos 20 años por el efecto migratorio",
-    "source": "La Vanguardia Barcelona",
-    "link": "https://www.lavanguardia.com/local/barcelona/20261227/11715958/barrios-perifericos-impulsan-crecimiento-poblacion-barcelona.html",
-    "why": "Elegimos La Vanguardia Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T06:00:00+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2bf5f3d2124.jpeg",
-    "image_source": "La Vanguardia Barcelona",
     "others": []
    },
    {
