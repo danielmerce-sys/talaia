@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:08:39.961518+00:00",
+ "generated": "2026-12-27T23:27:51.776746+00:00",
  "sections": {
   "front": [
    {
@@ -8,7 +8,7 @@
     "source": "ABC",
     "link": "https://www.abc.es/espana/cataluna/muere-pianista-rosa-capilla-tras-asaltada-calle-20261227123306-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 17,
+    "covered_by": 16,
     "date": "2026-12-27T13:21:12+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/image-RyBvmxQZYk1q3xUEf89OAmL-1200x840@diario_abc.png",
     "image_source": "ABC",
@@ -42,11 +42,6 @@
       "source": "20minutos",
       "title": "Muere la pianista Rosa Capilla tras ser asaltada en plena calle el día de Navidad en Vilassar de Mar",
       "link": "https://www.20minutos.es/cataluna/barcelona/muere-pianista-rosa-capilla-93-anos-tras-ser-asaltada-plena-calle-dia-navidad-vilassar-mar_7078040_0.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Muere una mujer de 93 años, una pianista muy conocida en Vilassar de Mar, tras ser asaltada en plena calle el día de Navidad",
-      "link": "https://www.elmundo.es/cataluna/2026/12/27/6b30e722e9cf4a34558b458b.html"
      },
      {
       "source": "El Debate",
@@ -99,16 +94,56 @@
     "image_width": 1200
    },
    {
-    "title": "Hizbulá confirma la muerte de su jefe militar en un ataque israelí",
-    "summary": "Abu Issa es el tercer responsable militar del grupo libanés proiraní abatido por Israel desde el inicio de la guerra en octubre del 2023 Leer",
-    "source": "El Mundo",
-    "link": "https://www.elmundo.es/internacional/2026/12/26/6b30224dfdddffff2a8b4574.html",
-    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 16,
-    "date": "2026-12-27T10:10:41+01:00",
-    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983621093601.jpg",
-    "image_source": "El Mundo",
+    "title": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
+    "summary": "El Ejército israelí retomó los ataques contra territorio libanés el sábado 26 de diciembre. En su ofensiva, Israel aseguró que mató al jefe de Estado Mayor del grupo chií libanés Hezbolá, Bilal Abu Isa, en un escondite en Dahye, la periferia de Beirut donde el grupo tiene su cuartel general. El ataque en la zona del Monte Líbano es el más cercano a la capital desde que Tel Aviv y el Beirut…",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Libertad Digital aporta menos detalle.",
+    "covered_by": 15,
+    "date": "2026-12-27T16:17:41+00:00",
+    "image": "https://s.france24.com/media/display/22db56ce-0205-11f2-b999-dda51d11c6f2/w:1024/p:16x9/ES-20261227-073201-073327-CS.jpg",
+    "image_source": "France 24",
     "others": [
+     {
+      "source": "BBC Mundo",
+      "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+      "link": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "El País",
+      "title": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+      "link": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+     },
+     {
+      "source": "Infobae",
+      "title": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del-grupo-terrorista-hezbollah-cerca-de-beirut/"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut en coordinación con EEUU",
+      "link": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-27/israel-mata-al-jefe-militar-de-hezbola-en-un-bombardeo-cerca-de-beirut-en-coordinacion-con-eeuu-7509964/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "HuffPost",
+      "title": "Hizbulá confirma la muerte de su jefe de Estado Mayor en un ataque de Israel en el Líbano",
+      "link": "https://www.huffingtonpost.es/global/hizbula-confirma-muerte-jefe-mayor-ataque-israel-libano-f202612.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "Hezbolá advierte de \"peligrosas consecuencias\" de la escalada iniciada por Israel con la muerte de 'Abú Issa'",
+      "link": "https://www.europapress.es/internacional/noticia-hezbola-advierte-peligrosas-consecuencias-escalada-iniciada-israel-muerte-abu-issa-20261227162053.html"
+     },
+     {
+      "source": "El Español",
+      "title": "Hezbolá entierra a su jefe militar asesinado por Israel y advierte de las \"peligrosas consecuencias\" de la escalada",
+      "link": "https://www.elespanol.com/mundo/oriente-proximo/20261227/hezbola-entierra-jefe-militar-asesinado-israel-advierte-peligrosas-consecuencias-escalada/1003744508283_0.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Hezbolá confirma la muerte de su jefe militar, Bilal Abu Isa, y advierte de \"peligrosas consecuencias\" para la región",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/ejercito-israeli-elimina-jefe-hizbula-1tps_4494374/"
+     },
      {
       "source": "La Vanguardia",
       "title": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
@@ -130,51 +165,6 @@
       "link": "https://www.eldebate.com/internacional/20261227/israel-mata-jefe-estado-mayor-hizbula-bilal-abu-isa_495570.html"
      },
      {
-      "source": "HuffPost",
-      "title": "Hizbulá confirma la muerte de su jefe de Estado Mayor en un ataque de Israel en el Líbano",
-      "link": "https://www.huffingtonpost.es/global/hizbula-confirma-muerte-jefe-mayor-ataque-israel-libano-f202612.html"
-     },
-     {
-      "source": "France 24",
-      "title": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
-      "link": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1"
-     },
-     {
-      "source": "BBC Mundo",
-      "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
-      "link": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "source": "El País",
-      "title": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
-      "link": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
-     },
-     {
-      "source": "Libertad Digital",
-      "title": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut en coordinación con EEUU",
-      "link": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-27/israel-mata-al-jefe-militar-de-hezbola-en-un-bombardeo-cerca-de-beirut-en-coordinacion-con-eeuu-7509964/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "Europa Press",
-      "title": "Hezbolá advierte de \"peligrosas consecuencias\" de la escalada iniciada por Israel con la muerte de 'Abú Issa'",
-      "link": "https://www.europapress.es/internacional/noticia-hezbola-advierte-peligrosas-consecuencias-escalada-iniciada-israel-muerte-abu-issa-20261227162053.html"
-     },
-     {
-      "source": "El Español",
-      "title": "Hezbolá entierra a su jefe militar asesinado por Israel y advierte de las \"peligrosas consecuencias\" de la escalada",
-      "link": "https://www.elespanol.com/mundo/oriente-proximo/20261227/hezbola-entierra-jefe-militar-asesinado-israel-advierte-peligrosas-consecuencias-escalada/1003744508283_0.html"
-     },
-     {
-      "source": "Infobae",
-      "title": "Hezbollah amenazó con “consecuencias peligrosas” para Líbano y la región por la muerte de su jefe del Estado Mayor",
-      "link": "https://www.infobae.com/america/mundo/2026/12/27/hezbollah-advirtio-que-la-muerte-de-su-jefe-del-estado-mayor-traera-consecuencias-peligrosas-para-libano-y-la-region/"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "Hezbolá confirma la muerte de su jefe militar, Bilal Abu Isa, y advierte de \"peligrosas consecuencias\" para la región",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/ejercito-israeli-elimina-jefe-hizbula-1tps_4494374/"
-     },
-     {
       "source": "Euronews",
       "title": "Israel acaba con la vida de Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
       "link": "https://es.euronews.com/2026/12/27/israel-acaba-con-la-vida-de-bilal-abu-issa-jefe-del-estado-mayor-de-hezbola"
@@ -186,20 +176,21 @@
      }
     ],
     "also": [
-     "https://www.france24.com/es/video/20261227-israel-ataca-al-jefe-del-estado-mayor-de-hezbol%C3%A1-cerca-de-beirut",
-     "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del-grupo-terrorista-hezbollah-cerca-de-beirut/",
-     "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html"
+     "https://www.infobae.com/america/mundo/2026/12/27/hezbollah-advirtio-que-la-muerte-de-su-jefe-del-estado-mayor-traera-consecuencias-peligrosas-para-libano-y-la-region/",
+     "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
+     "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html",
+     "https://www.france24.com/es/video/20261227-qu%C3%A9-implican-los-nuevos-ataques-de-israel-contra-l%C3%ADbano-bajo-el-nuevo-gobierno-de-eisenkot"
     ],
     "section": "international",
-    "image_width": 3072
+    "image_width": 1024
    },
    {
     "title": "El candidato del movimiento estudiantil gana las presidenciales serbias con un 83% de votos",
-    "summary": "El candidato de la Lista Estudiantil, Radomir Saicic, ha ganado con un 83,7% de votos las elecciones presidenciales celebradas este domingo en Serbia, con lo que certifica el cambio político iniciado con la victoria de los estudiantes en las elecciones legislativas del pasado 25 de octubre, cuando la candidatura estudiantil obtuvo un 53% de apoyo.",
+    "summary": "El candidato de la Lista Estudiantil, Radomir Saicic, ha ganado con un 83,7% de votos las elecciones presidenciales celebradas este domingo en Serbia, con lo que certifica el cambio político iniciado con la victoria de los estudiantes en las elecciones legislativas del pasado 25 de octubre, cuando la candidatura estudiantil obtuvo un 53% de apoyo. Destaca la baja participación, del 33,2%.",
     "source": "Europa Press",
     "link": "https://www.europapress.es/internacional/noticia-candidato-movimiento-estudiantil-gana-presidenciales-serbias-83-votos-20261227215538.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
-    "covered_by": 13,
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 14,
     "date": "2026-12-27T20:55:38+00:00",
     "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227215538_1200.jpg",
     "image_source": "Europa Press",
@@ -215,9 +206,24 @@
       "link": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n"
      },
      {
+      "source": "laSexta",
+      "title": "El candidato de los estudiantes arrasa en las elecciones de Serbia y gana con el 83% de los votos",
+      "link": "https://www.lasexta.com/noticias/internacional/candidato-estudiantes-serbios-arrasa-presidenciales-segun-proyecciones_202612276b3179c4187d0d4959c150dc.html"
+     },
+     {
       "source": "ABC",
       "title": "El candidato del movimiento estudiantil vence con claridad en las elecciones presidenciales de Serbia, según las primeras proyecciones",
       "link": "https://www.abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html"
+     },
+     {
+      "source": "El País",
+      "title": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia",
+      "link": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
+     },
+     {
+      "source": "Infobae",
+      "title": "El candidato de los estudiantes ganó las elecciones presidenciales de Serbia con el 86,6% de los votos",
+      "link": "https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/"
      },
      {
       "source": "El Confidencial",
@@ -235,29 +241,19 @@
       "link": "https://www.elespanol.com/mundo/europa/20261227/candidato-lista-estudiantil-arrasa-presidenciales-serbia-proyecciones/1003744508372_0.html"
      },
      {
-      "source": "El País",
-      "title": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia, según las primeras proyecciones",
-      "link": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "El candidato de los estudiantes arrasa en las presidenciales de Serbia, según las proyecciones",
-      "link": "https://www.lasexta.com/noticias/internacional/candidato-estudiantes-serbios-arrasa-presidenciales-segun-proyecciones_202612276b3179c4187d0d4959c150dc.html"
-     },
-     {
       "source": "20minutos",
       "title": "Radomir Saicic, candidato de los estudiantes serbios arrasa en las presidenciales del país",
       "link": "https://www.20minutos.es/internacional/radomir-saicic-candidato-los-estudiantes-serbios-arrasa-las-presidenciales-pais_7078132_0.html"
      },
      {
       "source": "La Vanguardia",
-      "title": "El candidato de los estudiantes serbios arrasa en las presidenciales, según las primeras proyecciones",
+      "title": "El triunfo de los universitarios serbios en las presidenciales confirma el giro político",
       "link": "https://www.lavanguardia.com/internacional/20261227/11717798/candidato-estudiantes-serbios-arrasa-presidenciales-primeras-proyecciones.html"
      },
      {
       "source": "La Razón",
-      "title": "El candidato de los estudiantes serbios arrasa en las presidenciales con un resultado histórico",
-      "link": "https://www.larazon.es/internacional/cierran-colegios-presidenciales-serbias-marcadas-baja-participacion_202612276b316698a7447d0a78cbd9b4.html"
+      "title": "El triunfo de la Lista de los Estudiantes confirma el giro político de Serbia",
+      "link": "https://www.larazon.es/internacional/triunfo-lista-estudiantes-confirma-giro-politico-serbia_202612276b31984cca3ee244ee0d8687.html"
      },
      {
       "source": "Euronews",
@@ -273,69 +269,74 @@
     "image_width": 1200
    },
    {
-    "title": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
-    "summary": "Los rescatadores de la Guardia Civil lograron auxiliar al joven de 18 años accidentado tras permanecer varias horas colgado, pero tan solo pudieron certificar el fallecimiento del padre, de 53 años Un montañero de 53 años ha muerto y su hijo ha resultado herido tras sufrir ambos una caída mientras realizaban senderismo en la cumbre del Veleta en Sierra Nevada (Granada) a última hora de este…",
+    "title": "Trump acusa a Cuba de fabricar \"misiles y drones por todo el país\" y justifica una acción para \"liberar\" la isla",
+    "summary": "El republicano acusó al Gobierno de La Habana de \"estar fabricando misiles y drones por todo el país\", según explicó el periodista Trey Yngst, de la cadena Fox News, que habló por teléfono con el mandatario, lo que podría ser utilizado por el presidente de EEUU para llevar a cabo una acción militar sin la aprobación del Congreso Más de 1.800 académicos suscriben un manifiesto contra la agresión…",
     "source": "elDiario.es",
-    "link": "https://www.eldiario.es/andalucia/muere-montanero-hijo-resulta-herido-caer-cumbre-veleta-sierra-nevada_1_13760665.html",
+    "link": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 11,
-    "date": "2026-12-27T13:10:43+00:00",
-    "image": "https://static.eldiario.es/clip/d6aab2f4-acab-4d91-87a6-d9c1f5d40b2f_16-9-discover-aspect-ratio_default_0.jpg",
+    "covered_by": 12,
+    "date": "2026-12-27T21:45:30+00:00",
+    "image": "https://static.eldiario.es/clip/7e0dcaec-c263-46d0-bfc5-9286c17ffe5a_16-9-discover-aspect-ratio_default_0_x914y359.jpg",
     "image_source": "elDiario.es",
     "others": [
      {
-      "source": "HuffPost",
-      "title": "Muere un montañero en la cumbre del Veleta en Sierra Nevada y su hijo resulta herido",
-      "link": "https://www.huffingtonpost.es/sociedad/muere-montanero-cumbre-veleta-sierra-nevada-hijo-resulta-herido-f202612.html"
+      "source": "ABC",
+      "title": "Trump afirma que Estados Unidos tiene «la oportunidad de liberar Cuba»",
+      "link": "https://www.abc.es/internacional/trump-afirma-estados-unidos-oportunidad-liberar-cuba-20261227225327-nt.html"
      },
      {
-      "source": "El Español",
-      "title": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
-      "link": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html"
+      "source": "Europa Press",
+      "title": "Trump afirma que no está \"contento\" con los drones y misiles que tiene Cuba",
+      "link": "https://www.europapress.es/internacional/noticia-trump-afirma-no-contento-drones-misiles-tiene-cuba-20261227235432.html"
      },
      {
-      "source": "Antena 3",
-      "title": "Muere un montañero de 53 años en Sierra Nevada y su hijo resulta herido",
-      "link": "https://www.antena3.com/noticias/deportes/muere-montanero-53-anos-sierra-nevada-hijo-resulta-herido_202612276b30d43ea7447d0a78cb684e.html"
+      "source": "laSexta",
+      "title": "Trump acusa a La Habana de fabricar \"misiles y drones\" e insiste: \"EEUU tiene la opción de liberar Cuba\"",
+      "link": "https://www.lasexta.com/noticias/internacional/trump-acusa-habana-fabricar-misiles-drones-insiste-eeuu-tiene-opcion-liberar-cuba_202612276b318616187d0d4959c15a4f.html"
      },
      {
-      "source": "Libertad Digital",
-      "title": "Muere un montañero en Sierra Nevada y rescatan a su hijo tras horas colgado de una cuerda",
-      "link": "https://www.libertaddigital.com/andalucia/2026-12-27/muere-un-montanero-en-sierra-nevada-y-rescatan-a-su-hijo-tras-horas-colgado-de-una-cuerda-7509992/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "source": "DW Español",
+      "title": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+      "link": "https://www.dw.com/es/trump-afirma-que-estados-unidos-tiene-la-oportunidad-de-liberar-cuba/a-80302314?maca=spa-rss-sp-top-547-rdf"
      },
      {
       "source": "The Objective",
-      "title": "Muere un montañero y su hijo resulta herido al caer en la cumbre del Veleta en Sierra Nevada",
-      "link": "https://theobjective.com/sociedad/suceso/2026-12-27/muere-montanero-hijo-herido-veleta/"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Muere un montañero en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
-      "link": "https://www.elmundo.es/andalucia/2026/12/27/6b30d2fafc6c835a658b4570.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Muere un montañero en Sierra Nevada y su hijo resulta herido tras permanecer varias horas colgado de una cuerda",
-      "link": "https://www.20minutos.es/andalucia/granada/muere-un-montanero-sierra-nevada-su-hijo-resulta-herido-tras-permanecer-varias-horas-colgado-una-cuerda_7078004_0.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Fallece un montañero en Sierra Nevada y su hijo sobrevive tras pasar horas colgado de una cuerda",
-      "link": "https://www.lavanguardia.com/local/andalucia/20261227/11717589/muere-montanero-sierra-nevada-hijo-sobrevive-pasar-horas-colgado-cuerda.html"
+      "title": "Trump asegura que EEUU tiene «la oportunidad de liberar Cuba» ante los rumores de un ataque",
+      "link": "https://theobjective.com/internacional/2026-12-27/trump-eeuu-oportunidad-liberar-cuba-rumores-ataque/"
      },
      {
       "source": "El Confidencial",
-      "title": "Más de tres horas colgado de una cuerda a 30 metros: así ha sido el rescate a un joven en Sierra Nevada tras la muerte de su padre",
-      "link": "https://www.elconfidencial.com/espana/2026-12-27/montanero-muere-caida-veleta-son-nevada-1tna-1tps_4494401/"
+      "title": "Trump afirma que EEUU tiene \"la oportunidad de liberar Cuba\"",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-27/trump-ataque-cuba-tensiones-1tps_4494608/"
      },
      {
-      "source": "El Debate",
-      "title": "Rescate al límite en Sierra Nevada: muere un padre y sobrevive su hijo tras varias horas colgado de una cuerda",
-      "link": "https://www.eldebate.com/espana/andalucia/20261227/muere-montanero-sufrir-caida-cumbre-veleta-sierra-nevada_495577.html"
+      "source": "El Mundo",
+      "title": "Trump acusa a La Habana de \"fabricar misiles y drones\" y afirma que EEUU tiene \"la oportunidad de liberar Cuba\"",
+      "link": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Trump dice que EE UU \"tiene la oportunidad de liberar Cuba\"",
+      "link": "https://www.larazon.es/internacional/trump-acusa-cuba-estar-fabricando-misiles-drones-todo-pais_202612276b31881de379b114e4e6291a.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+      "link": "https://www.20minutos.es/internacional/trump-afirma-que-estados-unidos-tiene-oportunidad-liberar-cuba_7078140_0.html"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "Trump asegura que tienen una \"oportunidad de liberar Cuba\" y critica el supuesto aumento de drones y misiles de la isla",
+      "link": "https://cadenaser.com/nacional/2026/12/27/trump-asegura-que-tienen-una-oportunidad-de-liberar-cuba-y-critica-el-supuesto-aumento-de-drones-y-misiles-de-la-isla-cadena-ser/"
+     },
+     {
+      "source": "France 24",
+      "title": "En directo: \"Tenemos la oportunidad de liberar a Cuba\": Trump a 'Fox' en plena tensión con La Habana",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba"
      }
     ],
     "also": [],
-    "section": "national",
+    "section": "international",
     "image_width": 1200
    },
    {
@@ -405,59 +406,64 @@
     "image_width": 1706
    },
    {
-    "title": "Trump acusa a Cuba de fabricar \"misiles y drones por todo el país\" y justifica una acción para \"liberar\" la isla",
-    "summary": "El republicano acusó al Gobierno de La Habana de \"estar fabricando misiles y drones por todo el país\", según explicó el periodista Trey Yngst, de la cadena Fox News, que habló por teléfono con el mandatario, lo que podría ser utilizado por el presidente de EEUU para llevar a cabo una acción militar sin la aprobación del Congreso Más de 1.800 académicos suscriben un manifiesto contra la agresión…",
+    "title": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
+    "summary": "Los rescatadores de la Guardia Civil lograron auxiliar al joven de 18 años accidentado tras permanecer varias horas colgado, pero tan solo pudieron certificar el fallecimiento del padre, de 53 años Un montañero de 53 años ha muerto y su hijo ha resultado herido tras sufrir ambos una caída mientras realizaban senderismo en la cumbre del Veleta en Sierra Nevada (Granada) a última hora de este…",
     "source": "elDiario.es",
-    "link": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html",
+    "link": "https://www.eldiario.es/andalucia/muere-montanero-hijo-resulta-herido-caer-cumbre-veleta-sierra-nevada_1_13760665.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 9,
-    "date": "2026-12-27T21:45:30+00:00",
-    "image": "https://static.eldiario.es/clip/7e0dcaec-c263-46d0-bfc5-9286c17ffe5a_16-9-discover-aspect-ratio_default_0_x914y359.jpg",
+    "covered_by": 10,
+    "date": "2026-12-27T13:10:43+00:00",
+    "image": "https://static.eldiario.es/clip/d6aab2f4-acab-4d91-87a6-d9c1f5d40b2f_16-9-discover-aspect-ratio_default_0.jpg",
     "image_source": "elDiario.es",
     "others": [
      {
-      "source": "ABC",
-      "title": "Trump afirma que Estados Unidos tiene «la oportunidad de liberar Cuba»",
-      "link": "https://www.abc.es/internacional/trump-afirma-estados-unidos-oportunidad-liberar-cuba-20261227225327-nt.html"
+      "source": "HuffPost",
+      "title": "Muere un montañero en la cumbre del Veleta en Sierra Nevada y su hijo resulta herido",
+      "link": "https://www.huffingtonpost.es/sociedad/muere-montanero-cumbre-veleta-sierra-nevada-hijo-resulta-herido-f202612.html"
      },
      {
-      "source": "laSexta",
-      "title": "Trump acusa a La Habana de fabricar \"misiles y drones\" e insiste: \"EEUU tiene la opción de liberar Cuba\"",
-      "link": "https://www.lasexta.com/noticias/internacional/trump-acusa-habana-fabricar-misiles-drones-insiste-eeuu-tiene-opcion-liberar-cuba_202612276b318616187d0d4959c15a4f.html"
+      "source": "El Español",
+      "title": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
+      "link": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html"
      },
      {
-      "source": "DW Español",
-      "title": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
-      "link": "https://www.dw.com/es/trump-afirma-que-estados-unidos-tiene-la-oportunidad-de-liberar-cuba/a-80302314?maca=spa-rss-sp-top-547-rdf"
+      "source": "Antena 3",
+      "title": "Muere un montañero de 53 años en Sierra Nevada y su hijo resulta herido",
+      "link": "https://www.antena3.com/noticias/deportes/muere-montanero-53-anos-sierra-nevada-hijo-resulta-herido_202612276b30d43ea7447d0a78cb684e.html"
      },
      {
-      "source": "The Objective",
-      "title": "Trump asegura que EEUU tiene «la oportunidad de liberar Cuba» ante los rumores de un ataque",
-      "link": "https://theobjective.com/internacional/2026-12-27/trump-eeuu-oportunidad-liberar-cuba-rumores-ataque/"
+      "source": "Libertad Digital",
+      "title": "Muere un montañero en Sierra Nevada y rescatan a su hijo tras horas colgado de una cuerda",
+      "link": "https://www.libertaddigital.com/andalucia/2026-12-27/muere-un-montanero-en-sierra-nevada-y-rescatan-a-su-hijo-tras-horas-colgado-de-una-cuerda-7509992/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Muere un montañero en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
+      "link": "https://www.elmundo.es/andalucia/2026/12/27/6b30d2fafc6c835a658b4570.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Muere un montañero en Sierra Nevada y su hijo resulta herido tras permanecer varias horas colgado de una cuerda",
+      "link": "https://www.20minutos.es/andalucia/granada/muere-un-montanero-sierra-nevada-su-hijo-resulta-herido-tras-permanecer-varias-horas-colgado-una-cuerda_7078004_0.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Fallece un montañero en Sierra Nevada y su hijo sobrevive tras pasar horas colgado de una cuerda",
+      "link": "https://www.lavanguardia.com/local/andalucia/20261227/11717589/muere-montanero-sierra-nevada-hijo-sobrevive-pasar-horas-colgado-cuerda.html"
      },
      {
       "source": "El Confidencial",
-      "title": "Trump afirma que EEUU tiene \"la oportunidad de liberar Cuba\"",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-27/trump-ataque-cuba-tensiones-1tps_4494608/"
+      "title": "Más de tres horas colgado de una cuerda a 30 metros: así ha sido el rescate a un joven en Sierra Nevada tras la muerte de su padre",
+      "link": "https://www.elconfidencial.com/espana/2026-12-27/montanero-muere-caida-veleta-son-nevada-1tna-1tps_4494401/"
      },
      {
-      "source": "La Razón",
-      "title": "Trump acusa a Cuba de estar \"fabricando misiles y drones por todo el país\"",
-      "link": "https://www.larazon.es/internacional/trump-acusa-cuba-estar-fabricando-misiles-drones-todo-pais_202612276b31881de379b114e4e6291a.html"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "Trump asegura que tienen una \"oportunidad de liberar Cuba\" y critica el supuesto aumento de drones y misiles de la isla",
-      "link": "https://cadenaser.com/nacional/2026/12/27/trump-asegura-que-tienen-una-oportunidad-de-liberar-cuba-y-critica-el-supuesto-aumento-de-drones-y-misiles-de-la-isla-cadena-ser/"
-     },
-     {
-      "source": "France 24",
-      "title": "En directo: \"Tenemos la oportunidad de liberar a Cuba\": Trump a 'Fox' en plena tensión con La Habana",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba"
+      "source": "El Debate",
+      "title": "Rescate al límite en Sierra Nevada: muere un padre y sobrevive su hijo tras varias horas colgado de una cuerda",
+      "link": "https://www.eldebate.com/espana/andalucia/20261227/muere-montanero-sufrir-caida-cumbre-veleta-sierra-nevada_495577.html"
      }
     ],
     "also": [],
-    "section": "international",
+    "section": "national",
     "image_width": 1200
    },
    {
@@ -517,100 +523,53 @@
     "image_width": 1920
    },
    {
-    "title": "Polonia intercepta un avión de reconocimiento ruso en el mar Báltico y halla otro dron en su territorio",
-    "summary": "Las Fuerzas Armadas de Polonia han interceptado este sábado un avión de reconocimiento ruso Il-20 sobre aguas internacionales del mar Báltico, al tiempo que las autoridades han localizado después un dron \"probablemente ruso\" caído en el sureste del país, según ha informado el ministro de Defensa polaco, quien ha tachado de \"provocación\" las últimas maniobras de Moscú.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-polonia-intercepta-avion-reconocimiento-ruso-mar-baltico-halla-otro-dron-territorio-20261227014548.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
+    "title": "Un informe secreto revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán, según el 'New York Times'",
+    "summary": "En menos de seis semanas, la Fuerza Aérea consumió el doble de munición de lo previsto y, después de empezar a bombardear, tuvo dificultades para determinar qué objetivos habían resultado dañados o destruidos Quién puede desatascar Ormuz y poner fin a la batalla naval entre EEUU e Irán ante el repunte de los ataques Un informe secreto encargado por la Fuerza Aérea de Estados Unidos concluyó que…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 8,
-    "date": "2026-12-27T00:45:48+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227014548_1200.jpg",
-    "image_source": "Europa Press",
+    "date": "2026-12-27T17:56:39+00:00",
+    "image": "https://static.eldiario.es/clip/f480a546-8ac6-44b2-a1d6-9376e8d53818_16-9-discover-aspect-ratio_default_0_x877y561.jpg",
+    "image_source": "elDiario.es",
     "others": [
-     {
-      "source": "elDiario.es",
-      "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
-      "link": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html"
-     },
-     {
-      "source": "Euronews",
-      "title": "Polonia intercepta un avión ruso sin identificación sobre el Báltico",
-      "link": "https://es.euronews.com/2026/12/26/polonia-intercepta-un-avion-ruso-sin-identificacion-sobre-el-baltico"
-     },
-     {
-      "source": "El Español",
-      "title": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
-      "link": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html"
-     },
-     {
-      "source": "Infobae",
-      "title": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
-      "link": "https://www.infobae.com/america/mundo/2026/12/26/cazas-polacos-interceptaron-un-avion-militar-ruso-en-aguas-internacionales-del-baltico/"
-     },
      {
       "source": "El Mundo",
-      "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html"
+      "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán",
+      "link": "https://www.elmundo.es/internacional/2026/12/27/6b314da5e9cf4a3f208b458c.html"
      },
      {
-      "source": "El País",
-      "title": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
-      "link": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html"
-     },
-     {
-      "source": "Libertad Digital",
-      "title": "Polonia intercepta un avión de reconocimiento ruso en el Báltico y halla otro dron caído",
-      "link": "https://www.libertaddigital.com/defensa/2026-12-27/polonia-intercepta-un-avion-de-reconocimiento-ruso-en-el-baltico-y-halla-otro-dron-caido-7509966/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     }
-    ],
-    "also": [],
-    "section": "international",
-    "image_width": 1200
-   },
-   {
-    "title": "Suspendidas las labores para reflotar la embarcación encallada en Lanzarote",
-    "summary": "El barco que permanece encallado en la costa de Playa Honda, en San Bartolomé (Lanzarote) , no ha registrado ningún tipo de vertido de los 1.500 litros de combustible que aloja en su interior. Sin embargo, este domingo se han suspendido las labores para reflotar la embarcación tras localizarse una fisura de medio metro en la proa.Así lo han confirmado fuentes del Consorcio de Emergencias y…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/canarias/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-tras-20261227210129-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 7,
-    "date": "2026-12-27T21:02:12+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1522102541-koHC-U401076932404jBH-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": [
-     {
-      "source": "Cadena SER",
-      "title": "Suspenden hasta este lunes las labores para reflotar el barco encallado en Playa Honda",
-      "link": "https://cadenaser.com/canarias/2026/12/27/suspenden-hasta-este-lunes-las-labores-para-reflotar-el-barco-encallado-en-playa-honda-ser-las-palmas/"
-     },
-     {
-      "source": "El País",
-      "title": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
-      "link": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "Continúan las labores para reflotar una embarcación encallada en Lanzarote",
-      "link": "https://theobjective.com/espana/2026-12-27/labores-embarcacion-encallada-lanzarote/"
+      "source": "La Vanguardia",
+      "title": "Un informe señala que la Fuerza Aérea de EE.UU. no estaba preparada para atacar Irán",
+      "link": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html"
      },
      {
       "source": "La Razón",
-      "title": "Encontrada una vía de agua de medio metro en el barco encallado en Lanzarote",
-      "link": "https://www.larazon.es/sociedad/encontrada-via-agua-medio-metro-barco-encallado-lanzarote_202612276b316415ca3ee244ee0d5f6a.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Fracasa el intento de reflotar el barco encallado en Lanzarote y localizan una fisura en el casco",
-      "link": "https://www.20minutos.es/canarias/fracasa-intento-reflotar-barco-encallado-lanzarote-localizan-una-fisura-casco_7078094_0.html"
+      "title": "La guerra de Irán ha dejado \"vulnerable\" a EE UU ante un enemigo más potente, según un informe secreto",
+      "link": "https://www.larazon.es/internacional/guerra-iran-dejado-vulnerable-enemigo-mas-potente-segun-informe-secreto_202612276b316e4eca3ee244ee0d664d.html"
      },
      {
       "source": "El Español",
-      "title": "Los equipos de emergencias aplazan el reflotamiento del barco encallado en Lanzarote con 1.500 litros de combustible",
-      "link": "https://www.elespanol.com/espana/20261227/equipos-emergencias-tratan-reflotar-barco-encallado-lanzarote-litros-combustible/1003744508235_0.html"
+      "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba lista para la guerra con Irán: \"Hubo graves fallos de planificación\"",
+      "link": "https://www.elespanol.com/mundo/america/eeuu/20261227/informe-revela-fuerza-aerea-eeuu-no-lista-guerra-iran-graves-fallos-planificacion/1003744508335_0.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán, según el NYT",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-27/un-informe-revela-que-fuerza-aerea-de-ee-uu-no-estaba-preparada-contra-iran-segun-el-nyt_4494531/"
+     },
+     {
+      "source": "laSexta",
+      "title": "Guerra en Irán en directo | Un informe secreto revela que la Fuerza Aérea de EEUU no estaba preparada al inicio de la guerra contra Irán",
+      "link": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Un informe secreto de la Fuerza Aérea admite que EEUU sería \"incapaz\" de librar una guerra contra China tras los fallos en Irán",
+      "link": "https://www.elindependiente.com/internacional/2026/12/27/un-informe-secreto-de-la-fuerza-aerea-admite-que-eeuu-seria-incapaz-de-librar-una-guerra-contra-china-tras-los-fallos-en-iran/"
      }
     ],
-    "also": [],
-    "section": "national",
+    "section": "international",
     "image_width": 1200
    },
    {
@@ -662,12 +621,53 @@
     "image_width": 634
    },
    {
+    "title": "Suspendidas las labores para reflotar la embarcación encallada en Lanzarote",
+    "summary": "El barco que permanece encallado en la costa de Playa Honda, en San Bartolomé (Lanzarote) , no ha registrado ningún tipo de vertido de los 1.500 litros de combustible que aloja en su interior. Sin embargo, este domingo se han suspendido las labores para reflotar la embarcación tras localizarse una fisura de medio metro en la proa.Así lo han confirmado fuentes del Consorcio de Emergencias y…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/canarias/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-tras-20261227210129-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 6,
+    "date": "2026-12-27T21:02:12+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1522102541-koHC-U401076932404jBH-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "El Español",
+      "title": "Los equipos de emergencias aplazan el reflotamiento del barco encallado en Lanzarote con 1.500 litros de combustible",
+      "link": "https://www.elespanol.com/espana/20261227/equipos-emergencias-tratan-reflotar-barco-encallado-lanzarote-litros-combustible/1003744508235_0.html"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "Suspenden hasta este lunes las labores para reflotar el barco encallado en Playa Honda",
+      "link": "https://cadenaser.com/canarias/2026/12/27/suspenden-hasta-este-lunes-las-labores-para-reflotar-el-barco-encallado-en-playa-honda-ser-las-palmas/"
+     },
+     {
+      "source": "El País",
+      "title": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+      "link": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Encontrada una vía de agua de medio metro en el barco encallado en Lanzarote",
+      "link": "https://www.larazon.es/sociedad/encontrada-via-agua-medio-metro-barco-encallado-lanzarote_202612276b316415ca3ee244ee0d5f6a.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Fracasa el intento de reflotar el barco encallado en Lanzarote y localizan una fisura en el casco",
+      "link": "https://www.20minutos.es/canarias/fracasa-intento-reflotar-barco-encallado-lanzarote-localizan-una-fisura-casco_7078094_0.html"
+     }
+    ],
+    "also": [],
+    "section": "national",
+    "image_width": 1200
+   },
+   {
     "title": "Un juez decreta prisión provisional para el hombre que acuchilló a tres ancianos en el parque Etxebarria de Bilbao",
     "summary": "Los hechos \"podrían ser constitutivos de un delito de homicidio en grado de tentativa y dos delitos de lesiones con arma peligrosa\", según fuentes judiciales Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao El juez del Tribunal de Instancia de Bilbao Francisco Javier Tucho, de guardia este domingo, ha decretado la prisión provisional para el…",
     "source": "elDiario.es",
     "link": "https://www.eldiario.es/euskadi/juez-decreta-prision-provisional-hombre-acuchillo-tres-ancianos-parque-etxebarria-bilbao_1_13760909.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 6,
+    "covered_by": 5,
     "date": "2026-12-27T19:11:29+00:00",
     "image": "https://static.eldiario.es/clip/8570a102-582e-4c28-b39a-711c9df1b74b_16-9-discover-aspect-ratio_default_0.jpg",
     "image_source": "elDiario.es",
@@ -688,19 +688,14 @@
       "link": "https://www.eldebate.com/espana/20261227/prision-provisional-acusado-apunalar-tres-ancianos-bilbao_495737.html"
      },
      {
-      "source": "20minutos",
-      "title": "Apuñalamiento a tres ancianos en un parque de Bilbao: el agresor tenía antecedentes psiquiátricos",
-      "link": "https://www.20minutos.es/pais-vasco/que-se-sabe-apunalamiento-tres-ancianos-un-parque-bilbao-agresor-tenia-antecedentes-psiquiatricos_7078005_0.html"
-     },
-     {
       "source": "HuffPost",
       "title": "Desiderio (80 años), uno de los ancianos acuchillados en Bilbao, relata cómo fue el ataque: \"Tío que veía, tío que clavaba\"",
       "link": "https://www.huffingtonpost.es/sociedad/desiderio-80-anos-ancianos-acuchillados-bilbao-relata-como-ataque-tio-veia-tio-clavaba-f202612.html"
      }
     ],
     "also": [
-     "https://www.eldiario.es/euskadi/acuchillados-parque-etxebarria-bilbao-dado-alta-cuenta-produjo-ataque_1_13760728.html",
-     "https://www.lasexta.com/noticias/sociedad/uno-tres-ancianos-acuchillados-bilbao-relata-como-sobrevivio-ataque-agarro-cuchillo-mata_202612276b316851a7447d0a78cbdaa3.html"
+     "https://www.lasexta.com/noticias/sociedad/uno-tres-ancianos-acuchillados-bilbao-relata-como-sobrevivio-ataque-agarro-cuchillo-mata_202612276b316851a7447d0a78cbdaa3.html",
+     "https://www.eldiario.es/euskadi/acuchillados-parque-etxebarria-bilbao-dado-alta-cuenta-produjo-ataque_1_13760728.html"
     ],
     "section": "national",
     "image_width": 1200
@@ -743,45 +738,6 @@
    }
   ],
   "national": [
-   {
-    "title": "Detenida la mujer de un guardia civil tras aparecer este apuñalado e inconsciente en Pontevedra",
-    "summary": "El arresto se confirmó pasadas las 19:00 horas como presunta autora de un delito de lesiones, mientras el agente permanece estable y en observación.",
-    "source": "Libertad Digital",
-    "link": "https://www.libertaddigital.com/sucesos/2026-12-27/detenida-la-mujer-de-un-guardia-civil-tras-aparecer-este-apunalado-e-inconsciente-en-pontevedra-7510066/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "why": "Elegimos Libertad Digital porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 6,
-    "date": "2026-12-27T21:15:42+01:00",
-    "image": "https://s1.staticld.com/2026/12/27/dos-agentes-de-la-guardia-civil-en-un-coche-patrulla.jpg",
-    "image_source": "Libertad Digital",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra",
-      "link": "https://www.elmundo.es/galicia/2026/12/27/6b3163ff21efa0903a8b45a0.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Detenida la mujer del guardia civil apuñalado en Pontevedra",
-      "link": "https://www.lavanguardia.com/sucesos/20261227/11717663/detenida-mujer-guardia-civil-apunalado-poio-pontevedra.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Detenida la mujer del guardia civil apuñalado en su domicilio en Poio",
-      "link": "https://www.20minutos.es/galicia/pontevedra/detenida-mujer-guardia-civil-apunalado-su-domicilio-poio_7078069_0.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Una mujer acuchilla a su marido Guardia Civil en Pontevedra",
-      "link": "https://www.antena3.com/noticias/sociedad/mujer-acuchilla-marido-guardia-civil-pontevedra_202612276b3104c9187d0d4959c0f1aa.html"
-     },
-     {
-      "source": "El Debate",
-      "title": "Un guardia civil camina ensangrentado hasta Pontevedra tras ser apuñalado en Poyo",
-      "link": "https://www.eldebate.com/espana/galicia/20261227/guardia-civil-camina-ensangrentado-hasta-pontevedra-apunalado-poyo_495635.html"
-     }
-    ],
-    "image_width": 1462
-   },
    {
     "title": "Denuncian a Moreira, piloto de MotoGP, por conducir ebrio y chocar contra seis coches",
     "summary": "Diogo Moreira (22 años), piloto de MotoGP brasileño y campeón del mundo de Moto2 en 2025, fue denunciado administrativamente la tarde-noche del pasado jueves por la Guardia Urbana de Lérida por conducir ebrio un coche y provocar un aparatoso accidente en la Rambla de Aragón, según informa el diario 'Segre'.En la información de diario catalán se especifica que «el deportista, que chocó contra…",
@@ -876,6 +832,36 @@
     "image_width": 1200
    },
    {
+    "title": "Trump dice que no firmará la ley sobre control de exportaciones de chips, pero dejará que entre en vigor",
+    "summary": "\"Permitiré que esta desacertada legislación siga adelante, pero no la firmaré, porque es muy mala y peligrosa para nuestro país y su seguridad nacional\", escribió Trump en su plataforma Truth Social Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/economia/2026/12/27/6b31875721efa08c4f8b4578.html",
+    "why": "Elegimos El Mundo porque ofrece un resumen más completo, tiene un titular claro y sobrio. El País aporta menos detalle.",
+    "covered_by": 4,
+    "date": "2026-12-27T22:47:05+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984079713075.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Trump cambia de opinión y no firmará la ley de control de chips que rechaza China",
+      "link": "https://www.lavanguardia.com/economia/20261227/11717806/trump-cambia-opinion-firmara-ley-control-chips-rechaza-china.html"
+     },
+     {
+      "source": "El País",
+      "title": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
+      "link": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "Trump anuncia que no firmará la ley de limitación de exportación de microprocesadores avanzados a China",
+      "link": "https://www.europapress.es/internacional/noticia-trump-anuncia-no-firmara-ley-limitacion-exportacion-microprocesadores-avanzados-china-20261227231159.html"
+     }
+    ],
+    "also": [],
+    "image_width": 3012
+   },
+   {
     "title": "Un incendio en un edificio en la calle Montera obliga a desalojar a diez personas",
     "summary": "Los Bomberos de Madrid han extinguido un incendio declarado esta tarde en el cuarto de contadores de un edificio de oficinas en la céntrica calle de Montera, de donde una decena personas han tenido que ser evacuadas y un total de once han sido atendidas de carácter leve por sanitarios del Samur-Protección Civil.Los hechos se han producido sobre las 15.40 horas de este miércoles en un edificio de…",
     "source": "ABC",
@@ -922,6 +908,54 @@
      }
     ],
     "image_width": 3072
+   },
+   {
+    "title": "Detenida la mujer de un guardia civil tras aparecer este apuñalado e inconsciente en Pontevedra",
+    "summary": "El arresto se confirmó pasadas las 19:00 horas como presunta autora de un delito de lesiones, mientras el agente permanece estable y en observación.",
+    "source": "Libertad Digital",
+    "link": "https://www.libertaddigital.com/sucesos/2026-12-27/detenida-la-mujer-de-un-guardia-civil-tras-aparecer-este-apunalado-e-inconsciente-en-pontevedra-7510066/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "why": "Elegimos Libertad Digital porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-27T21:15:42+01:00",
+    "image": "https://s1.staticld.com/2026/12/27/dos-agentes-de-la-guardia-civil-en-un-coche-patrulla.jpg",
+    "image_source": "Libertad Digital",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Detenida la mujer del guardia civil apuñalado en su domicilio en Poio",
+      "link": "https://www.20minutos.es/galicia/pontevedra/detenida-mujer-guardia-civil-apunalado-su-domicilio-poio_7078069_0.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Una mujer acuchilla a su marido Guardia Civil en Pontevedra",
+      "link": "https://www.antena3.com/noticias/sociedad/mujer-acuchilla-marido-guardia-civil-pontevedra_202612276b3104c9187d0d4959c0f1aa.html"
+     }
+    ],
+    "image_width": 1462
+   },
+   {
+    "title": "Las excavaciones arqueológicas hallan en Granada los restos de un posible palacio nazarí",
+    "summary": "Las excavaciones arqueológicas impulsadas en el Cerro del Sol por el Patronato de la Alhambra y Generalife de Granada –dependiente de la Consejería de Cultura, Patrimonio […]",
+    "source": "The Objective",
+    "link": "https://theobjective.com/cultura/2026-12-27/excavaciones-arqueologicas-granada-palacio-nazari/",
+    "why": "Elegimos The Objective porque tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-27T22:49:00+00:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/11/sodia-leonor-catalun-a-2511.jpg",
+    "image_source": "The Objective",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
+      "link": "https://www.larazon.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra-granada_202612276b3158f0a7447d0a78cbcfc0.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Hallan restos de un posible palacio nazarí en el entorno de la Alhambra de Granada",
+      "link": "https://www.20minutos.es/andalucia/granada/hallan-los-restos-un-posible-palacio-nazari-entorno-alhambra-granada_7078061_0.html"
+     }
+    ],
+    "image_width": 1200
    },
    {
     "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
@@ -1114,23 +1148,23 @@
     "image_width": 1200
    },
    {
-    "title": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
-    "summary": "Los resultados de esta primera campaña abren nuevas perspectivas para conocer cómo se organizaba el territorio situado por encima de la ciudad palatina.",
-    "source": "La Razón",
-    "link": "https://www.larazon.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra-granada_202612276b3158f0a7447d0a78cbcfc0.html",
-    "why": "Elegimos La Razón porque tiene un titular claro y sobrio.",
+    "title": "Musetti vence a Medvedev y se cita con Alcaraz en semifinales del Six Kings Slam",
+    "summary": "El murciano se estrena este lunes en Riad ante el italiano, que ha ganado a Medvedev en dos sets. Zverev y Djokovic juegan la otra semifinal.",
+    "source": "Libertad Digital",
+    "link": "https://www.libertaddigital.com/deportes/tenis/2026-12-27/carlos-alcaraz-abre-la-pretemporada-con-una-semifinal-ante-musetti-en-el-six-kings-slam-de-riad-7510079/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "why": "Elegimos Libertad Digital porque tiene un titular claro y sobrio. Cadena SER aporta menos detalle.",
     "covered_by": 2,
-    "date": "2026-12-27T19:29:04+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/08/20/359079BC-5808-41FE-89FF-D921FD946125/edicion-2026-concluira-granada-13-septiembre-imagen-alhambra_96.jpg?crop=6000,3375,x0,y267&width=1200&height=675&optimize=low&format=webply",
-    "image_source": "La Razón",
+    "date": "2026-12-27T22:42:18+01:00",
+    "image": "https://s1.staticld.com/2026/12/27/2712-musetti.jpg",
+    "image_source": "Libertad Digital",
     "others": [
      {
-      "source": "20minutos",
-      "title": "Hallan restos de un posible palacio nazarí en el entorno de la Alhambra de Granada",
-      "link": "https://www.20minutos.es/andalucia/granada/hallan-los-restos-un-posible-palacio-nazari-entorno-alhambra-granada_7078061_0.html"
+      "source": "Cadena SER",
+      "title": "Musetti se cita con Alcaraz en las semifinales del Six Kings Slam: \"Es el mejor de los últimos meses\"",
+      "link": "https://cadenaser.com/nacional/2026/12/27/musetti-se-cita-con-alcaraz-en-las-semifinales-del-six-kings-slam-es-el-mejor-de-los-ultimos-meses-cadena-ser/"
      }
     ],
-    "image_width": 1200
+    "image_width": 2560
    },
    {
     "title": "Fridolina Rolfö, exjugadora del Barça: \"Sufrí dos abortos espontáneos y fingí lesiones que nunca tuve\"",
@@ -1149,6 +1183,19 @@
       "link": "https://www.huffingtonpost.es/deporte/fridolina-rolfo-sincera-sobre-dos-abortos-sufrio-jugaba-fc-barcelona-fingi-muchas-lesiones-nunca-tuve-f202612.html"
      }
     ],
+    "image_width": 1200
+   },
+   {
+    "title": "“Ayudemos a los niños yemeníes, los matan armas españolas”",
+    "summary": "Tengo 58 años. Soy de Barcelona. Soy psicóloga social. Estoy soltera. Sin hijos, aunque adopté un gato herido, Sobek. ¿Política? Humanitaria, justicia social. ¿Creencias? No. Creé la aconfesional oenegé Solidarios sin Fronteras, desde la que ayudamos a mujeres y niños de Yemen. (Foto: Àlex Garcia)",
+    "source": "La Vanguardia",
+    "link": "https://www.lavanguardia.com/lacontra/20261228/11717738/eva-erill-ayudemos-ninos-yemenies-matan-armas-espanolas.html",
+    "why": "Elegimos La Vanguardia porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-28T00:05:00+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3149c7d2b8e.r_d.4034-2509-612.jpeg",
+    "image_source": "La Vanguardia",
+    "others": [],
     "image_width": 1200
    },
    {
@@ -1178,14 +1225,14 @@
     "image_width": 1200
    },
    {
-    "title": "Los cabos de la Guardia Civil se plantan: cobrar como jefes cuando ejercen el mando",
-    "summary": "La Asociación Profesional de Cabos de la Guardia Civil (APC-GC) ha puesto sobre la mesa un goteo judicial difícil de ignorar: 36 fallos favorables —28 íntegros y ocho parciales— de un total de 38 resoluciones dictadas por reclamaciones de agentes que asumieron el mando de unidades sin percibir el sueldo correspondiente. Con ese balance, la organización reclama a la Dirección General que deje de…",
+    "title": "Luis García Plaza desata al Sevilla FC desde uno de los modelos de presión alta más efectivos de Europa",
+    "summary": "La intensidad, la agresividad sin balón y una presión alta perfectamente ejecutada no son opciones para este Sevilla FC de Luis García Plaza , sino sello innegociable y armas esenciales que han llevado al cuadro nervionense a asaltar la quinta plaza de LaLiga tras disputarse las primeras 17 jornadas. El Sevilla FC convierte cada robo en una amenaza inmediata para el rival.Es el tercer conjunto de…",
     "source": "ABC",
-    "link": "https://www.abc.es/espana/cabos-guardia-civil-plantan-cobrar-jefes-ejercen-20261227174054-nt.html",
+    "link": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/luis-garcia-plaza-desata-sevilla-modelos-presion-20261227190239-nts.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-27T17:41:35+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1518656636-ROXOi7T5xbt6VbUp2tF2EAL-1200x840@diario_abc.jpg",
+    "date": "2026-12-27T19:48:48+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/27/1520923533-Rfzp92YPMwUqWcsuxFgPJMO-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": [],
     "image_width": 1200
@@ -1243,25 +1290,6 @@
     "image_width": 1200
    },
    {
-    "title": "Dónde ver el Barça-Real Madrid: el día y hora del Clásico",
-    "summary": "El Palau recibe al Madrid de Pedro Martínez, que no ha perdido ningún partido en la Liga Endesa. El Barça llega en plena crisis y necesita una victoria",
-    "source": "La Vanguardia",
-    "link": "https://www.lavanguardia.com/comprar/cultura-ocio/20261227/11715441/donde-ver-barca-real-madrid-dia-hora-liga-endesa-mkt-movi.html",
-    "why": "Elegimos La Vanguardia porque tiene un titular claro y sobrio. ABC aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-27T05:50:00+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11e2fb223c1.r_d.1791-1009-1241.jpeg",
-    "image_source": "La Vanguardia",
-    "others": [
-     {
-      "source": "ABC",
-      "title": "Barça-Real Madrid en directo, el clásico despide el año en la ACB",
-      "link": "https://www.abc.es/deportes/baloncesto/barcelona-real-madrid-directo-jornada-liga-endesa-20261227120659-di.html"
-     }
-    ],
-    "image_width": 1200
-   },
-   {
     "title": "Diamantes de 7.000 euros a 100: el 'boom' de las piedras sintéticas",
     "summary": "En 1947, el icónico anuncio de De Beers popularizó la frase «Un diamante es para siempre», convirtiendo estas piedras preciosas que se formaron hace cientos o incluso miles de millones de años en las profundidades de la tierra en símbolo del amor eterno. Lo que no se imaginaban por entonces es que en un futuro cercano no haría falta una eternidad para conseguirlas. En el interior de un reactor,…",
     "source": "ABC",
@@ -1270,19 +1298,6 @@
     "covered_by": 1,
     "date": "2026-12-27T13:43:50+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/27/1521827776-R93MXqOZsep4GIDeBVPAykI-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": [],
-    "image_width": 1200
-   },
-   {
-    "title": "Hay profesores en Madrid que no hacen huelga",
-    "summary": "Mi padre ha sido profesor en institutos públicos toda su vida. Empezó con 23 años y se ha jubilado a los 68. Vocación por la enseñanza y capacidad de trabajo. Vio cómo otros más jóvenes se iban quemando: no podían con la indisciplina, la burocracia o el desinterés de los alumnos. Él seguía. Disciplinaba a los dispersos, tomaba la burocracia como un resfriado y rompía la pared de desinterés.…",
-    "source": "ABC",
-    "link": "https://www.abc.es/opinion/juan-soto-ivars-profesores-madrid-huelga-20261226190816-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T13:16:26+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/26/560x560-huelga-de-profesores%20(1).gif",
     "image_source": "ABC",
     "others": [],
     "image_width": 1200
@@ -1353,121 +1368,20 @@
     "image_width": 1200
    },
    {
-    "title": "El 10% de la comida para estas fiestas se desperdicia: ¿Qué hacer con las sobras?",
-    "summary": "Terminar las fiestas con la nevera llena de restos es habitual en la mayoría de los hogares. En un contexto de precios altos, la cocina de aprovechamiento y una buena conservación permiten dar salida a las sobras, sin repetir menú durante los próximos días.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/economia/10-comida-estas-fiestas-desperdicia-que-hacer-sobras_202612276b3136f6187d0d4959c11b7f.html",
-    "why": "Elegimos Antena 3 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "El gadget de las fiestas, realme GT 8 Pro: el móvil que quiere que vuelva la nostalgia a la fotografía",
+    "summary": "La colaboración con Ricoh GR introduce en este smartphone una filosofía diferente de fotografía móvil, con distancias focales y perfiles de imagen inspirados en la fotografía callejera. A eso le suma batería y potencia.",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/tecnologia/gadget-fiestas-realme-8-pro-movil-que-quiere-que-vuelva-nostalgia-fotografia_202612276b318df1ca3ee244ee0d7ec6.html",
+    "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-27T17:06:18+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2023/12/27/4C7B57BF-300B-4231-AFE7-BAEC309A81B8/sobras-navidad-asi-podemos-darle-segunda-tercera-oportunidad-comida_96.jpg?crop=1920,1080,x0,y0&width=1200&height=675&optimize=low&format=webply",
-    "image_source": "Antena 3",
+    "date": "2026-12-27T23:15:13+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/8F990DF4-1CEB-4F95-AC51-1C490A5F6730/vuelven-tiempos-blanco-negro_96.jpg?crop=757,426,x0,y91&width=1200&height=675&optimize=low&format=webply",
+    "image_source": "La Razón",
     "others": [],
     "image_width": 1200
-   },
-   {
-    "title": "Una maestra interina explica por qué se plantea dejar la educación pública: \"Quiero una estabilidad\"",
-    "summary": "María Montoya es una joven maestra de Primaria que vive en Barcelona y que, en un vídeo publicado en redes sociales (@merins15 en TikTok), ha explicado que se está planteando dejar de trabajar en la educación pública, donde actualmente ejerce como interina. En su intervención, ha compartido su punto de vista sobre la situación que están viviendo los docentes. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/virales/una-profesora-explica-que-plantea-dejar-educacion-publica-tengo-pensamientos-intrusivos-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T20:01:08+01:00",
-    "image": null,
-    "image_source": null,
-    "others": []
    }
   ],
   "international": [
-   {
-    "title": "Un informe secreto revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán, según el 'New York Times'",
-    "summary": "En menos de seis semanas, la Fuerza Aérea consumió el doble de munición de lo previsto y, después de empezar a bombardear, tuvo dificultades para determinar qué objetivos habían resultado dañados o destruidos Quién puede desatascar Ormuz y poner fin a la batalla naval entre EEUU e Irán ante el repunte de los ataques Un informe secreto encargado por la Fuerza Aérea de Estados Unidos concluyó que…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 7,
-    "date": "2026-12-27T17:56:39+00:00",
-    "image": "https://static.eldiario.es/clip/f480a546-8ac6-44b2-a1d6-9376e8d53818_16-9-discover-aspect-ratio_default_0_x877y561.jpg",
-    "image_source": "elDiario.es",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán",
-      "link": "https://www.elmundo.es/internacional/2026/12/27/6b314da5e9cf4a3f208b458c.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Un informe señala que la Fuerza Aérea de EE.UU. no estaba preparada para atacar Irán",
-      "link": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html"
-     },
-     {
-      "source": "El Español",
-      "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba lista para la guerra con Irán: \"Hubo graves fallos de planificación\"",
-      "link": "https://www.elespanol.com/mundo/america/eeuu/20261227/informe-revela-fuerza-aerea-eeuu-no-lista-guerra-iran-graves-fallos-planificacion/1003744508335_0.html"
-     },
-     {
-      "source": "El Confidencial",
-      "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán, según el NYT",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-27/un-informe-revela-que-fuerza-aerea-de-ee-uu-no-estaba-preparada-contra-iran-segun-el-nyt_4494531/"
-     },
-     {
-      "source": "laSexta",
-      "title": "Guerra en Irán en directo | Un informe secreto revela que la Fuerza Aérea de EEUU no estaba preparada al inicio de la guerra contra Irán",
-      "link": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html"
-     },
-     {
-      "source": "El Independiente",
-      "title": "Un informe secreto de la Fuerza Aérea admite que EEUU sería \"incapaz\" de librar una guerra contra China tras los fallos en Irán",
-      "link": "https://www.elindependiente.com/internacional/2026/12/27/un-informe-secreto-de-la-fuerza-aerea-admite-que-eeuu-seria-incapaz-de-librar-una-guerra-contra-china-tras-los-fallos-en-iran/"
-     }
-    ],
-    "image_width": 1200
-   },
-   {
-    "title": "Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto",
-    "summary": "La avalancha ocurrió cuando miles de personas intentaban entrar al Estadio Militar para ver al rapero Tiakola, cuyo espectáculo fue cancelado antes de su salida al escenario, las víctimas tenían entre 15 y 24 años",
-    "source": "Infobae",
-    "link": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/",
-    "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia, France 24 aportan menos detalle.",
-    "covered_by": 7,
-    "date": "2026-12-27T14:46:27+00:00",
-    "image": "https://www.infobae.com/resizer/v2/KMVFDRPSLZBKPOY2BXXDF5XMLQ.JPG?auth=11be10d0507b8832aafd7af3fba9bb62dba1667007d5a5fdd0b4856c694df264&smart=true&width=1600",
-    "image_source": "Infobae",
-    "others": [
-     {
-      "source": "DW Español",
-      "title": "Al menos 21 muertos en Camerún en estampida previa a un concierto",
-      "link": "https://www.dw.com/es/al-menos-21-muertos-en-camerún-en-estampida-previa-a-un-concierto/a-80301962?maca=spa-rss-sp-top-547-rdf"
-     },
-     {
-      "source": "Euronews",
-      "title": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
-      "link": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun"
-     },
-     {
-      "source": "Libertad Digital",
-      "title": "Tragedia en Camerún: 21 muertos en una avalancha antes del concierto del rapero Tiakola",
-      "link": "https://www.libertaddigital.com/internacional/mundo/2026-12-27/tragedia-en-camerun-21-muertos-en-una-avalancha-durante-un-concierto-del-rapero-tiakola-7510053/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "20minutos",
-      "title": "Mueren 21 personas y otras 31 resultan heridas en una estampida antes de un concierto en Camerún",
-      "link": "https://www.20minutos.es/internacional/menos-diez-muertos-una-docena-heridos-una-estampida-antes-un-concierto-camerun_7078068_0.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Al menos 21 muertos y 31 heridos en Camerún antes del concierto del rapero Tiakola",
-      "link": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html"
-     },
-     {
-      "source": "France 24",
-      "title": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
-      "link": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos"
-     }
-    ],
-    "also": [],
-    "image_width": 1600
-   },
    {
     "title": "Una nueva jornada de protestas contra el Gobierno de Eisenkot deja 31 policías heridos en Tel Aviv",
     "summary": "Al menos 67 personas han resultado heridas, entre ellas 31 policías, durante las manifestaciones registradas este sábado en Tel Aviv contra el nuevo primer ministro israelí, Gadi Eisenkot, y alentadas por la oposición ultraconservadora que lidera el jefe de Gobierno saliente, Benjamin Netanyahu, desde las últimas semanas.",
@@ -1546,6 +1460,81 @@
       "source": "Euronews",
       "title": "Díaz-Canel asegura que Cuba no se rendirá ante una posible agresión militar de Estados Unidos",
       "link": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni"
+     }
+    ],
+    "also": [],
+    "image_width": 1200
+   },
+   {
+    "title": "Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto",
+    "summary": "La avalancha ocurrió cuando miles de personas intentaban entrar al Estadio Militar para ver al rapero Tiakola, cuyo espectáculo fue cancelado antes de su salida al escenario, las víctimas tenían entre 15 y 24 años",
+    "source": "Infobae",
+    "link": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/",
+    "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia, France 24 aportan menos detalle.",
+    "covered_by": 6,
+    "date": "2026-12-27T14:46:27+00:00",
+    "image": "https://www.infobae.com/resizer/v2/KMVFDRPSLZBKPOY2BXXDF5XMLQ.JPG?auth=11be10d0507b8832aafd7af3fba9bb62dba1667007d5a5fdd0b4856c694df264&smart=true&width=1600",
+    "image_source": "Infobae",
+    "others": [
+     {
+      "source": "DW Español",
+      "title": "Al menos 21 muertos en Camerún en estampida previa a un concierto",
+      "link": "https://www.dw.com/es/al-menos-21-muertos-en-camerún-en-estampida-previa-a-un-concierto/a-80301962?maca=spa-rss-sp-top-547-rdf"
+     },
+     {
+      "source": "Euronews",
+      "title": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
+      "link": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun"
+     },
+     {
+      "source": "20minutos",
+      "title": "Mueren 21 personas y otras 31 resultan heridas en una estampida antes de un concierto en Camerún",
+      "link": "https://www.20minutos.es/internacional/menos-diez-muertos-una-docena-heridos-una-estampida-antes-un-concierto-camerun_7078068_0.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Al menos 21 muertos y 31 heridos en Camerún antes del concierto del rapero Tiakola",
+      "link": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html"
+     },
+     {
+      "source": "France 24",
+      "title": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
+      "link": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos"
+     }
+    ],
+    "also": [],
+    "image_width": 1600
+   },
+   {
+    "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+    "summary": "El avión ruso, según precisó Kosiniak-Kamysz, volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, lo que no impidió la intervención de los cazas polacos que despegaron de la base militar de Malbork, en el norte de Polonia Finlandia recibe el respaldo de la UE y la OTAN tras señalar como “probable” misil ruso el objeto derribado esta semana Una pareja de…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
+    "covered_by": 5,
+    "date": "2026-12-26T17:28:19+00:00",
+    "image": "https://static.eldiario.es/clip/45dd40f1-859d-4e16-8258-fbe5de9d7f7c_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "Euronews",
+      "title": "Polonia intercepta un avión ruso sin identificación sobre el Báltico",
+      "link": "https://es.euronews.com/2026/12/26/polonia-intercepta-un-avion-ruso-sin-identificacion-sobre-el-baltico"
+     },
+     {
+      "source": "El Español",
+      "title": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
+      "link": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Polonia intercepta un avión de reconocimiento ruso en el Báltico y halla otro dron caído",
+      "link": "https://www.libertaddigital.com/defensa/2026-12-27/polonia-intercepta-un-avion-de-reconocimiento-ruso-en-el-baltico-y-halla-otro-dron-caido-7509966/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      }
     ],
     "also": [],
@@ -1666,23 +1655,52 @@
     "image_width": 1200
    },
    {
-    "title": "'El Niño' deja ya más de un centenar de muertos y casi 400.000 afectados en Ecuador",
-    "summary": "El Gobierno de Ecuador ha cifrado en 101 el número de fallecidos por las incidencias ocasionadas por el fenómeno climático 'El Niño', que ha afectado a más de 375.000 personas desde finales de agosto, principalmente en el litoral del país, y mantiene la alerta por fuertes lluvias, deslizamientos de tierra e inundaciones.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-nino-deja-ya-mas-centenar-muertos-casi-400000-afectados-ecuador-20261227213915.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-27T20:39:15+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227213915_1200.jpg",
-    "image_source": "Europa Press",
+    "title": "El dron ruso caído en el sureste de Polonia contenía una ojiva militar",
+    "summary": "El aparato violó el espacio aéreo polaco durante este sábado y cayó en Miętkie-Kolonia, en la región de Lublin, al sureste del país. Este, un dron Geran-5, podría haber detonado un explosivo.",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
+    "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-27T12:50:39+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2025/09/11/BDFCE2E3-BDC9-468C-9FB7-20F27585FD60/asi-son-geran-2-drones-que-rusia-lanzado-polonia_96.jpg?crop=1600,900,x0,y163&width=1200&height=675&optimize=low&format=webply",
+    "image_source": "Antena 3",
     "others": [
      {
-      "source": "Libertad Digital",
-      "title": "'El Niño' deja más de un centenar de muertos y más de 372.000 afectados en Ecuador",
-      "link": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-27/el-nino-deja-mas-de-un-centenar-de-muertos-y-mas-de-372-000-afectados-en-ecuador-7510076/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "source": "Antena 3",
+      "title": "La Fiscalía polaca confirma la caída de un dron ruso a 20 kilómetros de la frontera con Ucrania",
+      "link": "https://www.antena3.com/noticias/mundo/fiscalia-polaca-confirma-caida-dron-ruso-20-kilometros-frontera-ucrania_202612276b31052e187d0d4959c0f26d.html"
+     },
+     {
+      "source": "DW Español",
+      "title": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
+      "link": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-top-547-rdf"
      }
     ],
     "image_width": 1200
+   },
+   {
+    "title": "Putin asegura que quiere la paz en Ucrania \"cuanto antes, mejor\" y dice confiar en Trump: \"Tenemos cierta química\"",
+    "summary": "El presidente ruso espera que la colaboración con EEUU de resultados pese a que \"muchos asuntos no se están solucionando con la celeridad\" deseada. Más información: Zelenski advierte de que Rusia prepara un ataque masivo para finales de año: \"Está acumulando misiles\"",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/mundo/europa/20261227/putin-asegura-quiere-paz-ucrania-mejor-dice-confiar-trump-cierta-quimica/1003744508207_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-27T15:24:16+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432913.jpg?p=c:1920:1081:nowe:0:111/w:1706/h:960&h=B5iZAg_Q",
+    "image_source": "El Español",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Putin afirma que quiere la paz con Ucrania \"cuanto antes, mejor\" y habla de su \"química\" con Trump: \"Confío en él\"",
+      "link": "https://www.lasexta.com/noticias/internacional/putin-afirma-que-quiere-paz-ucrania-cuanto-antes-mejor-habla-quimica-trump-confio_202612276b314934187d0d4959c12ac6.html"
+     },
+     {
+      "source": "The Objective",
+      "title": "Putin quiere la paz en Ucrania «cuanto antes, mejor» y confía en su sintonía con Trump",
+      "link": "https://theobjective.com/internacional/2026-12-27/putin-paz-ucrania-eeuu-trump/"
+     }
+    ],
+    "image_width": 1706
    },
    {
     "title": "Un oficial israelí es imputado tras ganar 46.000 euros en Polymarket con apuestas sobre la guerra contra Irán",
@@ -1781,6 +1799,25 @@
     "image_width": 1200
    },
    {
+    "title": "Noruega ha detectado en 2026 dos violaciones de su espacio aéreo a cargo de aviones rusos",
+    "summary": "Los episodios tuvieron lugar cerca de Andøya y Vardø; Oslo los atribuye a posibles fallos de navegación, aunque su ministro de Defensa los califica de inaceptables",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/mundo/europa/2026-12-27/aviones-rusos-violan-espacio-aereo-noruega-1tps_4494603/",
+    "why": "Elegimos El Confidencial porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T22:04:00+01:00",
+    "image": "https://images.ecestaticos.com/D441VxnHqmcUgDI1Eh3V7Z_-XT8=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc6d%2F22a%2F180%2Fc6d22a1806f6cb4c35cd2b9b4508aca6.jpg",
+    "image_source": "El Confidencial",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Noruega ha detectado en 2026 dos violaciones de su espacio aéreo a cargo de aviones rusos",
+      "link": "https://www.20minutos.es/internacional/noruega-ha-detectado-2026-dos-violaciones-su-espacio-aereo-cargo-aviones-rusos_7078142_0.html"
+     }
+    ],
+    "image_width": 1600
+   },
+   {
     "title": "Guerra Rusia - Ucrania, en directo | Zelenski confirma el uso del misil FP-7 en el ataque a una fábrica de componentes rusa",
     "summary": "El presidente ucraniano, Volodímir Zelenski, confirmó este domingo el uso por parte de las Fuerzas Armadas de Ucrania del misil balístico FP-7 contra una fábrica de componentes críticos para sistemas militares rusos en la región de Bryansk, al suroeste de la Federación de Rusia.",
     "source": "laSexta",
@@ -1798,44 +1835,6 @@
      }
     ],
     "image_width": 1200
-   },
-   {
-    "title": "La epidemia de ébola en la República Democrática del Congo ya deja más de 7.000 muertos",
-    "summary": "La epidemia es la más mortífera en la historia del país, y los combates y la inseguridad complican los esfuerzos para contener el virus en las zonas del este.",
-    "source": "Euronews",
-    "link": "https://es.euronews.com/2026/12/27/la-epidemia-de-ebola-en-la-republica-democratica-del-congo-ya-deja-mas-de-7000-muertos",
-    "why": "Elegimos Euronews porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-27T21:26:55+01:00",
-    "image": "https://www.infobae.com/resizer/v2/CUS4ETCJEFDTPH5N43EMUBCZWY.JPG?auth=16f3f3f2e0fff5d311d9a5713735d051b671c08c38dfb47c2e04ca8d3be61d32&smart=true&width=1600",
-    "image_source": "Infobae",
-    "others": [
-     {
-      "source": "Infobae",
-      "title": "El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo",
-      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/"
-     }
-    ],
-    "image_width": 1600
-   },
-   {
-    "title": "Putin asegura que quiere la paz en Ucrania \"cuanto antes, mejor\" y dice confiar en Trump: \"Tenemos cierta química\"",
-    "summary": "El presidente ruso espera que la colaboración con EEUU de resultados pese a que \"muchos asuntos no se están solucionando con la celeridad\" deseada. Más información: Zelenski advierte de que Rusia prepara un ataque masivo para finales de año: \"Está acumulando misiles\"",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/mundo/europa/20261227/putin-asegura-quiere-paz-ucrania-mejor-dice-confiar-trump-cierta-quimica/1003744508207_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-27T15:24:16+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432913.jpg?p=c:1920:1081:nowe:0:111/w:1706/h:960&h=B5iZAg_Q",
-    "image_source": "El Español",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Putin afirma que quiere la paz con Ucrania \"cuanto antes, mejor\" y habla de su \"química\" con Trump: \"Confío en él\"",
-      "link": "https://www.lasexta.com/noticias/internacional/putin-afirma-que-quiere-paz-ucrania-cuanto-antes-mejor-habla-quimica-trump-confio_202612276b314934187d0d4959c12ac6.html"
-     }
-    ],
-    "image_width": 1706
    },
    {
     "title": "Así ha sido el segundo paseo espacial de 2 astronautas para reparar el sistema de refrigeración de la EEI",
@@ -1897,6 +1896,26 @@
     "image_width": 1920
    },
    {
+    "title": "El gobernador del Banco de Israel renunció dos años antes de terminar su mandato y alertó sobre el costo de la guerra",
+    "summary": "En una carta al primer ministro Gadi Eisenkot, Amir Yaron advirtió sobre el endeudamiento, el aumento del presupuesto militar, la baja productividad y los riesgos de un mayor aislamiento internacional",
+    "source": "Infobae",
+    "link": "https://www.infobae.com/america/mundo/2026/12/27/el-gobernador-del-banco-de-israel-renuncio-dos-anos-antes-de-terminar-su-mandato-y-alerto-sobre-el-costo-de-la-guerra/",
+    "why": "Elegimos Infobae porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T18:29:13+00:00",
+    "image": "https://www.infobae.com/resizer/v2/TR3YECZATVFH3IRFKVLV7S6Y7I.JPG?auth=50a7e27ea6d57323599ad614704ce8bc4a792492e4c9a404eeed37d22de0e0a8&smart=true&width=1600",
+    "image_source": "Infobae",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión",
+      "link": "https://www.lavanguardia.com/economia/20261227/11717656/gobernador-banco-israel-amir-yaron-anuncia-dimision.html"
+     }
+    ],
+    "also": [],
+    "image_width": 1600
+   },
+   {
     "title": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
     "summary": "A lo largo del mes 39 buques han sido atacados en el Estrecho, la cifra más alta desde el comienzo de la guerra",
     "source": "La Vanguardia",
@@ -1911,25 +1930,6 @@
       "source": "El Debate",
       "title": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
       "link": "https://www.eldebate.com/internacional/20261227/iran-afirma-otros-cuatro-petroleros-han-chocado-minas-plena-escalada-ormuz_495678.html"
-     }
-    ],
-    "image_width": 1200
-   },
-   {
-    "title": "La Fiscalía polaca confirma la caída de un dron ruso a 20 kilómetros de la frontera con Ucrania",
-    "summary": "Este suceso ha ocurrido un día después de la tregua navideña de 48 horas entre Rusia y Ucrania.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/mundo/fiscalia-polaca-confirma-caida-dron-ruso-20-kilometros-frontera-ucrania_202612276b31052e187d0d4959c0f26d.html",
-    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-27T13:34:57+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2025/09/11/BDFCE2E3-BDC9-468C-9FB7-20F27585FD60/asi-son-geran-2-drones-que-rusia-lanzado-polonia_96.jpg?crop=1600,900,x0,y163&width=1200&height=675&optimize=low&format=webply",
-    "image_source": "Antena 3",
-    "others": [
-     {
-      "source": "DW Español",
-      "title": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
-      "link": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-top-547-rdf"
      }
     ],
     "image_width": 1200
@@ -1952,25 +1952,6 @@
      }
     ],
     "image_width": 1024
-   },
-   {
-    "title": "Dinamarca creará a los “Rangers”, una unidad en sus Fuerzas Armadas para reforzar la defensa y capacidad en Groenlandia",
-    "summary": "“Nos permitirá contar con más ‘ojos y oídos’ en zonas remotas” de la isla, aseguró el ministro de Defensa danés, Jeppe Bruus tras el anuncio del nuevo cuerpo que tendrá tareas de vigilancia y patrullaje",
-    "source": "Infobae",
-    "link": "https://www.infobae.com/america/mundo/2026/12/27/dinamarca-creara-a-los-rangers-una-unidad-en-sus-fuerzas-armadas-para-reforzar-la-defensa-y-capacidad-en-groenlandia/",
-    "why": "Elegimos Infobae porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-27T04:39:10+00:00",
-    "image": "https://www.infobae.com/resizer/v2/DNJ526OQ7BU4ZUMXOKDYN5A2RM.jpg?auth=61d0f17b043f6e3c827a58caf734eb328e0444e5ec8326c9714bc614b573b481&smart=true&width=1600",
-    "image_source": "Infobae",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Dinamarca crea una nueva unidad en sus Fuerzas Armadas para Groenlandia",
-      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2ff727e4d4d8fd1f8b4583.html"
-     }
-    ],
-    "image_width": 1600
    },
    {
     "title": "A Putin se le atraviesa el Donbás y Ucrania contraataca en un mal año para Rusia en el frente",
@@ -2041,6 +2022,19 @@
     "image_width": 1200
    },
    {
+    "title": "Moldavia detecta hasta cuatro entradas de drones en su espacio aéreo en apenas 24 horas",
+    "summary": "El Centro de Operaciones Aéreas del Ejército de Moldavia ha denunciado que este domingo a las 19.28 se registró un nuevo vuelo no autorizado en el espacio aéreo de la República de Moldavia de un dron a reacción.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-moldavia-detecta-cuatro-entradas-drones-espacio-aereo-apenas-24-horas-20261227230258.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T22:02:58+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227230258_1200.jpg",
+    "image_source": "Europa Press",
+    "others": [],
+    "image_width": 1200
+   },
+   {
     "title": "Una mujer, su recién nacido y un menor mueren en una embarcación de migrantes cerca de Creta",
     "summary": "Una mujer, su bebé recién nacido y un niño de unos 6 años de edad han muerto en una embarcación de migrantes que pretendían llegar a las costas de Creta, en el sur de Grecia, según han confirmado las autoridades.",
     "source": "Europa Press",
@@ -2093,6 +2087,18 @@
     "image_width": 1600
    },
    {
+    "title": "Las profecías de Nostradamus de 2027: fuego, crisis financiera y crisis política",
+    "summary": "Paisajes en llamas, crisis de deuda, luchas políticas y un tesoro antiguo con maldición mortal: según las interpretaciones de Nostradamus, 2027 sería un año de grandes cambios.",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/27/las-profecias-de-nostradamus-de-2027-fuego-crisis-financiera-y-crisis-politica",
+    "why": "Elegimos Euronews porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T23:50:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
     "title": "Cómo los antiguos mesopotámicos construyeron redes que conectaron al mundo",
     "summary": "Los autores, Giacomo Benati y Sergi Lozano, reunieron cerca de 1.000 sitios geolocalizados y reconstruyeron cauces, pasos montañosos y corredores históricos para seguir los desplazamientos entre asentamientos del período de Uruk antiguo",
     "source": "Infobae",
@@ -2104,19 +2110,6 @@
     "image_source": "Infobae",
     "others": [],
     "image_width": 1600
-   },
-   {
-    "title": "¿Qué implican los nuevos ataques de Israel contra Líbano bajo el nuevo Gobierno de Eisenkot?",
-    "summary": "Las Fuerzas Armadas de Israel llevaron a cabo múltiples ataques en territorio libanés, logrando neutralizar al comandante militar de Hezbolá, Mohammed Allí Sharif, también conocido como Bilal Abu Isa. Para el analista internacional y especialista en Medio Oriente, Alberto García Watson, \"el ataque responde a la situación interna que atraviesa Israel\".",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/video/20261227-qu%C3%A9-implican-los-nuevos-ataques-de-israel-contra-l%C3%ADbano-bajo-el-nuevo-gobierno-de-eisenkot",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T18:54:26+00:00",
-    "image": "https://s.france24.com/media/display/6a49d576-0214-11f2-a397-dda51d11c6f2/w:1024/p:16x9/ES-20261227-090227-090816-CS.jpg",
-    "image_source": "France 24",
-    "others": [],
-    "image_width": 1024
    }
   ],
   "barcelona": [
@@ -2265,6 +2258,19 @@
      }
     ],
     "image_width": 2700
+   },
+   {
+    "title": "Mocadors al Palau després d’una nova derrota del Barça de bàsquet contra el Reial Madrid | VÍDEO",
+    "summary": "Una més. Nova derrota del Barça de bàsquet contra el Madrid , que malgrat arribar amb moltes baixes s’ha imposat al Palau, i s’apropa als 1000 dies sense perdre al feu blaugrana. Els blancs guanyen per 89 a 107 i l’afició blaugrana, farta, acomiada l’equip amb mocadors i xiulets. L’etapa de Sekulic cada copa més […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/esports/mocadors-palau-ences-derrota-barca-basquet-reial-madrid/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T22:08:13+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/IMG-20261227-WA0004-2026-12-27.jpg",
+    "image_source": "Betevé",
+    "others": [],
+    "image_width": 1600
    },
    {
     "title": "BComú i ERC rebutgen els pressupostos progressistes de Collboni a les portes de les municipals",
@@ -2488,19 +2494,6 @@
     "image_width": 750
    },
    {
-    "title": "L’any podria acabar amb un canvi de temps: fred general, vent i nevada al Pirineu",
-    "summary": "Sembla que parlar de fred és notícia últimament i és que, per desgràcia, el fred d’hivern és cada vegada més car de veure. Després d’un inici de Nadal trepidant pel que fa a unes temperatures insòlites i uns rècords constants, sembla que el vent del nord, la neu i el fred, faran un tomb en […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/medi-ambient/canvi-de-temps-finals-cap-dany-mes-fred/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T16:08:54+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/anomal_850-2026-12-27.jpg",
-    "image_source": "Betevé",
-    "others": [],
-    "image_width": 1920
-   },
-   {
     "title": "El Bicing manté el suplement d’ús de les bicicletes elèctriques per al 2027",
     "summary": "Els usuaris del Bicing continuaran pagant l’any 2027 el suplement d’ús per fer servir una bicicleta elèctrica. En un any en què totes les bicicletes seran elèctriques a l’estiu o abans, l’Ajuntament ha decidit mantenir la tarifa de 0,40 euros per cada vegada que un abonat de la tarifa plana faci servir una bicicleta elèctrica … Continued",
     "source": "Tot Barcelona",
@@ -2512,6 +2505,19 @@
     "image_source": "Tot Barcelona",
     "others": [],
     "image_width": 2560
+   },
+   {
+    "title": "L’any podria acabar amb un canvi de temps: fred general, vent i nevada al Pirineu",
+    "summary": "Sembla que parlar de fred és notícia últimament i és que, per desgràcia, el fred d’hivern és cada vegada més car de veure. Després d’un inici de Nadal trepidant pel que fa a unes temperatures insòlites i uns rècords constants, sembla que el vent del nord, la neu i el fred, faran un tomb en […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/medi-ambient/canvi-de-temps-finals-cap-dany-mes-fred/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T16:08:54+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/anomal_850-2026-12-27.jpg",
+    "image_source": "Betevé",
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "FGC invertirà 1.976 milions d'euros per ampliar i millorar els serveis fins al 2031",
@@ -2564,19 +2570,6 @@
     "image_source": "Catalunya Press",
     "others": [],
     "image_width": 640
-   },
-   {
-    "title": "Per què s’ha tenyit de rosa el cel de Barcelona durant la nit de Sant Esteve?",
-    "summary": "Han estat molts els curiosos que han fotografiat una llum estranya al cel de Barcelona. Aquest Sant Esteve al vespre, la saturació de l’ambient i l’entrada del vent marítim va portar l’aparició de núvols baixos i una manta de boira que va engolir diversos punts de la ciutat. Així s’observava des de la nostra càmera […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/medi-ambient/llum-estranya-al-cel-nadalenc/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T10:48:22+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/LLUM_ROSA-2026-12-27.jpg",
-    "image_source": "Betevé",
-    "others": [],
-    "image_width": 1920
    },
    {
     "title": "Los chefs mexicanos que conquistaron una estrella Michelin abren nueva casa en Barcelona: \"Aquí el público es más exigente que en Madrid\"",
@@ -2659,18 +2652,6 @@
     "image_width": 2000
    },
    {
-    "title": "Un Nadal Genial 2026",
-    "summary": "Lloc: Sala '1 d'octubre' del C.C.Calisay",
-    "source": "Ajuntament d'Arenys de Mar",
-    "link": "http://arenysdemar.cat/document.php?id=51349",
-    "why": "Elegimos Ajuntament d'Arenys de Mar porque incluye datos concretos.",
-    "covered_by": 1,
-    "date": "2026-12-27T16:00:00+01:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
     "title": "Els Pastorets",
     "summary": "Un imprescindible de cada Nadal - Lloc: Seràfics Casa de Teatre",
     "source": "Ajuntament d'Arenys de Mar",
@@ -2693,18 +2674,6 @@
     "why": "Elegimos boletinbien.com porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-24T09:55:59+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "Esquiada per a infants i joves al març",
-    "summary": "",
-    "source": "Ajuntament de Sant Vicenç de Montalt",
-    "link": "http://www.svmontalt.cat/document.php?id=24750",
-    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
-    "covered_by": 1,
-    "date": "2026-12-21T00:00:00+01:00",
     "image": null,
     "image_source": null,
     "others": []
@@ -2870,8 +2839,7 @@
     "name": "La Vanguardia Maresme"
    },
    {
-    "name": "marina360",
-    "failed": true
+    "name": "marina360"
    },
    {
     "name": "Google Noticias Maresme"
@@ -2907,8 +2875,7 @@
   ],
   "catalonia": [
    {
-    "name": "El Punt Avui",
-    "failed": true
+    "name": "El Punt Avui"
    },
    {
     "name": "Ara"
@@ -2942,8 +2909,5 @@
    }
   ]
  },
- "errors": [
-  "marina360: <urlopen error timed out>",
-  "El Punt Avui: not well-formed (invalid token): line 17, column 88"
- ]
+ "errors": []
 }
