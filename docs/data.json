@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:13:49.763676+00:00",
+ "generated": "2026-12-27T18:34:12.214057+00:00",
  "sections": {
   "front": [
    {
@@ -90,7 +90,8 @@
      }
     ],
     "also": [],
-    "section": "national"
+    "section": "national",
+    "image_width": 1200
    },
    {
     "title": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
@@ -187,7 +188,8 @@
      "https://www.france24.com/es/medio-oriente/20261227-israel-mata-a-un-comandante-militar-de-hezbol%C3%A1-en-un-ataque-en-l%C3%ADbano-y-beirut-denuncia-una-escalada",
      "https://www.europapress.es/internacional/noticia-hezbola-suspende-bloqueo-aeropuerto-beirut-funeral-jefe-militar-asesinado-israel-20261227074359.html"
     ],
-    "section": "international"
+    "section": "international",
+    "image_width": 1024
    },
    {
     "title": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
@@ -201,14 +203,14 @@
     "image_source": "elDiario.es",
     "others": [
      {
-      "source": "El Español",
-      "title": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
-      "link": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html"
-     },
-     {
       "source": "HuffPost",
       "title": "Muere un montañero en la cumbre del Veleta en Sierra Nevada y su hijo resulta herido",
       "link": "https://www.huffingtonpost.es/sociedad/muere-montanero-cumbre-veleta-sierra-nevada-hijo-resulta-herido-f202612.html"
+     },
+     {
+      "source": "El Español",
+      "title": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
+      "link": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html"
      },
      {
       "source": "Antena 3",
@@ -252,7 +254,8 @@
      }
     ],
     "also": [],
-    "section": "national"
+    "section": "national",
+    "image_width": 1200
    },
    {
     "title": "El mensaje de Feijóo a los partidos que no irán a ver al rey: \"No se puede disfrazar de rebeldía la mala educación\"",
@@ -317,7 +320,8 @@
      }
     ],
     "also": [],
-    "section": "national"
+    "section": "national",
+    "image_width": 1706
    },
    {
     "title": "Polonia intercepta un avión de reconocimiento ruso en el mar Báltico y halla otro dron en su territorio",
@@ -327,7 +331,7 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
     "covered_by": 10,
     "date": "2026-12-27T00:45:48+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227014548_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227014548_1200.jpg",
     "image_source": "Europa Press",
     "others": [
      {
@@ -341,14 +345,14 @@
       "link": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html"
      },
      {
-      "source": "El Español",
-      "title": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
-      "link": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html"
-     },
-     {
       "source": "Euronews",
       "title": "Polonia intercepta un avión ruso sin identificación sobre el Báltico",
       "link": "https://es.euronews.com/2026/12/26/polonia-intercepta-un-avion-ruso-sin-identificacion-sobre-el-baltico"
+     },
+     {
+      "source": "El Español",
+      "title": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
+      "link": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html"
      },
      {
       "source": "El Confidencial",
@@ -377,7 +381,8 @@
      }
     ],
     "also": [],
-    "section": "international"
+    "section": "international",
+    "image_width": 1200
    },
    {
     "title": "S’inicia el procés per multar amb mig milió d’euros el fons Vandor per incomplir la reserva del 30 %",
@@ -432,7 +437,8 @@
      }
     ],
     "also": [],
-    "section": "barcelona"
+    "section": "barcelona",
+    "image_width": 1920
    },
    {
     "title": "Una nueva jornada de protestas contra el Gobierno de Eisenkot deja 31 policías heridos en Tel Aviv",
@@ -442,7 +448,7 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 8,
     "date": "2026-12-27T00:25:27+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227012527_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227012527_1200.jpg",
     "image_source": "Europa Press",
     "others": [
      {
@@ -485,7 +491,8 @@
      "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html",
      "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/"
     ],
-    "section": "international"
+    "section": "international",
+    "image_width": 1200
    },
    {
     "title": "Serbia celebra elecciones presidenciales en medio de una transición política y con baja participación",
@@ -532,7 +539,8 @@
     "also": [
      "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil"
     ],
-    "section": "international"
+    "section": "international",
+    "image_width": 1024
    },
    {
     "title": "Mor el sindicalista i exregidor barceloní del PSUC Manuel Gómez Acosta",
@@ -577,7 +585,8 @@
      }
     ],
     "also": [],
-    "section": "barcelona"
+    "section": "barcelona",
+    "image_width": 1200
    },
    {
     "title": "El derrumbe parcial de una fachada en Mataró obliga a desalojar tres edificios sin heridos",
@@ -587,7 +596,7 @@
     "why": "Elegimos MONCLOA.COM porque tiene un titular claro y sobrio. Diari ARA aporta menos detalle.",
     "covered_by": 7,
     "date": "2026-12-27T08:10:05+00:00",
-    "image": "https://capgros.elnacional.cat/uploads/s1/16/18/96/0/facana-caiguda_2_311x311.jpeg",
+    "image": "https://capgros.elnacional.cat/uploads/s1/16/18/96/9/facana-caiguda_12_634x319.jpeg",
     "image_source": "Capgròs",
     "others": [
      {
@@ -624,7 +633,8 @@
     "also": [
      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXAwZUdUbUZkYmhhczVjX1pwMmhjQ21DTkkxc3l0Rk4wWVJpTDUyUnphNVJPbC01dWRYU2cxM3hEVVN3cFZEWVRHeTlzTkowWHRLb182cGppeXB6OWVSdmNVWFd6MzZsd2RuRTdoMjlUTHdOQnYwSUVENW9kSGNjWWN3dUp6VkQ1X05LdmQ2dE80bkQ3N25SRkJaZnRlSm9oeDVoLVNPelVPa0R2N3JTWWhvSm1GY1RE0gG-AUFVX3lxTE1SSVZELXVFZ005NnNnMDRaUHZkbGtRcjlUZVZySlN0dU5hWUpjZWhUbDZ2cGdob21VazZwcjhNeEJsUTlXUEozMW9OS1NEdjhYa0FOSFJrTF9TOHZfWTE2TUstbXVxMUN0cW80QUtLTUhaTHpMVHZ1cTVxRzlielluVVpFanZwcGRFZnBiQVg0UEpJVG9TQjZ3enRoM0psdUI5czlRYmRaYS02V1ZFdVZuS0REVTRuSHBxcnVzVEE?oc=5"
     ],
-    "section": "mataro"
+    "section": "mataro",
+    "image_width": 634
    },
    {
     "title": "Denuncian a Moreira, piloto de MotoGP, por conducir ebrio y chocar contra seis coches",
@@ -663,7 +673,8 @@
       "link": "https://elpais.com/espana/catalunya/2026-12-27/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multiple-por-ir-ebrio.html"
      }
     ],
-    "section": "national"
+    "section": "national",
+    "image_width": 1200
    },
    {
     "title": "Los equipos de emergencias tratan de reflotar el barco encallado en Lanzarote con 1.500 litros de combustible",
@@ -703,7 +714,8 @@
      }
     ],
     "also": [],
-    "section": "national"
+    "section": "national",
+    "image_width": 1262
    }
   ],
   "national": [
@@ -743,7 +755,8 @@
       "title": "Bildu, ERC y BNG constituyen un grupo conjunto en el Senado denominado 'Naciones por la Soberanía'",
       "link": "https://www.eldebate.com/espana/20261227/bildu-erc-bng-constituyen-grupo-conjunto-senado-denominado-naciones-soberania_495588.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Detenido por apuñalar a tres ancianos en un parque de Bilbao a plena luz del día",
@@ -784,40 +797,8 @@
     ],
     "also": [
      "https://www.libertaddigital.com/sucesos/2026-12-27/el-relato-de-uno-de-los-ancianos-apunalados-en-bilbao-andaba-buscando-carnaza-al-primero-que-llegaba-7510025/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-    ]
-   },
-   {
-    "title": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
-    "summary": "El PSOE ha asegurado que \"sonroja\" escuchar al líder del PP, Alberto Núñez Feijóo, pedir educación a quienes han decidido no acudir a la ronda de consultas del Rey, al considerar que lleva \"años usando el insulto y el bulo\" y que ha \"abierto las puertas del Gobierno a la ultraderecha\".",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 5,
-    "date": "2026-12-27T11:49:45+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227124945_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Última hora política, en directo | El PSOE dice que \"sonroja\" que Feijóo pida educación tras años de \"insultos y bulos\" y abrir el Gobierno a Vox",
-      "link": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html"
-     },
-     {
-      "source": "La Razón",
-      "title": "El PSOE carga contra Feijóo por pedir que se respete al Rey: \"Sonroja que lo haga quien usa el insulto y el bulo\"",
-      "link": "https://www.larazon.es/espana/psoe-carga-feijoo-meter-vox-gobierno-comer-patatas-prioridad-nacional-remigracion_202612276b310645182d56027dba0fce.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "Al PSOE le «sonroja» que Feijóo pida educación tras llevar «años usando el insulto y el bulo»",
-      "link": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox/"
-     },
-     {
-      "source": "20minutos",
-      "title": "El PSOE responde a Feijóo por sus críticas a los partidos que no acudirán a la ronda del Rey: \"Sonroja escucharle pedir educación\"",
-      "link": "https://www.20minutos.es/nacional/psoe-responde-feijoo-por-sus-criticas-los-partidos-que-no-acudiran-ronda-rey-sonroja-escucharle-pedir-educacion_7078053_0.html"
-     }
-    ]
+    ],
+    "image_width": 2560
    },
    {
     "title": "Detenida la mujer del guardia civil que apareció apuñalado en un puente de Pontevedra",
@@ -827,7 +808,7 @@
     "why": "Elegimos The Objective porque tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 5,
     "date": "2026-12-27T11:39:45+00:00",
-    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/ambulancia-del-centro-de-emergencias-sanitarias-ces-061-469x317.jpg",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/ambulancia-del-centro-de-emergencias-sanitarias-ces-061.jpg",
     "image_source": "The Objective",
     "others": [
      {
@@ -850,7 +831,8 @@
       "title": "Un guardia civil camina ensangrentado hasta Pontevedra tras ser apuñalado en Poyo",
       "link": "https://www.eldebate.com/espana/galicia/20261227/guardia-civil-camina-ensangrentado-hasta-pontevedra-apunalado-poyo_495635.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "La Policía busca al autor del apuñalamiento mortal de un hombre en plena calle en Carabanchel",
@@ -859,7 +841,7 @@
     "link": "https://www.abc.es/espana/madrid/muere-hombre-anos-tras-apunalado-cuchillo-cuello-20261227131319-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
     "covered_by": 4,
-    "date": "2026-12-27T18:31:26+01:00",
+    "date": "2026-12-27T18:58:50+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/crimencarabanchel-RikmZlexB18zUhg6GTDCtTI-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": [
@@ -879,7 +861,37 @@
       "link": "https://www.20minutos.es/madrid/herido-gravedad-un-hombre-30-anos-madrid-tras-recibir-una-punalada-paseo-marcelino-camacho_7077988_0.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1200
+   },
+   {
+    "title": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
+    "summary": "El PSOE ha asegurado que \"sonroja\" escuchar al líder del PP, Alberto Núñez Feijóo, pedir educación a quienes han decidido no acudir a la ronda de consultas del Rey, al considerar que lleva \"años usando el insulto y el bulo\" y que ha \"abierto las puertas del Gobierno a la ultraderecha\".",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-27T11:49:45+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227124945_1200.jpg",
+    "image_source": "Europa Press",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Última hora política, en directo | El PSOE dice que \"sonroja\" que Feijóo pida educación tras años de \"insultos y bulos\" y abrir el Gobierno a Vox",
+      "link": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "El PSOE carga contra Feijóo por pedir que se respete al Rey: \"Sonroja que lo haga quien usa el insulto y el bulo\"",
+      "link": "https://www.larazon.es/espana/psoe-carga-feijoo-meter-vox-gobierno-comer-patatas-prioridad-nacional-remigracion_202612276b310645182d56027dba0fce.html"
+     },
+     {
+      "source": "The Objective",
+      "title": "Al PSOE le «sonroja» que Feijóo pida educación tras llevar «años usando el insulto y el bulo»",
+      "link": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox/"
+     }
+    ],
+    "image_width": 1200
    },
    {
     "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
@@ -889,7 +901,7 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 3,
     "date": "2026-12-27T10:44:57+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227114457_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227114457_1200.jpg",
     "image_source": "Europa Press",
     "others": [
      {
@@ -902,7 +914,8 @@
       "title": "El PP acusa a Sánchez de ocultar información en la negociación del presupuesto europeo: «Nos jugamos mucho dinero»",
       "link": "https://www.eldebate.com/espana/20261227/pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-jugamos-mucho-dinero_495624.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Muere en el frente el vallista ucraniano Viktor Solyanov",
@@ -925,7 +938,8 @@
       "title": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
       "link": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
@@ -935,7 +949,7 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 3,
     "date": "2026-12-27T13:42:55+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227144255_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227144255_1200.jpg",
     "image_source": "Europa Press",
     "others": [
      {
@@ -948,31 +962,8 @@
       "title": "Frente Amplio e Izquierda Unida exigen a España que «dé la cara» ante las amenazas de Trump contra Cuba",
       "link": "https://www.eldebate.com/espana/20261227/frente-amplio-e-izquierda-unidaexigen-espana-cara-ante-amenazas-trump-contra-cuba_495697.html"
      }
-    ]
-   },
-   {
-    "title": "El Ministerio de Sanidad retira una marca de cigarrillos electrónicos tras la intoxicación de cinco personas en Logroño",
-    "summary": "Los jóvenes experimentaron síntomas de malestar tras consumir el 'vaper' el pasado 28 de noviembre y tuvieron que ser atendidos por los servicios médicos",
-    "source": "Cadena SER",
-    "link": "https://cadenaser.com/rioja/2026/12/27/el-ministerio-de-sanidad-retira-una-marca-de-cigarrillos-electronicos-tras-la-intoxicacion-de-cinco-personas-en-logrono-radio-rioja/",
-    "why": "Elegimos Cadena SER porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-27T12:15:55+00:00",
-    "image": "https://cadenaser.com/resizer/v2/FVKRLRANTFNS7B2SY6K4LQBTZI.jpg?auth=036035d7ae7c556d5d6693f5ee0da877436d05fe208aa0e7bae22e5b580a9e1e&width=770&height=489&smart=true",
-    "image_source": "Cadena SER",
-    "others": [
-     {
-      "source": "El Mundo",
-      "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
-      "link": "https://www.elmundo.es/salud/2026/12/27/6b30f91ce9cf4afe6b8b456d.html"
-     },
-     {
-      "source": "elDiario.es",
-      "title": "El Ministerio de Sanidad ordena retirar unos ‘vapers’ tras la intoxicación de cinco jóvenes en Logroño",
-      "link": "https://www.eldiario.es/la-rioja/logrono/ministerio-sanidad-ordena-retirar-vapers-intoxicacion-cinco-jovenes-logrono_1_13760543.html"
-     }
     ],
-    "also": []
+    "image_width": 1200
    },
    {
     "title": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión",
@@ -990,7 +981,27 @@
       "title": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
       "link": "https://www.20minutos.es/pais-vasco/libertad-preso-eta-esparza-luri-tras-cumplir-22-anos-prision_7078101_0.html"
      }
-    ]
+    ],
+    "image_width": 3072
+   },
+   {
+    "title": "Bonoloto: Resultado del sorteo de hoy domingo 27 de diciembre de 2026",
+    "summary": "Consulta los números premiados del sorteo de la Bonoloto de hoy, domingo 27 de diciembre de 2026 y comprueba el resultado del sorteo de hoy.",
+    "source": "Antena 3",
+    "link": "https://www.antena3.com/noticias/loterias/bonoloto-resultado-sorteo-hoy-domingo-27-diciembre-2026_202612276b315935187d0d4959c13779.html",
+    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-27T19:30:13+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2019/09/25/86F365C0-8779-4542-87BB-BC416C5923BE/96.jpg?crop=1120,630,x0,y0&width=1200&height=675&optimize=low&format=webply",
+    "image_source": "Antena 3",
+    "others": [
+     {
+      "source": "HuffPost",
+      "title": "Comprobar Bonoloto hoy: resultado del sábado 26 de diciembre y números premiados",
+      "link": "https://www.huffingtonpost.es/pillalo/comprobar-bonoloto-hoy-resultado-sabado-26-diciembre-numeros-premiados-f202612.html"
+     }
+    ],
+    "image_width": 1200
    },
    {
     "title": "De la baliza V16 al cerco a los patinetes: así ha cambiado 2026 las normas de tráfico en España",
@@ -1008,7 +1019,8 @@
       "title": "2026, un año de grandes cambios de la DGT: la baliza V16, los patinetes y las nuevas normas de circulación",
       "link": "https://www.20minutos.es/motor/actualidad/2026-un-ano-grandes-cambios-dgt-baliza-v16-los-patinetes-las-nuevas-normas-circulacion_7078048_0.html"
      }
-    ]
+    ],
+    "image_width": 1920
    },
    {
     "title": "La Policía desmantela 15 plantaciones de marihuana y detiene a 12 personas en Alicante",
@@ -1026,7 +1038,8 @@
       "title": "La Policía desmantela 15 plantaciones de marihuana y detiene a 12 personas en Elda (Alicante)",
       "link": "https://www.elconfidencial.com/espana/2026-12-27/elda-desmanteladas-plantaciones-marihuana-1tna-1tps_4494432/"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Diomande, evacuado por la policía de un concierto en Costa de Marfil tras la invasión de la zona VIP: agarrones y un intento de robo",
@@ -1044,25 +1057,27 @@
       "title": "Diomandé es evacuado de un concierto en Costa de Marfil tras una avalancha en la que intentaron robarle",
       "link": "https://www.antena3.com/noticias/deportes/futbol/diomande-evacuado-concierto-costa-marfil-avalancha-que-intentaron-robarle_202612276b30fa2fe379b114e4e5bff4.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
-    "title": "Lotería Primitiva: Resultado del sorteo de hoy sábado 26 de diciembre de 2026",
-    "summary": "El número ganador de La Primitiva de hoy, sábado 26 de diciembre de 2026 es el 14, 33, 38, 41, 45 y 46, siendo el número complementario el 32 y el reintegro el 3, con un bote de 21.000.000 euros.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/loterias/comprobar-primitiva-hoy-resultado-sorteo-sabado-26-diciembre-2026_202612266b3007b7ca3ee244ee0c1d10.html",
-    "why": "Elegimos Antena 3 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
+    "summary": "Los resultados de esta primera campaña abren nuevas perspectivas para conocer cómo se organizaba el territorio situado por encima de la ciudad palatina.",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/andalucia/hallan-posible-palacio-nazari-excavaciones-alhambra-granada_202612276b3158f0a7447d0a78cbcfc0.html",
+    "why": "Elegimos La Razón porque tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-26T21:30:15+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2022/04/01/8E724FBA-1BBA-4A2B-8D2E-DEFF899D8BD0/comprobar-primitiva-resultado-sorteo-hoy_96.jpg?crop=1120,630,x0,y2&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
+    "date": "2026-12-27T19:29:04+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/08/20/359079BC-5808-41FE-89FF-D921FD946125/edicion-2026-concluira-granada-13-septiembre-imagen-alhambra_96.jpg?crop=6000,3375,x0,y267&width=1200&height=675&optimize=low&format=webply",
+    "image_source": "La Razón",
     "others": [
      {
-      "source": "HuffPost",
-      "title": "Comprobar Bonoloto hoy: resultado del sábado 26 de diciembre y números premiados",
-      "link": "https://www.huffingtonpost.es/pillalo/comprobar-bonoloto-hoy-resultado-sabado-26-diciembre-numeros-premiados-f202612.html"
+      "source": "20minutos",
+      "title": "Hallan restos de un posible palacio nazarí en el entorno de la Alhambra de Granada",
+      "link": "https://www.20minutos.es/andalucia/granada/hallan-los-restos-un-posible-palacio-nazari-entorno-alhambra-granada_7078061_0.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Fridolina Rolfö, exjugadora del Barça: \"Sufrí dos abortos espontáneos y fingí lesiones que nunca tuve\"",
@@ -1072,7 +1087,7 @@
     "why": "Elegimos Antena 3 porque tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T18:30:07+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2026/12/27/1BFF661E-05C2-4354-875C-4151CE09A540/fridolina-rolfo-exjugadora-barca_96.jpg?crop=841,473,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2026/12/27/1BFF661E-05C2-4354-875C-4151CE09A540/fridolina-rolfo-exjugadora-barca_96.jpg?crop=841,473,x0,y0&width=1200&height=675&optimize=low&format=webply",
     "image_source": "Antena 3",
     "others": [
      {
@@ -1080,7 +1095,8 @@
       "title": "Fridolina Rolfö se sincera sobre los dos abortos que sufrió mientras jugaba en el FC Barcelona: \"Fingí muchas lesiones que nunca tuve\"",
       "link": "https://www.huffingtonpost.es/deporte/fridolina-rolfo-sincera-sobre-dos-abortos-sufrio-jugaba-fc-barcelona-fingi-muchas-lesiones-nunca-tuve-f202612.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Las condenas de cárcel a los exministros Ábalos y Fernández Díaz, protagonistas de la crónica judicial de 2026",
@@ -1090,9 +1106,10 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T10:59:58+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227115958_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227115958_1200.jpg",
     "image_source": "Europa Press",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "El portazo definitivo de Joana Sanz a Dani Alves tras su absolución",
@@ -1110,19 +1127,8 @@
       "title": "Joana Sanz no paraliza su divorcio de Dani Alves pese a su absolución e ironiza con una nueva opotunidad: \"Ya son terceras rebajas\"",
       "link": "https://www.20minutos.es/gente/joana-sanz-no-paraliza-su-divorcio-dani-alves-pese-su-absolucion-ironiza-con-una-nueva-opotunidad-ya-son-terceras-rebajas_7078067_0.html"
      }
-    ]
-   },
-   {
-    "title": "Detenido en Teruel por corrupción de menores: ofrecía falsas ofertas de modelaje para lograr imágenes sexuales",
-    "summary": "La Guardia Civil ha detenido en Teruel a un hombre de 29 años como presunto autor de un delito de corrupción de menores por captar a menores de edad a través de las redes sociales mediante falsas ofertas de modelaje y solicitarles posteriormente fotografías y vídeos de contenido íntimo o sexual.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/aragon/noticia-detenido-teruel-corrupcion-menores-ofrecia-falsas-ofertas-modelaje-lograr-imagenes-sexuales-20261227105347.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T09:53:47+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227105347_120.jpg",
-    "image_source": "Europa Press",
-    "others": []
+    ],
+    "image_width": 2557
    },
    {
     "title": "Los cabos de la Guardia Civil se plantan: cobrar como jefes cuando ejercen el mando",
@@ -1134,7 +1140,8 @@
     "date": "2026-12-27T17:41:35+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1518656636-ROXOi7T5xbt6VbUp2tF2EAL-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "El Gran Wyoming, sobre sus hijos: «No les dediqué el tiempo que necesitaban»",
@@ -1146,7 +1153,8 @@
     "date": "2026-12-27T17:30:00+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/10/25/newspaint-1792676448549-1200x840-kp4E-U302374507906BCF-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Detienen a un escritor por una novela de vampiros que publicó hace 13 años y que supuestamente inspiró un asesinato",
@@ -1156,9 +1164,10 @@
     "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T18:52:09+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/04/08/BAEE3573-365D-4DF6-B53D-CE47BCB9201F/guadalajara-mexico_96.jpg?crop=2894,1628,x92,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/04/08/BAEE3573-365D-4DF6-B53D-CE47BCB9201F/guadalajara-mexico_96.jpg?crop=2894,1628,x92,y0&width=1200&height=675&optimize=low&format=webply",
     "image_source": "La Razón",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Un robot, una montaña o un cerebro en 3D: la idea contra el acoso escolar en las aulas",
@@ -1168,9 +1177,10 @@
     "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T17:45:13+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/B6592802-90DD-4E45-AC9A-F01A575CB5B3/96.jpg?crop=8256,4644,x0,y430&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/B6592802-90DD-4E45-AC9A-F01A575CB5B3/96.jpg?crop=8256,4644,x0,y430&width=1200&height=675&optimize=low&format=webply",
     "image_source": "La Razón",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Un fallecido y tres heridos, uno de ellos de gravedad, tras el vuelco de un vehículo en la TF-5",
@@ -1182,7 +1192,8 @@
     "date": "2026-12-27T13:51:23+00:00",
     "image": "https://cadenaser.com/resizer/v2/W2FXVLN6QFCKBIQMMQJKEN2HUI.jpg?auth=cb28502d233d6e6e6911870a94679ced872bf2a693b0923c3a342ec47d8446ea&width=1920&height=1281&smart=true",
     "image_source": "Cadena SER",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "«A mi generación nos enseñaron a trabajar de un modo en el que descansar no es una opción»",
@@ -1194,7 +1205,8 @@
     "date": "2026-12-27T14:15:45+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/27/1-RmUI00jKa0w11Dl6EazcoUI-1200x840@diario_abc.PNG",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Cinco simuladores de lujo para sentir la adrenalina de las carreras de Fórmula 1",
@@ -1206,7 +1218,8 @@
     "date": "2026-12-27T14:10:02+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/summum/2026/12/24/portada-simuladores-R768ApVmOZJphGQysFzxF4O-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "OPPO tiene un reloj inteligente que puede plantar cara a los grandes referentes del mercado y está rebajado 137 euros",
@@ -1216,9 +1229,10 @@
     "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T16:30:13+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/23/F811561D-D738-4029-A627-D259635DFFCC/oppo-watch-reloj-inteligente-muy-elegante_96.jpg?crop=1280,720,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/23/F811561D-D738-4029-A627-D259635DFFCC/oppo-watch-reloj-inteligente-muy-elegante_96.jpg?crop=1280,720,x0,y0&width=1200&height=675&optimize=low&format=webply",
     "image_source": "La Razón",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Inversores internacionales se ponen en contacto con el entorno de Feijóo para acelerar sus proyectos",
@@ -1230,7 +1244,8 @@
     "date": "2026-12-27T13:52:44+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/27/centro-datoszgz-RFcUqKz0bRZKWTbwEzPwAkN-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Diamantes de 7.000 euros a 100: el 'boom' de las piedras sintéticas",
@@ -1242,7 +1257,8 @@
     "date": "2026-12-27T13:43:50+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/27/1521827776-R93MXqOZsep4GIDeBVPAykI-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Trasladadas cuatro personas involucradas en un accidente de tráfico en Taboadela",
@@ -1254,7 +1270,8 @@
     "date": "2026-12-27T12:28:43+00:00",
     "image": "https://cadenaser.com/resizer/v2/UWVKNLYCJZE7XJO6NVVYN6LHF4.jpg?auth=5a32ab16e201b699bae3ac9af2cf3cdebebb19ef9c168010d49ddebe6d33e7fd&width=1280&height=960&smart=true",
     "image_source": "Cadena SER",
-    "others": []
+    "others": [],
+    "image_width": 1280
    },
    {
     "title": "Hay profesores en Madrid que no hacen huelga",
@@ -1266,7 +1283,8 @@
     "date": "2026-12-27T13:16:26+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/opinion/2026/12/26/560x560-huelga-de-profesores%20(1).gif",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Susqueda, escenario de un crimen que desaparece bajo el agua",
@@ -1278,7 +1296,8 @@
     "date": "2026-12-27T13:10:32+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/localizacion-cuerpos-crimen-susqueda-Rd3QyDqwPf2nl9ugsyIGHcJ-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "¿Estamos preparados para un mundo sin trabajo?",
@@ -1290,7 +1309,21 @@
     "date": "2026-12-27T12:35:00+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/27/economist_1200x840-k3QD-U401017517157kiC-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
+   },
+   {
+    "title": "El Ministerio de Sanidad ordena retirar unos ‘vapers’ tras la intoxicación de cinco jóvenes en Logroño",
+    "summary": "El Ministerio activa una alerta por principio de precaución sobre los cigarrillos electrónicos de la gama \"ROLLZ 10-OH 97%\", vendidos en tiendas de CBD, después de que los afectados sufrieran vómitos, palidez e inmovilidad La Rioja reactiva la prevención frente al tabaquismo con el foco puesto en el repunte del vapeo entre los jóvenes El Ministerio de Sanidad ha emitido una alerta sanitaria y ha…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/la-rioja/logrono/ministerio-sanidad-ordena-retirar-vapers-intoxicacion-cinco-jovenes-logrono_1_13760543.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T11:31:44+00:00",
+    "image": "https://static.eldiario.es/clip/7303f031-177c-458a-a55f-36698ee85476_16-9-discover-aspect-ratio_default_0_x543y433.jpg",
+    "image_source": "elDiario.es",
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Casi medio siglo detrás de la cámara: Gonzalo Azumendi y un mundo mostrado a través de sus ojos gracias a la fotografía",
@@ -1300,9 +1333,10 @@
     "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T17:52:00+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/E2BC5306-4FD3-4447-8DBB-3272BF5465DE/fiesta-agua-bankgok_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/E2BC5306-4FD3-4447-8DBB-3272BF5465DE/fiesta-agua-bankgok_96.jpg?crop=1920,1080,x0,y0&width=1200&height=675&optimize=low&format=webply",
     "image_source": "laSexta",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor",
@@ -1320,7 +1354,8 @@
       "title": "Muere atropellada una mujer que deambulaba por la autopista en Mallorca",
       "link": "https://www.20minutos.es/baleares/muere-atropellada-una-mujer-que-deambulaba-por-autopista-mallorca_7078000_0.html"
      }
-    ]
+    ],
+    "image_width": 1600
    },
    {
     "title": "Récord Guinness para el muérdago de Navidad: posee el genoma vegetal más grande secuenciado y ensamblado hasta ahora",
@@ -1332,7 +1367,8 @@
     "date": "2026-12-27T10:30:07+00:00",
     "image": "https://static.eldiario.es/clip/2e7ebec9-b678-494b-8b05-cfb099554f91_16-9-discover-aspect-ratio_default_0.jpg",
     "image_source": "elDiario.es",
-    "others": []
+    "others": [],
+    "image_width": 1200
    }
   ],
   "international": [
@@ -1377,7 +1413,8 @@
       "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba lista para la guerra con Irán: \"Hubo graves fallos de planificación\"",
       "link": "https://www.elespanol.com/mundo/america/eeuu/20261227/informe-revela-fuerza-aerea-eeuu-no-lista-guerra-iran-graves-fallos-planificacion/1003744508335_0.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Díaz-Canel asegura que no habrá «rendición, ni sorpresas» en Cuba tras amenazas de EE.UU.",
@@ -1416,7 +1453,8 @@
       "link": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1200
    },
    {
     "title": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
@@ -1449,7 +1487,8 @@
       "title": "Al menos 21 muertos y 31 heridos en Camerún antes del concierto del rapero Tiakola",
       "link": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html"
      }
-    ]
+    ],
+    "image_width": 1024
    },
    {
     "title": "En directo: EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba",
@@ -1477,30 +1516,32 @@
       "title": "Estados Unidos envía a Florida una veintena de aviones cisterna en plena escalada con Cuba",
       "link": "https://www.eldebate.com/internacional/20261227/estados-unidos-envia-florida-veintena-aviones-cisterna-plena-tension-cuba_495617.html"
      }
-    ]
+    ],
+    "image_width": 1024
    },
    {
-    "title": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
-    "summary": "Se trata del primer uso del misil balístico ucraniano contra un objetivo en territorio ruso. \"Esta era la meta fijada para 2026: lograr la aplicación práctica de la balística ucraniana”, dijo Zelenski.",
-    "source": "DW Español",
-    "link": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-top-547-rdf",
-    "why": "Elegimos DW Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Guerra Rusia - Ucrania, en directo | Zelenski confirma el uso del misil FP-7 en el ataque a una fábrica de componentes rusa",
+    "summary": "El presidente ucraniano, Volodímir Zelenski, confirmó este domingo el uso por parte de las Fuerzas Armadas de Ucrania del misil balístico FP-7 contra una fábrica de componentes críticos para sistemas militares rusos en la región de Bryansk, al suroeste de la Federación de Rusia.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos.",
     "covered_by": 3,
-    "date": "2026-12-27T14:37:00+00:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/DC0339C1-4B18-464F-BE87-A4214FBF6CAD/ataque-ruso-zaporiyia_96.jpg?crop=1915,1077,x4,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "date": "2026-12-27T19:22:19+01:00",
+    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/DC0339C1-4B18-464F-BE87-A4214FBF6CAD/ataque-ruso-zaporiyia_96.jpg?crop=1915,1077,x4,y0&width=1200&height=675&optimize=low&format=webply",
     "image_source": "laSexta",
     "others": [
      {
-      "source": "laSexta",
-      "title": "Guerra Rusia - Ucrania, en directo | Zelenski confirma el uso del misil FP-7 en el ataque a una fábrica de componentes rusa",
-      "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html"
+      "source": "DW Español",
+      "title": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
+      "link": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-top-547-rdf"
      },
      {
       "source": "20minutos",
       "title": "Ucrania uriliza su nuevo misil balístico FP-7 en un ataque contra una fábrica militar rusa",
       "link": "https://www.20minutos.es/internacional/ucrania-uriliza-su-nuevo-misil-balistico-fp-7-un-ataque-contra-una-fabrica-militar-rusa_7078013_0.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Un hombre asesina a puñaladas a tres de sus hijos y a su mujer en Florida",
@@ -1523,7 +1564,8 @@
       "title": "Un hombre mata a puñaladas a su mujer y a tres de sus hijos",
       "link": "https://www.antena3.com/noticias/mundo/hombre-mata-punaladas-mujer-tres-sus-hijos-despues-ataque-intenta-suicidarse_202612266b301dcc182d56027db91885.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Paraguay evacúa la ciudad de Alberdi tras fuertes lluvias asociadas al fenómeno de El Niño",
@@ -1546,7 +1588,8 @@
       "title": "Ecuador, Perú y Paraguay, azotados por las fuertes lluvias asociadas a El Niño",
       "link": "https://www.elmundo.es/internacional/2026/12/26/6b2fc661e9cf4a49288b456f.html"
      }
-    ]
+    ],
+    "image_width": 1024
    },
    {
     "title": "Siria denuncia un bombardeo israelí que ha dejado sin agua potable a más de 15.000 personas",
@@ -1556,7 +1599,7 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T17:37:24+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227183724_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227183724_1200.jpg",
     "image_source": "Europa Press",
     "others": [
      {
@@ -1565,7 +1608,8 @@
       "link": "https://www.huffingtonpost.es/global/siria-denuncia-bombardeo-israeli-dejado-agua-potable-mas-15000-personas-siete-localidades-f202612.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1200
    },
    {
     "title": "Al menos 50 muertos en Nigeria en tres estampidas humanas durante el reparto navideño de alimentos",
@@ -1583,7 +1627,8 @@
       "title": "Al menos 20 mujeres muertas en Nigeria por una nueva estampida en un reparto navideño de alimentos",
       "link": "https://www.lavanguardia.com/internacional/20261226/11717255/20-muertos-nigeria-nueva-estampida-reparto-navideno-alimentos.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "La Policía finlandesa confirma que un misil de crucero ruso Kh-101 violó su espacio aéreo",
@@ -1593,7 +1638,7 @@
     "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T16:24:24+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/25/33F9BF54-E7CA-403E-A763-CDD139A0B429/96.jpg?crop=6000,3375,x0,y313&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/25/33F9BF54-E7CA-403E-A763-CDD139A0B429/96.jpg?crop=6000,3375,x0,y313&width=1200&height=675&optimize=low&format=webply",
     "image_source": "La Razón",
     "others": [
      {
@@ -1601,7 +1646,8 @@
       "title": "Un misil de crucero ruso Kh-101 violó el espacio aéreo de Finlandia, ratifica su Policía",
       "link": "https://www.lavanguardia.com/internacional/20261227/11717681/misil-crucero-ruso-kh-101-violo-espacio-aereo-finlandia-ratifica-policia.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Eisenkot condena la violencia en las protestas del sábado y exige responsabilidad a los líderes \"de todos los bandos\"",
@@ -1611,7 +1657,7 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T10:18:10+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227111810_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227111810_1200.jpg",
     "image_source": "Europa Press",
     "others": [
      {
@@ -1619,7 +1665,8 @@
       "title": "Eisenkot condena la violencia en las protestas y exige responsabilidad a los líderes",
       "link": "https://theobjective.com/internacional/2026-12-27/eisenkot-condena-violencia-protestas-responsabilidad/"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Últimas noticias | 27 diciembre 2026 - Tarde",
@@ -1629,7 +1676,7 @@
     "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T18:00:34+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/07/19/368D3F00-CEA2-4F87-A5DC-800C529D20AC/noticias-hoy-domingo-19-julio-2026_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/07/19/368D3F00-CEA2-4F87-A5DC-800C529D20AC/noticias-hoy-domingo-19-julio-2026_96.jpg?crop=1920,1080,x0,y0&width=1200&height=675&optimize=low&format=webply",
     "image_source": "Antena 3",
     "others": [
      {
@@ -1638,7 +1685,8 @@
       "link": "https://www.antena3.com/noticias/sociedad/noticias-hoy-domingo-27-diciembre_202612276b311b6c187d0d4959c10598.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1200
    },
    {
     "title": "Putin asegura que quiere la paz en Ucrania \"cuanto antes, mejor\" y dice confiar en Trump: \"Tenemos cierta química\"",
@@ -1656,7 +1704,8 @@
       "title": "Putin afirma que quiere la paz con Ucrania \"cuanto antes, mejor\" y habla de su \"química\" con Trump: \"Confío en él\"",
       "link": "https://www.lasexta.com/noticias/internacional/putin-afirma-que-quiere-paz-ucrania-cuanto-antes-mejor-habla-quimica-trump-confio_202612276b314934187d0d4959c12ac6.html"
      }
-    ]
+    ],
+    "image_width": 1706
    },
    {
     "title": "Un detenido por una \"amenaza terrorista\" que obligó a evacuar un tren en Dinamarca y desplegar un operativo policial",
@@ -1674,7 +1723,8 @@
       "title": "Detenido un hombre tras evacuar un tren en Dinamarca por una posible amenaza terrorista",
       "link": "https://theobjective.com/internacional/2026-12-27/detenido-hombre-tren-dinamarca-amenaza-terrorista/"
      }
-    ]
+    ],
+    "image_width": 1706
    },
    {
     "title": "Vodafone sufre un ciberataque que compromete los datos de cerca de 25.000 clientes en Reino Unido",
@@ -1693,7 +1743,8 @@
       "link": "https://www.eldebate.com/economia/20261227/vodafone-sufre-ciberataque-accedio-informacion-limitada-decenas-miles-clientes-reino-unido_495710.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1920
    },
    {
     "title": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
@@ -1711,7 +1762,8 @@
       "title": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
       "link": "https://www.eldebate.com/internacional/20261227/iran-afirma-otros-cuatro-petroleros-han-chocado-minas-plena-escalada-ormuz_495678.html"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Zelenski advierte de un posible ataque masivo ruso antes de Año Nuevo",
@@ -1748,7 +1800,8 @@
       "title": "Bangladés arde a 48 horas de que la ex primera ministra Hasina cumpla su amenaza de volver al país",
       "link": "https://www.lavanguardia.com/internacional/20261226/11717166/banglades-arde-48-horas-ex-primera-ministra-hasina-cumpla-amenaza-volver-pais.html"
      }
-    ]
+    ],
+    "image_width": 1024
    },
    {
     "title": "La Fiscalía polaca confirma la caída de un dron ruso a 20 kilómetros de la frontera con Ucrania",
@@ -1758,7 +1811,7 @@
     "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T13:34:57+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2025/09/11/BDFCE2E3-BDC9-468C-9FB7-20F27585FD60/asi-son-geran-2-drones-que-rusia-lanzado-polonia_96.jpg?crop=1600,900,x0,y163&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2025/09/11/BDFCE2E3-BDC9-468C-9FB7-20F27585FD60/asi-son-geran-2-drones-que-rusia-lanzado-polonia_96.jpg?crop=1600,900,x0,y163&width=1200&height=675&optimize=low&format=webply",
     "image_source": "Antena 3",
     "others": [
      {
@@ -1766,7 +1819,8 @@
       "title": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
       "link": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-top-547-rdf"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara la tregua navideña",
@@ -1784,7 +1838,8 @@
       "title": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
       "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
      }
-    ]
+    ],
+    "image_width": 1024
    },
    {
     "title": "El Congo afirma que el número de fallecidos por el brote de ébola supera los 7.000",
@@ -1802,7 +1857,8 @@
       "title": "El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo",
       "link": "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/"
      }
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -1812,7 +1868,7 @@
     "why": "Elegimos BBC Mundo porque tiene un titular claro y sobrio. El Debate usa un tono más sensacionalista. El Debate aporta menos detalle.",
     "covered_by": 2,
     "date": "2026-12-27T09:21:42+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
     "image_source": "BBC Mundo",
     "others": [
      {
@@ -1820,7 +1876,8 @@
       "title": "Así es el buque de guerra USS Hershel «Woody» Williams que ha sido avistado frente a la costa de Cuba",
       "link": "https://www.eldebate.com/internacional/20261227/asi-buque-guerra-uss-hershel-woody-williams-sido-avistado-frente-costa-cuba_495408.html"
      }
-    ]
+    ],
+    "image_width": 1024
    },
    {
     "title": "Un oficial israelí es imputado tras ganar 46.000 euros en Polymarket con apuestas sobre la guerra contra Irán",
@@ -1830,9 +1887,10 @@
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T16:53:07+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227175307_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227175307_1200.jpg",
     "image_source": "Europa Press",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Dinamarca creará a los “Rangers”, una unidad en sus Fuerzas Armadas para reforzar la defensa y capacidad en Groenlandia",
@@ -1842,7 +1900,7 @@
     "why": "Elegimos Infobae porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T04:39:10+00:00",
-    "image": "https://www.infobae.com/resizer/v2/DNJ526OQ7BU4ZUMXOKDYN5A2RM.jpg?auth=61d0f17b043f6e3c827a58caf734eb328e0444e5ec8326c9714bc614b573b481&smart=true&width=8051&height=5367",
+    "image": "https://www.infobae.com/resizer/v2/DNJ526OQ7BU4ZUMXOKDYN5A2RM.jpg?auth=61d0f17b043f6e3c827a58caf734eb328e0444e5ec8326c9714bc614b573b481&smart=true&width=1600",
     "image_source": "Infobae",
     "others": [
      {
@@ -1850,7 +1908,8 @@
       "title": "Dinamarca crea una nueva unidad en sus Fuerzas Armadas para Groenlandia",
       "link": "https://www.elmundo.es/internacional/2026/12/26/6b2ff727e4d4d8fd1f8b4583.html"
      }
-    ]
+    ],
+    "image_width": 1600
    },
    {
     "title": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
@@ -1862,7 +1921,8 @@
     "date": "2026-12-27T17:51:10+00:00",
     "image": "https://s.france24.com/media/display/d7a9da2a-0215-11f2-9c32-216aed18483f/w:1024/p:16x9/AFP-20161129-IJ8NS-v1-HighRes-MoiseWinsHaitiPresidentialVoteInFirstRoundEarlyRe.jpg",
     "image_source": "France 24",
-    "others": []
+    "others": [],
+    "image_width": 1024
    },
    {
     "title": "China, Sudáfrica o México expresan inquietud y rechazan las amenazas de EEUU a Cuba",
@@ -1877,7 +1937,8 @@
     "others": [],
     "also": [
      "https://www.eldiario.es/internacional/1-800-academicos-suscriben-manifiesto-agresion-militar-economica-eeuu-cuba_1_13760272.html"
-    ]
+    ],
+    "image_width": 1200
    },
    {
     "title": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
@@ -1887,7 +1948,7 @@
     "why": "Elegimos Euronews porque incluye datos concretos, tiene un titular claro y sobrio. Infobae aporta menos detalle.",
     "covered_by": 2,
     "date": "2026-12-26T17:27:22+01:00",
-    "image": "https://www.infobae.com/resizer/v2/C5HLIABITRDAPH565GEH7P6324.jpg?auth=36736d5aa0b9a125b2b4447f15fd53dba78026e795dfdbf0cd15a678e342c2db&smart=true&width=1920&height=1080",
+    "image": "https://www.infobae.com/resizer/v2/C5HLIABITRDAPH565GEH7P6324.jpg?auth=36736d5aa0b9a125b2b4447f15fd53dba78026e795dfdbf0cd15a678e342c2db&smart=true&width=1600",
     "image_source": "Infobae",
     "others": [
      {
@@ -1895,7 +1956,8 @@
       "title": "Los terroristas de Boko Haram lanzaron un nuevo ataque en Chad, cerca de la frontera con Nigeria: al menos 56 militares muertos",
       "link": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/"
      }
-    ]
+    ],
+    "image_width": 1600
    },
    {
     "title": "Presidente colombiano ordena bombardear una vía presuntamente construída por disidencias de las FARC",
@@ -1907,7 +1969,8 @@
     "date": "2026-12-27T15:32:11+00:00",
     "image": "https://s.rfi.fr/media/display/4e9716a4-f873-11f1-86ed-e7639e026c33/w:1024/p:16x9/AP26338711310301.jpg",
     "image_source": "RFI Español",
-    "others": []
+    "others": [],
+    "image_width": 1024
    },
    {
     "title": "Al menos 11 muertos y 21 heridos en un ataque saudí contra un mercado al suroeste de Yemen",
@@ -1917,9 +1980,10 @@
     "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T19:03:00+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/1D3514CC-8DFE-4895-90C3-B29D15D1174F/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/1D3514CC-8DFE-4895-90C3-B29D15D1174F/96.jpg?crop=1920,1080,x0,y100&width=1200&height=675&optimize=low&format=webply",
     "image_source": "La Razón",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Los serbios votan a su futuro presidente: los estudiantes buscan abrir una nueva etapa y dejar atrás la era de Vucic",
@@ -1929,9 +1993,10 @@
     "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T11:22:42+00:00",
-    "image": "https://www.infobae.com/resizer/v2/MG4O35QIJ5C5BPDF3JK5SPEYZI.jpg?auth=3e2094ec1cf3cc4078888822840198fa707a86eff61f4087d0303f43bce0c67f&smart=true&width=1920&height=1280",
+    "image": "https://www.infobae.com/resizer/v2/MG4O35QIJ5C5BPDF3JK5SPEYZI.jpg?auth=3e2094ec1cf3cc4078888822840198fa707a86eff61f4087d0303f43bce0c67f&smart=true&width=1600",
     "image_source": "Infobae",
-    "others": []
+    "others": [],
+    "image_width": 1600
    },
    {
     "title": "Cómo los antiguos mesopotámicos construyeron redes que conectaron al mundo",
@@ -1941,9 +2006,10 @@
     "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T13:13:24+00:00",
-    "image": "https://www.infobae.com/resizer/v2/5EG2NN5ZQFC7TNGPWKV4IP23QM.png?auth=de1ce84b1a472d35f89cbf5188e21027fe404b0643df31d321d66334f069c5cc&smart=true&width=2752&height=1536",
+    "image": "https://www.infobae.com/resizer/v2/5EG2NN5ZQFC7TNGPWKV4IP23QM.png?auth=de1ce84b1a472d35f89cbf5188e21027fe404b0643df31d321d66334f069c5cc&smart=true&width=1600",
     "image_source": "Infobae",
-    "others": []
+    "others": [],
+    "image_width": 1600
    },
    {
     "title": "Travesía hasta el «sueño americano» y deportación a México, dos veces en una vida",
@@ -1955,7 +2021,8 @@
     "date": "2026-12-27T02:14:36+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/06/newspaint-1796311456534-1200x840-RSmDA5yC8fgYB7pUbzYlJiN-1200x840@diario_abc.jpg",
     "image_source": "ABC",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "El proyecto kazajo Data Center Valley de 1 GW avanza entre dudas energéticas y ambientales",
@@ -1979,7 +2046,8 @@
     "date": "2026-12-27T01:06:39+00:00",
     "image": "https://s.france24.com/media/display/540dafea-0191-11f2-a8d2-93f4f5b28d02/w:1024/p:16x9/2026-12-26T231344Z-640431848-RC2MEPA62RPJ-RTRMADP-3-ECUADOR-LANDSLIDES.jpg",
     "image_source": "France 24",
-    "others": []
+    "others": [],
+    "image_width": 1024
    },
    {
     "title": "Italia desafía la tendencia europea: los precios de la vivienda caen un 2% desde 2010",
@@ -1995,6 +2063,36 @@
    }
   ],
   "barcelona": [
+   {
+    "title": "Crida per trobar un home de 80 anys desaparegut a la zona del carrer de Muntaner",
+    "summary": "Els Mossos d’Esquadra fan una crida per trobar en José, un home de 80 anys, desaparegut aquest dissabte, 26 de desembre, a Barcelona. L’últim cop que el van veure era a la zona del carrer de Muntaner. En aquell moment, duia una jaqueta blava, pantalons de pana i sabates de color marró. En un missatge […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/societat/desaparegut-jose-home-80-anys-muntaner/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-27T16:14:45+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/joan-80-anys-muntaner-2026-12-27.jpg",
+    "image_source": "Betevé",
+    "others": [
+     {
+      "source": "El Punt Avui",
+      "title": "Busquen un home de 80 anys desaparegut a Barcelona",
+      "link": "https://www.elpuntavui.cat/punt-divers/article/4-divers/2701260-busquen-un-home-de-80-anys-desaparegut-a-barcelona.html"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Buscan a José, un hombre de 80 años desaparecido en Barcelona",
+      "link": "https://metropoliabierta.elespanol.com/sucesos/20261227/buscan-jose-hombre-anos-desaparecido-barcelona/1003742823643_0.html"
+     },
+     {
+      "source": "La Vanguardia Barcelona",
+      "title": "Buscan a un hombre de 80 años desaparecido en la zona de la calle Muntaner de Barcelona",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261227/11717747/buscan-hombre-80-anos-desaparecido-zona-calle-muntaner-barcelona.html"
+     }
+    ],
+    "also": [],
+    "image_width": 1920
+   },
    {
     "title": "Aparece un delfín muerto en una playa de Viladecans: investigan las causas del hallazgo",
     "summary": "Los Agents Rurals inspeccionaron el cadáver tras un aviso al 112 y la Fundación CRAM lo trasladó al CReSA para practicarle la necropsia",
@@ -2022,7 +2120,8 @@
       "link": "https://www.20minutos.es/cataluna/barcelona/encuentran-un-delfin-muerto-playa-murtra-viladecans-barcelona_7078083_0.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1210
    },
    {
     "title": "Nou Barris es prepara per a l’arribada dels Reis Mags amb dues activitats prèvies a la cavalcada",
@@ -2045,25 +2144,8 @@
       "title": "Nou Barris prepara l’arribada dels Reis Mags d’Orient a Barcelona",
       "link": "https://ajuntament.barcelona.cat/premsa/2026/12/27/nou-barris-prepara-larribada-dels-reis-mags-dorient-a-barcelona/"
      }
-    ]
-   },
-   {
-    "title": "Crida per trobar un home de 80 anys desaparegut a la zona del carrer de Muntaner",
-    "summary": "Els Mossos d’Esquadra fan una crida per trobar en José, un home de 80 anys, desaparegut aquest dissabte, 26 de desembre, a Barcelona. L’últim cop que el van veure era a la zona del carrer de Muntaner. En aquell moment, duia una jaqueta blava, pantalons de pana i sabates de color marró. En un missatge […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/desaparegut-jose-home-80-anys-muntaner/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-27T16:14:45+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/joan-80-anys-muntaner-2026-12-27.jpg",
-    "image_source": "Betevé",
-    "others": [
-     {
-      "source": "El Punt Avui",
-      "title": "Busquen un home de 80 anys desaparegut a Barcelona",
-      "link": "https://www.elpuntavui.cat/punt-divers/article/4-divers/2701260-busquen-un-home-de-80-anys-desaparegut-a-barcelona.html"
-     }
-    ]
+    ],
+    "image_width": 1920
    },
    {
     "title": "El Festival de la Infància estrena un espai per conscienciar la canalla sobre els perills de la IA",
@@ -2082,7 +2164,8 @@
       "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261226/festival-infancia-vuelve-montjuic-actividades-ninos-navidad/1003742823561_0.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1920
    },
    {
     "title": "El Grup Focus garanteix les funcions de Cap d’Any als teatres Condal i Goya malgrat la convocatòria de vaga de la CNT",
@@ -2100,7 +2183,8 @@
       "title": "Focus garanteix les funcions de Cap d'Any als teatres Condal i Goya malgrat la vaga",
       "link": "https://www.3cat.cat/3catinfo/focus-garanteix-les-funcions-de-cap-dany-als-teatres-condal-i-goya-malgrat-la-vaga/noticia/3447160/"
      }
-    ]
+    ],
+    "image_width": 2000
    },
    {
     "title": "Albiol, a Illa: “Si es reuneix amb Feijóo com a president, i no com a dirigent de Sánchez, es podran entendre”",
@@ -2118,7 +2202,8 @@
       "title": "Albiol veu possible l’entesa d’Illa i Feijóo",
       "link": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-27/6146179-albiol-veu-possible-lentesa-dilla-i-feijoo"
      }
-    ]
+    ],
+    "image_width": 2000
    },
    {
     "title": "Pisarello critica la beca Narrar Barcelona en castellà",
@@ -2128,15 +2213,16 @@
     "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "date": "2026-12-27T13:12:18+01:00",
-    "image": "https://www.catalunyapress.cat/images/showid/8288250",
-    "image_source": "Catalunya Press",
+    "image": "https://www.elnacional.cat/uploads/s1/61/17/33/42/gerardo-pisarello-007.jpeg",
+    "image_source": "El Nacional",
     "others": [
      {
       "source": "El Nacional",
       "title": "Gerardo Pisarello: \"És incomprensible atorgar una beca de 80.000 euros a una escriptora en castellà\"",
       "link": "https://www.elnacional.cat/ca/barcelona/gerardo-pisarello-es-incomprensible-atorgar-beca-80000-euros-escriptora-en-castella_1743969_102.html"
      }
-    ]
+    ],
+    "image_width": 2700
    },
    {
     "title": "L’última setmana de l’any començarà amb un dilluns assolellat i amb repunt de les temperatures",
@@ -2148,7 +2234,8 @@
     "date": "2026-12-27T17:42:10+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/previ_2812-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "L’Espanyol de Sara Monforte aquest 2026: un equip que ha anat de menys a més, amb moltes cares noves",
@@ -2160,7 +2247,21 @@
     "date": "2026-12-27T17:16:37+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/espanyol_femeni_resum_2026_ok_OK-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
+   },
+   {
+    "title": "Els maquinistes rebaixen l’optimisme per l’arribada de trens nous a Rodalies el 2027",
+    "summary": "La xarxa de Rodalies canviarà gran part de la seva flota l’any que està a punt de començar. Els nous trens tindran una longitud de 100 metres i capacitat per a més de 900 persones, amb 250 places amb seient, i incrementaran entre el 15% i el 20% la capacitat dels trens Civia i de … Continued",
+    "source": "El Món",
+    "link": "https://elmon.cat/societat/transports/maquinistes-rodalies-rebaixen-optimisme-trens-nous-2027-1218766/",
+    "why": "Elegimos El Món porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-27T18:32:34+00:00",
+    "image": "https://elmon.cat/app/uploads/sites/15/2025/01/europapress_6443784_presidente_generalitat_cataluna_salvador_illa_ministro_transporte_movilidad-scaled.jpg",
+    "image_source": "El Món",
+    "others": [],
+    "image_width": 2560
    },
    {
     "title": "Tanca la Granja la Catalana, enèsima clausura d’un negoci emblemàtic de la rambla de Catalunya",
@@ -2172,7 +2273,8 @@
     "date": "2026-12-27T17:05:24+00:00",
     "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/granja-la-catalana.jpeg",
     "image_source": "Tot Barcelona",
-    "others": []
+    "others": [],
+    "image_width": 1600
    },
    {
     "title": "“Prefereixo la Sagrada Família amb bastides”",
@@ -2184,7 +2286,8 @@
     "date": "2026-12-27T17:00:52+00:00",
     "image": "https://static1.ara.cat/clip/5d8ae7c9-5d45-43f5-aaa4-7cdf7d9d4fa5_16-9-aspect-ratio_default_0_x1515y620.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 1600
    },
    {
     "title": "Digues-me quina part del peix menges, que et diré quants anys tens",
@@ -2196,7 +2299,8 @@
     "date": "2026-12-27T17:00:52+00:00",
     "image": "https://static1.ara.cat/clip/09078de0-daac-4fef-b329-4c597ba39ffa_source-aspect-ratio_default_0_x2814y2540.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 2000
    },
    {
     "title": "La planta de bateries de Sagunt limita el creixement de Seat Martorell",
@@ -2208,7 +2312,8 @@
     "date": "2026-12-27T15:49:26+00:00",
     "image": "https://static1.ara.cat/clip/49c1aa16-32e2-4b85-abf7-4112f2b48170_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 2000
    },
    {
     "title": "“Quants projectes de Gaudí s’han perdut?”: el gran drama que destapa l’exposició del Museu d’Història de Catalunya",
@@ -2220,7 +2325,8 @@
     "date": "2026-12-27T15:40:17+00:00",
     "image": "https://static1.ara.cat/clip/033f0808-a07d-461c-bccf-49a6cb2e2504_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 2000
    },
    {
     "title": "El Barça tanca el 2026: pòquer de títols, l’adeu d’Alexia i bons números a la Champions i a la Lliga",
@@ -2232,7 +2338,8 @@
     "date": "2026-12-27T15:17:22+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/fcb_femeni_resum_any_2_271226_okkk-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1252
    },
    {
     "title": "25 anys de l’euro: quan un cafè costava 100 pessetes (60 cèntims)",
@@ -2244,7 +2351,8 @@
     "date": "2026-12-27T15:00:04+00:00",
     "image": "https://static1.ara.cat/clip/baa9c40f-d6d6-4b34-a346-c618abcc2139_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 1883
    },
    {
     "title": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
@@ -2263,7 +2371,8 @@
       "link": "https://naciodigital.cat/societat/barcelona-amplia-els-ajuts-a-les-comunitats-de-veins-que-prohibeixin-els-pisos-turistics.html"
      }
     ],
-    "also": []
+    "also": [],
+    "image_width": 1920
    },
    {
     "title": "Normalitat a l’aeroport del Prat en un dia amb 1.000 operacions per Cap d’Any: “Preferim marxar”",
@@ -2275,7 +2384,8 @@
     "date": "2026-12-27T12:30:46+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/aeroport-barcelona-prat-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "Un còmic sobre l’ocupació del cinema Princesa 30 anys després: “Encara tenim els mateixos problemes”",
@@ -2287,7 +2397,8 @@
     "date": "2026-12-27T09:29:18+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/comic-princesa-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "“Després de les eleccions vaig córrer a canviar-me el gènere al Registre Civil”",
@@ -2299,19 +2410,8 @@
     "date": "2026-12-27T07:00:31+00:00",
     "image": "https://static1.ara.cat/clip/f662321f-137f-4946-882e-9672ed64f0be_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
-    "others": []
-   },
-   {
-    "title": "Buscan a José, un hombre de 80 años desaparecido en Barcelona",
-    "summary": "En el momento de su desaparición, el hombre vestía una chaqueta azul, pantalones de pana y zapatos de color marrón Relacionada: Localizan a Neus, la mujer de 50 años desaparecida en Barcelona el pasado 21 de noviembre",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/sucesos/20261227/buscan-jose-hombre-anos-desaparecido-barcelona/1003742823643_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-27T18:30:14+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583862.jpg?p=w:1706/h:960&h=N_MZD8uG",
-    "image_source": "Metrópoli Abierta",
-    "others": []
+    "others": [],
+    "image_width": 1260
    },
    {
     "title": "Barcelona confirma la caída de la atención social primaria con un descenso que roza los 870 servicios",
@@ -2323,7 +2423,8 @@
     "date": "2026-12-27T06:00:00+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583401.jpg?p=w:1706/h:960&h=PgviPt31",
     "image_source": "Metrópoli Abierta",
-    "others": []
+    "others": [],
+    "image_width": 750
    },
    {
     "title": "L’any podria acabar amb un canvi de temps: fred general, vent i nevada al Pirineu",
@@ -2335,7 +2436,8 @@
     "date": "2026-12-27T16:08:54+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/anomal_850-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "FGC invertirà 1.976 milions d'euros per ampliar i millorar els serveis fins al 2031",
@@ -2347,7 +2449,8 @@
     "date": "2026-12-27T08:00:00+01:00",
     "image": "https://www.catalunyapress.cat/images/showid/8284456",
     "image_source": "Catalunya Press",
-    "others": []
+    "others": [],
+    "image_width": 800
    },
    {
     "title": "El temporal del Musel té precedents en grans ports europeus, de Holyhead a Hamburg",
@@ -2359,7 +2462,8 @@
     "date": "2026-12-27T12:44:13+00:00",
     "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/a1-1413753500-1.jpeg",
     "image_source": "Tot Barcelona",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "Vent del nord, neu i brusc descens tèrmic",
@@ -2371,7 +2475,8 @@
     "date": "2026-12-26T20:00:52+00:00",
     "image": "https://static1.ara.cat/clip/de296ed2-e0cb-4835-9963-51ee26fa1d30_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 2000
    },
    {
     "title": "Troben un dofí mort a la platja de la Murtra de Viladecans (Barcelona)",
@@ -2381,9 +2486,10 @@
     "why": "Elegimos Europa Press Catalunya porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-27T15:19:12+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227161912_120.jpg",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227161912_1200.jpg",
     "image_source": "Europa Press Catalunya",
-    "others": []
+    "others": [],
+    "image_width": 1200
    },
    {
     "title": "7.000 visites per a 'Boom Crash Candy Crush'",
@@ -2395,7 +2501,8 @@
     "date": "2026-12-27T14:07:18+01:00",
     "image": "https://www.catalunyapress.cat/images/showid/8288272",
     "image_source": "Catalunya Press",
-    "others": []
+    "others": [],
+    "image_width": 640
    },
    {
     "title": "Per què s’ha tenyit de rosa el cel de Barcelona durant la nit de Sant Esteve?",
@@ -2407,7 +2514,8 @@
     "date": "2026-12-27T10:48:22+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/LLUM_ROSA-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "Canvis i devolucions, un tràmit que les botigues no tenen l’obligació d’acceptar",
@@ -2419,7 +2527,8 @@
     "date": "2026-12-27T10:38:39+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2024/12/compres-campanya-nadal-181224.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "El Bicing manté el suplement d’ús de les bicicletes elèctriques per al 2027",
@@ -2431,7 +2540,8 @@
     "date": "2026-12-26T18:29:36+00:00",
     "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2024/09/bicing-01-scaled.jpg",
     "image_source": "Tot Barcelona",
-    "others": []
+    "others": [],
+    "image_width": 2560
    },
    {
     "title": "Els experts recomanen fer servir targetes moneder o d’un sol ús davant dels ciberatacs",
@@ -2443,7 +2553,8 @@
     "date": "2026-12-27T08:31:57+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/targetes-moneder-ciberatacs-2026-12-27.jpg",
     "image_source": "Betevé",
-    "others": []
+    "others": [],
+    "image_width": 1920
    },
    {
     "title": "Los chefs mexicanos que conquistaron una estrella Michelin abren nueva casa en Barcelona: \"Aquí el público es más exigente que en Madrid\"",
@@ -2455,7 +2566,8 @@
     "date": "2026-12-27T06:00:00+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583363.png?p=w:1706/h:960&h=Vk3S1rFj",
     "image_source": "Metrópoli Abierta",
-    "others": []
+    "others": [],
+    "image_width": 1448
    },
    {
     "title": "La bodega de Barcelona con casi 100 años de historia que ha conquistado a los jóvenes de Horta: \"Teníamos colas en la calle\"",
@@ -2467,7 +2579,8 @@
     "date": "2026-12-27T06:00:00+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583595.jpg?p=w:1706/h:960&h=lJZSj1qT",
     "image_source": "Metrópoli Abierta",
-    "others": []
+    "others": [],
+    "image_width": 1706
    },
    {
     "title": "Vuelve el frío a Barcelona tras el histórico récord de calor de Navidad: adiós a los 22 grados",
@@ -2479,7 +2592,8 @@
     "date": "2026-12-27T12:27:54+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/306006.jpg?p=w:1706/h:960&h=a88LyNge",
     "image_source": "Metrópoli Abierta",
-    "others": []
+    "others": [],
+    "image_width": 1500
    }
   ],
   "maresme": [
@@ -2493,7 +2607,8 @@
     "date": "2026-12-27T15:33:55+00:00",
     "image": "https://static1.ara.cat/clip/625ff7f6-e68b-4b61-aca8-6531f66750e3_source-aspect-ratio_default_0_x1725y612.jpg",
     "image_source": "Ara",
-    "others": []
+    "others": [],
+    "image_width": 2000
    },
    {
     "title": "Un Nadal Genial 2026",
