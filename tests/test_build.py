@@ -128,6 +128,31 @@ class T(unittest.TestCase):
         self.assertFalse(f("Rússia comença la treva"))
         self.assertFalse(f("El FC Barcelona gana la Champions"))
 
+    def test_image_width(self):
+        self.assertEqual(build.image_width(b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR" + (1200).to_bytes(4, "big") + b"\0" * 8), 1200)
+        jpeg = b"\xff\xd8\xff\xe0\0\x04ab\xff\xc0\0\x11\x08" + (675).to_bytes(2, "big") + (1200).to_bytes(2, "big") + b"\0" * 9
+        self.assertEqual(build.image_width(jpeg), 1200)
+        self.assertEqual(build.image_width(b"<html>"), 0)
+
+    def test_small_photo_is_replaced(self):
+        def story(url):
+            return {"image": url, "image_source": "A", "source": "A", "link": "http://a/1", "others": [],
+                    "photos": [(url, "A"), ("https://b/grande.jpg", "B")]}
+        widths = {"https://img.europapress.es/fotoweb/fotonoticia_1_1200.jpg": 1200, "https://b/grande.jpg": 1600,
+                  "https://a/og.jpg": 640}
+        with mock.patch.object(build, "measure", lambda u: widths.get(u, 120)), \
+                mock.patch.object(build, "page_image", lambda link: "https://a/og.jpg"):
+            s = story("https://img.europapress.es/fotoweb/fotonoticia_1_120.jpg")
+            build.sharpen(s)
+            self.assertEqual((s["image"][-9:], s["image_source"], s["image_width"]), ("_1200.jpg", "A", 1200))
+            s = story("https://a/mini.jpg")  # ni su página tiene una grande: vale la de otro medio
+            build.sharpen(s)
+            self.assertEqual((s["image"], s["image_source"]), ("https://b/grande.jpg", "B"))
+        with mock.patch.object(build, "measure", lambda u: 0), mock.patch.object(build, "page_image", lambda link: None):
+            s = story("https://a/mini.jpg")  # si no se puede medir, se queda la que había
+            build.sharpen(s)
+            self.assertEqual(s["image"], "https://a/mini.jpg")
+
 
 if __name__ == "__main__":
     unittest.main()

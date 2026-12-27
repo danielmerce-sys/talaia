@@ -93,24 +93,23 @@ body{padding-bottom:calc(120px + env(safe-area-inset-bottom))}#toast{bottom:calc
 @media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1b1b1f;--fg:#fafafa;--mut:#a2a2aa;--line:#2c2c31;--acc:#a9a9ff}}
 body{font-family:Geist,system-ui,sans-serif}.top h1{font-weight:700;font-size:1.9rem;letter-spacing:-.05em}
 section>h2{font-weight:650;font-size:1.55rem;letter-spacing:-.035em}
-article{border-radius:32px;height:560px;color:#fff;background:linear-gradient(160deg,hsl(var(--h) 60% 46%),hsl(calc(var(--h) + 40) 62% 26%));--h:232;isolation:isolate}
+article{border-radius:32px;color:#fff;background:linear-gradient(160deg,hsl(var(--h) 60% 46%),hsl(calc(var(--h) + 40) 62% 26%));--h:232;isolation:isolate}
 article:nth-child(4n+2){--h:328}article:nth-child(4n+3){--h:172}article:nth-child(4n){--h:16}
-@media(min-width:901px){.n0{grid-column:span 4}}
-.pic{position:absolute;inset:0;z-index:-1;border-radius:inherit}.photo::before{content:'';position:absolute;inset:25% 0 0;z-index:-1;background:linear-gradient(#0000,#000b 48%,#000e);border-radius:inherit}.photo .pic{z-index:-2}
+@media(min-width:901px){.n0{grid-column:span 4}.n0 .pic{aspect-ratio:16/9}}
+/* La foto va entera arriba y se funde con un fondo teñido por ella misma; el texto queda siempre debajo. */
+.pic{background:none;aspect-ratio:4/3;flex:1 0 auto;z-index:0;-webkit-mask-image:linear-gradient(#000 86%,#0000);mask-image:linear-gradient(#000 86%,#0000)}.pic img{position:absolute;inset:0;object-position:50% 30%}
+article.photo{background:#17171b}.photo::before{content:'';position:absolute;inset:0;z-index:-1;background:#0000008a}
+.glow{position:absolute;inset:0;z-index:-2;overflow:hidden}.glow img{position:absolute;left:-15%;top:-15%;width:26%;height:26%;transform:scale(5);transform-origin:0 0;filter:blur(9px) saturate(1.7) brightness(.75)}
 .pic small{top:18px;right:18px}
-.txt{justify-content:flex-end;padding:22px 20px 14px}.photo .actions{margin-top:4px}
-article:not(.photo){height:auto;min-height:300px}article:not(.photo) .txt{justify-content:space-between}
+.txt{padding:22px 20px 14px}.photo .txt{flex:none;padding-top:10px}
+article:not(.photo){min-height:300px}article:not(.photo) .txt{justify-content:space-between}
 .meta b{background:#fff;color:#000;border-radius:99px;padding:4px 12px}.meta span{color:#fffd}
 h3{font-weight:650;font-size:1.72rem;line-height:1.1;letter-spacing:-.035em;margin:13px 0 9px}.n0 h3{font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1.04}
 .sum{color:#fffd;-webkit-line-clamp:2;font-size:.98rem;line-height:1.45}
 .actions button{background:#ffffff2b;color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.fav[aria-pressed=true]{color:#ffd54a!important}
 nav{background:#17171bd9;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}nav a{color:#c9c9d0}nav a[aria-current]{background:#fff;color:#000}
-@media(max-width:600px){html{scroll-snap-type:y proximity}header{scroll-snap-align:start}.n0{scroll-margin-top:64px!important}article{height:calc(100svh - 104px);min-height:430px;max-height:720px;margin-inline:-8px;scroll-snap-align:start;scroll-margin-top:10px}article:not(.photo){scroll-snap-align:none}.grid{gap:10px}#main,#results{margin-inline:-16px;padding-inline:16px}}
+@media(max-width:600px){html{scroll-snap-type:y proximity}header{scroll-snap-align:start}.n0{scroll-margin-top:64px!important}article{margin-inline:-8px;scroll-snap-align:start;scroll-margin-top:10px}article:not(.photo){scroll-snap-align:none}.grid{gap:10px}#main,#results{margin-inline:-16px;padding-inline:16px}}
 .top>.mark{width:36px;height:36px;border-radius:11px;flex:none;margin-right:9px;overflow:hidden;stroke:none}.top h1{font-size:1.75rem;flex:1}
-.glow{position:absolute;inset:0;z-index:-3;overflow:hidden;border-radius:inherit;background:#17171b}.glow img{position:absolute;left:-15%;top:-15%;width:26%;height:26%;transform:scale(5);transform-origin:0 0;filter:blur(9px) saturate(1.7) brightness(.75)}
-article.photo{background:#17171b}.photo .pic{inset:0 0 auto;height:64%;background:none;-webkit-mask-image:linear-gradient(#000 58%,#0000);mask-image:linear-gradient(#000 58%,#0000)}.pic img{object-position:50% 30%}
-.photo::before{inset:20% 0 0;background:linear-gradient(#0000,#0008 34%,#000b 60%)}
-@media(max-width:600px){#front .photo.n0{height:calc(100svh - 284px);min-height:400px}}
 </style>
 </head>
 <body>
