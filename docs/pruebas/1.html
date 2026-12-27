@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Talaia · propuesta 1</title>
+<meta name="description" content="Las noticias del día, de muchos medios en un solo sitio">
+<meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#10171d" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="icono-1.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--fg:#14202b;--mut:#566573;--line:#d8dfe5;--acc:#0a5a8a;--ph:#dfe6ec;--head:Georgia,"Times New Roman",serif;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#10171d;--card:#18222a;--fg:#e8edf1;--mut:#9dabb7;--line:#2b3842;--acc:#7cc0ea;--ph:#24313b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:var(--acc)}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{padding-top:24px!important}header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:0 0 6px}
+.brand{display:flex;align-items:center;gap:14px}.brand>div{min-width:0}.mark{flex:none;width:52px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.word{display:block;height:clamp(1.75rem,4vw,2.3rem);fill:currentColor}
+.sub{color:var(--mut);font-size:.9rem}
+html{scroll-behavior:smooth;overscroll-behavior-x:none}body{overscroll-behavior-x:none}#main{overflow-anchor:none;overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:fixed;inset:auto 0 0;z-index:5;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav .wrap{display:flex;justify-content:center;gap:36px}
+nav a{padding:15px 2px 13px;color:var(--mut);text-decoration:none;white-space:nowrap;border-top:3px solid transparent;margin-top:-1px}
+nav a[aria-current]{color:var(--fg);font-weight:650;border-color:var(--acc)}
+#zones{padding-top:8px;padding-bottom:7px;border-bottom:1px solid var(--line);gap:8px}#zones[hidden]{display:none}
+#zones a{padding:6px 12px;margin:0;border:1px solid var(--line);border-radius:99px;font-size:min(.86rem,3.6vw)}
+#zones a[aria-current]{background:var(--acc);border-color:var(--acc);color:var(--card)}
+body{padding-bottom:calc(106px + env(safe-area-inset-bottom))}#main>section:last-child{min-height:calc(100vh - 130px)}
+section{padding-top:22px;scroll-margin-top:0}
+section>h2{font:700 1.75rem/1.2 var(--head);margin:0 0 14px;padding-top:14px;border-top:3px solid var(--fg)}
+section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-left:10px}
+.count{font:500 1rem system-ui,sans-serif;color:var(--mut);margin-left:10px}
+.more{display:block;margin:18px auto 0;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:10px 20px}
+.ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top{display:flex;align-items:center;gap:10px}.top>:first-child{flex:1;min-width:0}
+.round{width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--acc);display:grid;place-items:center;flex:none}
+.round:disabled .ic{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.tile{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);white-space:nowrap}.tile .ic{color:var(--acc)}.tile b{font-weight:600;color:var(--mut)}.tile b:empty{display:none}
+.bar{display:flex;gap:10px;margin-top:14px}.seek{display:flex;flex:1;gap:8px;min-width:0}.seek .find{flex:1;min-width:0;margin:0;max-width:none}#info{flex:none;width:48px;padding:0}.lists{display:flex;gap:10px}
+#keyform{display:flex;gap:8px;flex-wrap:wrap}#keyform[hidden]{display:none}@media(prefers-reduced-motion:reduce){.round .ic{animation:none!important}}#keyform p{margin:0;flex-basis:100%;font-size:.9rem;color:var(--mut)}
+.lnk{border:0;background:none;padding:6px 0;color:var(--acc);text-decoration:underline}.lnk:disabled{opacity:.55;cursor:default}#msg{font-size:.92rem}#msg:not(:empty){margin-top:4px}
+#keymsg{font-weight:650;color:var(--fg)!important}#keymsg:empty{display:none}#keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+#keyform button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+
+article{display:flex;flex-direction:column;min-width:0;background:var(--card);border-radius:8px;overflow:hidden;position:relative}
+.meta{position:relative;padding-right:24px}
+.fav{position:absolute;z-index:1;top:-9px;right:-12px;width:40px;height:40px;padding:0;border:0;background:none;color:var(--mut);display:grid;place-items:center}
+.fav svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.fav[aria-pressed=true]{color:#c98a00}.fav[aria-pressed=true] svg{fill:currentColor}@media(prefers-color-scheme:dark){.fav[aria-pressed=true]{color:#ffc83d}}
+.pic{aspect-ratio:16/9;background:var(--ph);overflow:hidden;position:relative;flex:none}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic small{position:absolute;right:0;bottom:0;background:#000a;color:#fff;font-size:.7rem;padding:1px 7px}
+.txt{padding:14px 16px 12px;display:flex;flex-direction:column;flex:1;min-width:0}
+.meta{font-size:.82rem;color:var(--mut)}.meta b{color:var(--acc)}.meta .tag{float:right}
+h3{font:700 1.16rem/1.27 var(--head);margin:4px 0 6px;text-wrap:pretty;overflow-wrap:break-word}
+h3 a{color:inherit;text-decoration:none}
+/* El enlace del titular ocupa toda la tarjeta; los botones quedan por encima. */
+h3 a::after{content:'';position:absolute;inset:0}.actions button{position:relative;z-index:1}article a,article button{-webkit-tap-highlight-color:transparent}
+.sum{margin:0 0 8px;font-size:.95rem;color:var(--mut);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.actions{display:flex;gap:4px 16px;flex-wrap:wrap;margin-top:auto}
+.actions button{border:0;background:none;color:var(--acc);padding:6px 0;font-size:.86rem;text-align:left}
+@media(hover:hover) and (pointer:fine){.actions button:hover{text-decoration:underline}}
+.grid{display:grid;gap:20px}#main{padding-bottom:28px}
+.err{color:var(--mut);font-size:.85rem;padding-bottom:12px}.key{display:inline-flex;align-items:center;gap:8px;margin-bottom:28px;font-size:.9rem;color:var(--mut)}.key .ic{width:18px;height:18px}
+
+/* Una noticia principal, dos secundarias y el resto en columnas */
+.grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+article{grid-column:span 2}
+.n0{grid-column:span 4;grid-row:span 2}
+.n0 .pic{aspect-ratio:auto;flex:1 1 320px;min-height:260px}
+.n0 .txt{flex:none;padding:20px 24px 16px}
+.n0 h3{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.13}
+.n0 .sum{font-size:1.06rem}
+.n1.photo .sum,.n2.photo .sum{display:none}
+article:not(.photo) h3{font-size:1.4rem}.n0:not(.photo){grid-row:auto}.n0:not(.photo) .txt{flex:1;justify-content:center}.n0:not(.photo) h3{font-size:clamp(1.5rem,2.6vw,2rem)}.n0:not(.photo) .actions{margin-top:8px}article:not(.photo) .sum{-webkit-line-clamp:8}
+
+@media(max-width:900px){
+ .n0{grid-column:1/-1;grid-row:auto}article{grid-column:span 3}.n0 .pic{flex:none;aspect-ratio:16/9;min-height:0}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ #menu{gap:6px;justify-content:space-between;padding:0 12px}#zones{gap:4px;justify-content:space-between;padding:8px 8px 7px}#zones a{padding:6px 9px}#menu a{font-size:min(.88rem,3.75vw)}
+ .bar{flex-direction:column-reverse}.lists{gap:8px}.lists .tile{flex:1 1 auto;min-width:0;padding:0 6px;gap:6px;font-size:.95rem}
+ .sheet{padding:18px}section>h2 small{display:block;margin:4px 0 0;line-height:1.4}
+ .grid{gap:14px}article{grid-column:1/-1}.n0 .txt{padding:16px}
+ .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
+ .actions{column-gap:8px;justify-content:space-between}
+}
+.find{display:block;width:100%;max-width:480px;margin-top:10px;padding:11px 14px;font:inherit;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#dt:focus{outline:0}.sheet .find{margin:0 0 8px;background:var(--bg)}#results[hidden],#main[hidden]{display:none}#results{min-height:70vh}
+article{touch-action:pan-y}
+article.drag{transition:none;user-select:none}
+article.back{transition:transform .2s,opacity .2s}
+article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
+.hint{margin:-6px 0 14px;font-size:.92rem;color:var(--mut)}
+@media(hover:none){.done:not(:focus-visible){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0!important}}
+@media(hover:hover){.hint{display:none}}
+#toast{position:fixed;left:50%;bottom:calc(68px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;display:flex;gap:18px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);border-radius:8px;padding:4px 8px 4px 18px;visibility:hidden;opacity:0;transition:opacity .15s}
+#toast.up{bottom:calc(120px + env(safe-area-inset-bottom))}#toast.on{visibility:visible;opacity:1}
+#toast button{border:0;background:none;font-weight:650;text-decoration:underline;padding:10px}
+.sheet li .lnk{font-size:.86rem}.acts{display:flex;flex-wrap:wrap;gap:0 18px}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}#toast button[hidden]{display:none}#toast span{padding:10px 10px 10px 0}
+@media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
+dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
+dialog::backdrop{background:#0008}
+.sheet{padding:20px 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0 0 12px}
+.sheet ul{list-style:none;margin:0;padding:0}.sheet li{padding:10px 0;border-top:1px solid var(--line)}.sheet li b{display:block;font-size:.85rem;color:var(--mut)}
+.media .note+p{margin-top:5px}.media h4{font:700 1.05rem/1.3 var(--head);margin:18px 0 4px}.media h4 small{font:400 .85rem system-ui,sans-serif;color:var(--mut)}.media p{margin:0;line-height:1.6}.media .off{color:var(--mut)}.media .note{font-size:.92rem;color:var(--mut)}
+.sheet .close{margin-top:16px;border:1px solid var(--line);background:none;border-radius:6px;padding:8px 16px}
+@font-face{font-family:Schibsted;src:url(schibsted.woff2);font-weight:400 900;font-display:swap}
+:root{--bg:#fff;--card:#fff;--fg:#111;--mut:#5c5c5c;--line:#dcdcdc;--acc:#cf2c12;--ph:#e8e8e8;--head:Schibsted,"Arial Black",sans-serif;--red:#d93218}
+@media(prefers-color-scheme:dark){:root{--bg:#0f0f0f;--card:#0f0f0f;--fg:#f6f6f6;--mut:#a6a6a6;--line:#303030;--acc:#ff7a5e;--ph:#262626;--red:#d93218}}
+body{font-family:Schibsted,system-ui,sans-serif}
+header.wrap{max-width:none;background:var(--red);color:#fff;padding:18px max(var(--g,20px),calc((100vw - 1140px)/2)) 18px!important}
+.word{height:clamp(2.7rem,6vw,3.6rem);fill:#fff}header .sub{color:#fff}header h1{margin:0 0 4px}
+header .round,header .tile,header .find{background:#fff;color:#111;border:0}header .ic{color:#111!important}header .tile b{color:#555}header .find::placeholder{color:#5c5c5c}header .find{color-scheme:light}
+#msg{color:#fff}#msg:not(:empty){margin-top:10px}
+section{padding-top:30px}section>h2{border:0;padding:0;font-weight:900;font-size:clamp(2.2rem,5vw,3rem);letter-spacing:-.035em;line-height:1}
+section>h2 small,.count{letter-spacing:0;font-family:inherit}.count{font-size:1.1rem;font-weight:600}
+h3{font-weight:800;letter-spacing:-.018em;line-height:1.18;font-size:1.3rem;margin:5px 0 7px}
+article{border-radius:0}.txt{padding:12px 0 6px}.pic{border-radius:0}.grid{gap:34px 24px}
+.meta b{color:var(--acc);font-weight:700}.actions button{color:var(--mut)}
+.n0.photo{display:grid;color:#fff;background:#111}.n0.photo>*{grid-area:1/1}.n0.photo .pic{position:static;aspect-ratio:auto;min-height:min(520px,118vw);height:100%}
+.n0.photo .txt{align-self:end;padding:120px 24px 14px;background:linear-gradient(#0000,#000c 45%,#000e)}.n0.photo .meta,.n0.photo .meta b,.n0.photo .actions button,.n0.photo .fav{color:#fff}.n0.photo .fav[aria-pressed=true]{color:#ffc83d}.n0.photo .sum{display:none}
+.n0.photo .pic small{bottom:auto;top:0}.n0 h3{font-weight:900;letter-spacing:-.03em;line-height:1.05;font-size:clamp(1.8rem,3.6vw,2.9rem)}
+nav{background:var(--fg);border:0}nav a{color:var(--bg);opacity:.72;border:0}nav a[aria-current]{color:var(--bg);opacity:1;font-weight:800;box-shadow:inset 0 4px var(--red)}
+#zones{border-color:#8886}#zones a{border-color:#8888;border-radius:0}#zones a[aria-current]{background:var(--red);border-color:var(--red);color:#fff;box-shadow:none}
+.more{background:var(--fg);color:var(--bg);border:0;border-radius:0;font-weight:700;padding:14px 26px}
+@media(max-width:600px){header{--g:16px}#main,#results{margin-inline:-16px;padding-inline:16px}.bar{flex-direction:row;gap:7px}.seek{gap:7px}.lists{gap:7px}.lists .tile{min-width:48px;padding:0 11px;flex:none}.lists span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}header .find{text-overflow:ellipsis;padding-inline:13px}article{margin-inline:-16px}.txt{padding-inline:16px}.n0.photo .txt{padding-inline:16px}.grid{gap:30px}.n0 h3{font-size:1.85rem}.rest .pic{aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="top"><div class="brand"><div><h1 aria-label="Talaia"><svg class="word" viewBox="-1 -82 278.2 84" aria-hidden="true"><path d="M24 0Q15.9 0 12.2 -3.5Q8.4 -6.9 8.4 -14V-39.1H1.6V-52.7H8.4V-62.5L27.9 -67.4V-52.7H37.1V-39.1H27.9V-16.4Q27.9 -14.8 28.4 -14.2Q28.9 -13.7 30.4 -13.7H38.4V0ZM60.8 1.3Q55.9 1.3 51.4 -0.2Q46.8 -1.8 43.9 -5.3Q41 -8.9 41 -14.8Q41 -21.2 44.6 -25.1Q48.3 -29.1 54.9 -30.9Q61.4 -32.7 70.1 -32.7H76.4L75.5 -31V-34.1Q75.5 -38.5 74.1 -40.4Q72.7 -42.2 69.6 -42.2Q66.4 -42.2 64.9 -40.6Q63.3 -38.9 62.5 -35.4L43.3 -38.3Q44.4 -42.8 47.5 -46.4Q50.6 -50 56.2 -52.1Q61.9 -54.2 70.6 -54.2Q78 -54.2 83.5 -52.1Q89 -50 92 -44.7Q95 -39.4 95 -29.5V-16.4Q95 -14.7 95.4 -14.2Q95.9 -13.7 97.4 -13.7H99.3V0H91Q83.5 0 79.9 -3.5Q76.4 -7 76.4 -14V-15.5L80 -13.8Q79.5 -11.7 78.4 -9.1Q77.4 -6.5 75.3 -4.1Q73.2 -1.8 69.7 -0.2Q66.2 1.3 60.8 1.3ZM66.8 -11Q69.7 -11 71.7 -12.3Q73.7 -13.5 74.7 -15.8Q75.7 -18 75.7 -21V-22.7H71.2Q67 -22.7 64.8 -21.6Q62.5 -20.5 61.6 -19Q60.8 -17.4 60.8 -16Q60.8 -15.3 61.1 -14.1Q61.5 -12.9 62.8 -12Q64.1 -11 66.8 -11ZM120.6 0Q112.5 0 108.8 -3.5Q105 -6.9 105 -14V-73.2H124.5V-16.4Q124.5 -14.8 125 -14.2Q125.5 -13.7 127 -13.7H130.2V0ZM151.5 1.3Q146.7 1.3 142.1 -0.2Q137.6 -1.8 134.6 -5.3Q131.7 -8.9 131.7 -14.8Q131.7 -21.2 135.4 -25.1Q139.1 -29.1 145.6 -30.9Q152.2 -32.7 160.8 -32.7H167.2L166.3 -31V-34.1Q166.3 -38.5 164.9 -40.4Q163.5 -42.2 160.3 -42.2Q157.2 -42.2 155.6 -40.6Q154 -38.9 153.3 -35.4L134.1 -38.3Q135.2 -42.8 138.3 -46.4Q141.3 -50 147 -52.1Q152.6 -54.2 161.3 -54.2Q168.8 -54.2 174.2 -52.1Q179.7 -50 182.7 -44.7Q185.7 -39.4 185.7 -29.5V-16.4Q185.7 -14.7 186.2 -14.2Q186.6 -13.7 188.2 -13.7H190.1V0H181.8Q174.2 0 170.7 -3.5Q167.2 -7 167.2 -14V-15.5L170.8 -13.8Q170.2 -11.7 169.2 -9.1Q168.1 -6.5 166.1 -4.1Q164 -1.8 160.5 -0.2Q157 1.3 151.5 1.3ZM157.5 -11Q160.5 -11 162.4 -12.3Q164.4 -13.5 165.4 -15.8Q166.5 -18 166.5 -21V-22.7H162Q157.8 -22.7 155.5 -21.6Q153.2 -20.5 152.4 -19Q151.5 -17.4 151.5 -16Q151.5 -15.3 151.9 -14.1Q152.3 -12.9 153.5 -12Q154.8 -11 157.5 -11ZM235.2 1.3Q230.3 1.3 225.7 -0.2Q221.2 -1.8 218.3 -5.3Q215.3 -8.9 215.3 -14.8Q215.3 -21.2 219 -25.1Q222.7 -29.1 229.3 -30.9Q235.8 -32.7 244.4 -32.7H250.8L249.9 -31V-34.1Q249.9 -38.5 248.5 -40.4Q247.1 -42.2 244 -42.2Q240.8 -42.2 239.2 -40.6Q237.7 -38.9 236.9 -35.4L217.7 -38.3Q218.8 -42.8 221.9 -46.4Q225 -50 230.6 -52.1Q236.2 -54.2 245 -54.2Q252.4 -54.2 257.9 -52.1Q263.3 -50 266.3 -44.7Q269.3 -39.4 269.3 -29.5V-16.4Q269.3 -14.7 269.8 -14.2Q270.3 -13.7 271.8 -13.7H273.7V0H265.4Q257.9 0 254.3 -3.5Q250.8 -7 250.8 -14V-15.5L254.4 -13.8Q253.9 -11.7 252.8 -9.1Q251.8 -6.5 249.7 -4.1Q247.6 -1.8 244.1 -0.2Q240.6 1.3 235.2 1.3ZM241.2 -11Q244.1 -11 246.1 -12.3Q248.1 -13.5 249.1 -15.8Q250.1 -18 250.1 -21V-22.7H245.6Q241.4 -22.7 239.1 -21.6Q236.9 -20.5 236 -19Q235.2 -17.4 235.2 -16Q235.2 -15.3 235.5 -14.1Q235.9 -12.9 237.2 -12Q238.4 -11 241.2 -11ZM196.2 -52.7h13.6L212.5 0H191.5z"/><circle cx="203" cy="-67.2" r="9.2"/></svg></h1><div class="sub" id="fecha">Cargando…</div><div class="sub" id="total"></div></div></div>
+    <button id="upd" class="round" aria-label="Actualizar las noticias" title="Actualizar las noticias"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v5h-5M19.4 10A8 8 0 1 0 20 14"/></svg></button></div>
+  <div class="bar"><div class="seek"><input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias"><button id="info" class="tile" aria-label="Medios consultados" title="Medios consultados"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 11v5.5M12 7.6v.1"/></svg></button></div>
+    <div class="lists"><button id="readbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg><span>Leídas</span><b></b></button><button id="favbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg><span>Guardadas</span><b></b></button></div></div>
+  <div id="msg"></div>
+</header>
+<div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div><button id="cfg" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10a5 5 0 1 0-1.8 3.8L14 15.5h2.5V18H19v2.5h2.5V17l-7.8-5.2M7.5 9.6v.1"/></svg> Clave para actualizar</button></div>
+<form id="keyform" hidden>
+<p id="keymsg" role="alert"></p>
+  <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
+    <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear una clave</a>
+    (repositorio <b id="repo">talaia</b>, permiso <b>Actions</b>: lectura y escritura).</p>
+  <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega aquí tu clave" aria-label="Clave de GitHub">
+  <button type="submit">Guardar y actualizar</button>
+  <button type="button" id="del">Borrar clave</button>
+  <p>Se guarda solo en este navegador y solo se envía a GitHub.</p>
+</form>
+
+<div id="toast" role="status"><span>Marcada como leída</span><button>Deshacer</button></div>
+<nav aria-label="Apartados"><div class="wrap" id="zones" hidden>
+  <a href="#barcelona">Barcelona</a><a href="#maresme">Maresme</a><a href="#mataro">Mataró</a><a href="#viles">Les 3 Viles</a>
+</div><div class="wrap" id="menu">
+  <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#barcelona">Locales</a>
+</div></nav>
+<dialog id="dlg" aria-labelledby="dt"><div class="sheet"><h3 id="dt" tabindex="-1" autofocus></h3><div id="db"></div><button class="close">Cerrar</button></div></dialog>
+<script>
+const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
+const TITLES = [['front', 'Portada'], ['international', 'Internacionales'], ['national', 'Nacionales'], ['barcelona', 'Barcelona'], ['maresme', 'Maresme'],
+  ['mataro', 'Mataró'], ['viles', 'Les 3 Viles', 'Llavaneres, Sant Vicenç de Montalt y Caldes d’Estrac']];
+const FIRST = 9; // noticias a la vista en cada apartado; el resto, con «Ver más»
+const SECTION = {international: 'Internacional', national: 'Nacional', barcelona: 'Barcelona', maresme: 'Maresme', mataro: 'Mataró', viles: 'Les 3 Viles'};
+let data;
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k === 'class' ? e.className = v : e[k] = v;
+  e.append(...kids.flat().filter(k => k != null));
+  return e;
+}
+function safe(u) { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : '#'; } catch { return '#'; } }
+const link = (u, t) => el('a', {href: safe(u), target: '_blank', rel: 'noopener', textContent: t});
+function ago(d) {
+  if (!d) return '';
+  const m = Math.max(1, Math.round((Date.now() - new Date(d)) / 6e4));
+  return m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : m < 2880 ? 'ayer' : `hace ${Math.floor(m / 1440)} días`;
+}
+function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); }
+dlg.addEventListener('click', e => { if (e.target === dlg || e.target.className === 'close') dlg.close(); });
+// Noticias leídas: se guardan en este navegador y se reconocen por los enlaces de todos los medios del grupo.
+const READ = 'leidas', DAYS = 30;
+let read = [];
+try { read = JSON.parse(localStorage.getItem(READ)) || []; } catch {}
+read = read.filter(r => Date.now() - r.at < DAYS * 864e5);
+const linksOf = s => [s.link, ...s.others.map(o => o.link), ...(s.also || [])];
+const plain = t => t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
+let seen;
+function saveRead() {
+  seen = new Set(read.flatMap(r => [...r.links, plain(r.title)]));
+  try { localStorage.setItem(READ, JSON.stringify(read)); } catch {}
+  $('readbtn').lastElementChild.textContent = read.length || '';
+}
+// Noticias guardadas: no caducan. Viajan por la misma lista común que las leídas, con «fav-» en el identificador
+// y una fecha muy lejana, porque el servicio borra lo que tiene más de 30 días.
+const FAV = 'guardadas', FOREVER = 1e14, isFavEntry = e => e.id.startsWith('fav-');
+let favs = [];
+try { favs = JSON.parse(localStorage.getItem(FAV)) || []; } catch {}
+let favSeen;
+function saveFavs() {
+  favSeen = new Set(favs.flatMap(f => f.links));
+  try { localStorage.setItem(FAV, JSON.stringify(favs)); } catch {}
+  $('favbtn').lastElementChild.textContent = favs.length || '';
+  document.querySelectorAll('.fav').forEach(b => b.show());
+}
+const isFav = links => links.some(u => favSeen.has(u));
+// Guarda la noticia o la quita. `s` lleva título, medio y enlaces; devuelve si ha quedado guardada.
+function toggleFav({title, source, link, links}) {
+  const on = !isFav(links);
+  if (on) {
+    const entry = {id: 'fav-' + newId(), title, source, link, links, at: Date.now() + FOREVER};
+    favs.unshift(entry); queue(entry.id, entry);
+  } else {
+    const out = favs.filter(f => f.links.some(u => links.includes(u)));
+    favs = favs.filter(f => !out.includes(f)); out.forEach(f => queue(f.id, null));
+  }
+  saveFavs();
+  return on;
+}
+const isRead = s => seen.has(plain(s.title)) || linksOf(s).some(u => seen.has(u));
+// Sincronización entre dispositivos. La dirección y la clave llegan en el enlace personal (#sync=...),
+// se guardan solo en este navegador y no están en la web pública.
+const SYNC = 'sync', OPS = 'sync_pendiente';
+const newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join('');
+const load = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let syncTo = load(SYNC), ops = load(OPS) || [], syncState = '', syncTimer, syncing = false;
+const personalLink = () => location.origin + location.pathname + '#sync=' + btoa(JSON.stringify(syncTo)).replace(/=+$/, '');
+let justLinked = false;
+(function () {
+  const m = location.hash.match(/^#sync=(.+)$/);
+  if (!m) return;
+  history.replaceState(null, '', location.pathname);
+  try {
+    const t = JSON.parse(atob(m[1]));
+    if (new URL(t.url).protocol !== 'https:' && new URL(t.url).hostname !== 'localhost' || !t.key) return;
+    syncTo = {url: t.url, key: t.key}; save(SYNC, syncTo); justLinked = true;
+  } catch {}
+})();
+read.forEach(r => { if (!r.id) r.id = newId(); });
+if (justLinked) ops = [...read, ...favs].map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
+function queue(id, entry) {
+  if (!syncTo) return;
+  ops = ops.filter(o => o.id !== id); ops.push({id, entry}); save(OPS, ops);
+  clearTimeout(syncTimer); syncTimer = setTimeout(sync, 700);
+}
+async function sync() {
+  if (!syncTo || syncing) return;
+  syncing = true;
+  const sent = ops.slice(0, 200);
+  try {
+    const r = await fetch(syncTo.url, {method: 'POST', keepalive: JSON.stringify(sent).length < 6e4,
+      headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + syncTo.key}, body: JSON.stringify({ops: sent})});
+    if (!r.ok) throw r.status;
+    const list = (await r.json()).read;
+    ops = ops.filter(o => !sent.includes(o)); save(OPS, ops);
+    // Los cambios hechos mientras tanto mandan sobre lo recibido.
+    const touched = new Map(ops.map(o => [o.id, o.entry]));
+    const next = [...[...touched.values()].filter(Boolean), ...list.filter(e => !touched.has(e.id))].sort((a, b) => b.at - a.at);
+    const key = l => l.map(e => e.id).sort().join();
+    const nextRead = next.filter(e => !isFavEntry(e)), changed = key(nextRead) !== key(read);
+    read = nextRead; favs = next.filter(isFavEntry); saveRead(); saveFavs(); syncState = 'ok';
+    if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
+    if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
+  } catch (e) {
+    syncState = e === 401 ? 'clave' : 'red';
+    if (justLinked) { justLinked = false; note('No se pudo sincronizar. Se volverá a intentar.'); }
+  }
+  syncing = false;
+  if (ops.length && syncState === 'ok') sync();
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden || ops.length) sync(); });
+addEventListener('online', sync);
+saveFavs();
+addEventListener('hashchange', () => { if (location.hash.startsWith('#sync=')) location.reload(); });
+saveRead();
+function note(message) {
+  const t = $('toast');
+  t.firstElementChild.textContent = message; t.querySelector('button').hidden = true;
+  t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 5000);
+}
+let toastTimer;
+function toast(entry) {
+  const t = $('toast');
+  t.firstElementChild.textContent = 'Marcada como leída'; t.querySelector('button').hidden = false;
+  t.classList.add('on'); clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('on'), 6000);
+  t.querySelector('button').onclick = () => { t.classList.remove('on'); unread(entry); };
+}
+function unread(entry) {
+  const links = new Set(entry.links);
+  const out = read.filter(r => r.id === entry.id || r.links.some(u => links.has(u)));
+  read = read.filter(r => !out.includes(r));
+  out.forEach(r => queue(r.id, null)); saveRead(); refresh(true);
+}
+function markRead(s, art, side = 1) {
+  if (art.dataset.gone) return;
+  art.dataset.gone = 1;
+  const entry = {id: newId(), title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()};
+  read.unshift(entry); queue(entry.id, entry); saveRead();
+  art.classList.remove('drag'); art.classList.add('gone');
+  art.style.transform = `translateX(${side * 110}%)`;
+  setTimeout(() => {
+    const y = scrollY;
+    const sec = art.closest('section');
+    if (sec === results) { [...main.children].forEach(fill); search(); } else if (sec) fill(sec);
+    scrollTo({top: y, behavior: 'instant'}); toast(entry);
+  }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
+}
+function swipe(art, s) {
+  let x0, y0, dx = 0, id = null, moving = false;
+  art.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse' || !e.isPrimary || art.dataset.gone) return;
+    x0 = e.clientX; y0 = e.clientY; dx = 0; id = e.pointerId; moving = false;
+  });
+  art.addEventListener('pointermove', e => {
+    if (e.pointerId !== id) return;
+    dx = e.clientX - x0;
+    if (!moving) {
+      if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(e.clientY - y0) * 1.3) return;
+      moving = true; art.classList.remove('back'); art.classList.add('drag'); art.setPointerCapture(id);
+    }
+    art.style.transform = `translateX(${dx}px)`;
+    art.style.opacity = Math.max(.35, 1 - Math.abs(dx) / art.offsetWidth);
+  });
+  const end = e => {
+    if (e.pointerId !== id) return;
+    id = null;
+    if (!moving) return;
+    art.style.opacity = '';
+    if (e.type === 'pointerup' && Math.abs(dx) > art.offsetWidth * .3) return markRead(s, art, Math.sign(dx));
+    art.classList.replace('drag', 'back'); art.style.transform = '';
+  };
+  art.addEventListener('pointerup', end); art.addEventListener('pointercancel', end);
+  // Al soltar tras arrastrar no se abre la noticia.
+  art.addEventListener('click', e => { if (moving) { e.preventDefault(); e.stopPropagation(); moving = false; } }, true);
+}
+$('readbtn').addEventListener('click', () => openRead());
+const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
+function openRead(text) {
+  openList('Noticias leídas', 'leída', read, text, 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.', (r, li) => {
+    const undo = el('button', {class: 'lnk', textContent: 'Volver a pendientes'});
+    undo.addEventListener('click', () => { li.remove(); unread(r); });
+    return [undo, favText(r)];
+  });
+}
+$('favbtn').addEventListener('click', () => openFavs());
+function openFavs(text) {
+  openList('Noticias guardadas', 'guardada', favs, text, 'Todavía no hay ninguna. Toca la estrella de una noticia para guardarla.', f => [favText(f)]);
+}
+// Botón de texto de las listas; al quitar una guardada se queda en la lista abierta por si fue un error.
+function favText(entry) {
+  const b = el('button', {class: 'lnk'}), label = () => { b.textContent = isFav(entry.links) ? 'Quitar de guardadas' : 'Guardar'; };
+  b.addEventListener('click', () => { toggleFav(entry); label(); });
+  label();
+  return b;
+}
+// Medios que se consultan en cada apartado. La lista sale de sources.json en cada actualización.
+$('info').addEventListener('click', () => {
+  const src = data?.sources;
+  if (!src) return show('Medios consultados', el('p', {textContent: 'La lista estará disponible en la próxima actualización de las noticias.'}));
+  const all = Object.values(src).flat();
+  const block = (id, title, about) => src[id] ? [el('h4', {}, title + ' ', el('small', {textContent: `(${src[id].length})`})),
+    about ? el('p', {class: 'note', textContent: about}) : null,
+    el('p', {}, src[id].flatMap((s, i) => [i ? ' · ' : null, el('span', {class: s.failed ? 'off' : '', textContent: s.name + (s.failed ? ' (sin noticias)' : '')})]))] : [];
+  show('Medios consultados', el('div', {class: 'media'},
+    el('p', {class: 'note', textContent: `Se consultan ${all.length} canales de noticias gratuitos en cada actualización.` + (all.some(s => s.failed) ? ' Los marcados «sin noticias» no respondieron o no dieron nada nuevo en la última.' : '')}),
+    el('h4', {}, 'Portada'), el('p', {class: 'note', textContent: 'No tiene medios propios: reúne las noticias que cubren más medios de los demás apartados.'}),
+    block('international', 'Internacionales', 'También entran las noticias internacionales de los medios nacionales.'), block('national', 'Nacionales'),
+    block('barcelona', 'Barcelona'), block('maresme', 'Maresme'), block('mataro', 'Mataró'), block('viles', 'Les 3 Viles'),
+    block('catalonia', 'Medios de toda Cataluña', 'Solo se toman sus noticias de Barcelona y el Maresme, y cada una va a la zona que nombra.')));
+});
+function openList(title, verb, entries, text = '', empty, actions) {
+  const list = el('ul', {}, entries.map(r => {
+    const li = el('li', {}, el('b', {textContent: `${r.source} · ${verb} el ${day(r.at % FOREVER)}`}), link(r.link, r.title));
+    li.append(el('div', {class: 'acts'}, actions(r, li))); li.words = plain(r.title + ' ' + r.source);
+    return li;
+  }));
+  const label = `Buscar en ${verb}s`, box = el('input', {class: 'find', type: 'search', value: text, autocomplete: 'off', placeholder: label});
+  box.setAttribute('aria-label', label);
+  const none = el('p', {textContent: `Ninguna noticia ${verb} coincide con la búsqueda.`});
+  const filter = () => {
+    const hit = matcher(box.value);
+    let n = 0;
+    for (const li of list.children) n += !(li.hidden = !hit(li.words));
+    none.hidden = !!n || !list.children.length;
+  };
+  box.addEventListener('input', filter); filter();
+  show(title, el('div', {}, syncInfo(), entries.length ? [box, none, list] : el('p', {textContent: empty})));
+}
+// Buscador: sin tildes ni mayúsculas, y con todas las palabras (vale el principio de cada una).
+function matcher(text) {
+  const words = plain(text).split(' ').filter(Boolean);
+  return t => words.every(w => (' ' + t).includes(' ' + w));
+}
+const find = $('find'), results = $('results');
+const searching = () => plain(find.value).length > 1;
+function search() {
+  const on = searching() && !!data;
+  results.hidden = !on; main.hidden = on;
+  if (!on) { results.replaceChildren(); mark(); return; }
+  const hit = matcher(find.value), found = [];
+  for (const [id, name] of TITLES) for (const s of data.sections[id] || []) {
+    const section = s.section || id;
+    if (!isRead(s) && hit(plain([s.title, s.summary, s.source, SECTION[section], ...s.others.flatMap(o => [o.title, o.source])].join(' ')))) found.push({...s, section});
+  }
+  const more = [[read, 'Leídas', openRead], [favs, 'Guardadas', openFavs]].map(([entries, name, open]) => {
+    const n = entries.filter(r => hit(plain(r.title + ' ' + r.source))).length;
+    if (!n) return null;
+    const b = el('button', {class: 'more', textContent: n === 1 ? `Ver 1 coincidencia en ${name}` : `Ver ${n} coincidencias en ${name}`});
+    b.addEventListener('click', () => open(find.value));
+    return b;
+  }).filter(Boolean);
+  results.replaceChildren(el('h2', {}, 'Resultados', el('small', {textContent: found.length === 1 ? '1 noticia pendiente' : `${found.length} noticias pendientes`})),
+    el('div', {class: 'grid'}, found.map(s => card(s, 3))), ...more);
+  mark();
+}
+find.addEventListener('input', search);
+find.addEventListener('keydown', e => { if (e.key === 'Enter') find.blur(); });
+function endSearch() { if (find.value) { find.value = ''; search(); } }
+function syncInfo() {
+  if (!syncTo) return el('p', {class: 'syncinfo', textContent: 'Esta lista solo está en este dispositivo.'});
+  const state = {ok: 'Lista sincronizada entre tus dispositivos.', clave: 'La clave de sincronización no es válida. Abre de nuevo tu enlace personal.',
+    red: 'Sin conexión con la lista común. Lo pendiente se enviará más tarde.'}[syncState] || 'Sincronizando…';
+  const share = el('button', {class: 'lnk', textContent: 'Conectar otro dispositivo'});
+  share.addEventListener('click', async () => {
+    const url = personalLink();
+    try {
+      if (navigator.share) await navigator.share({title: 'Mi panel de noticias', url});
+      else { await navigator.clipboard.writeText(url); share.textContent = 'Enlace copiado: ábrelo en el otro dispositivo'; }
+    } catch {}
+  });
+  return el('p', {class: 'syncinfo'}, state + ' ', share);
+}
+function place(art, i) {
+  art.className = art.className.replace(/\b(n\d+|rest)\b/g, '').trim();
+  art.classList.add('n' + i); art.classList.toggle('rest', i > 2);
+}
+function card(s, i) {
+  const art = el('article', {class: 'n' + i + (i > 2 ? ' rest' : '')});
+  if (s.image && safe(s.image) !== '#') {
+    const img = el('img', {alt: '', loading: s.section && i < 3 ? 'eager' : 'lazy', src: safe(s.image)});
+    const pic = el('div', {class: 'pic'}, img, s.image_source !== s.source ? el('small', {textContent: 'Foto: ' + s.image_source}) : null);
+    img.addEventListener('error', () => { pic.remove(); art.classList.remove('photo'); });
+    art.classList.add('photo'); art.append(pic);
+  }
+  const why = el('button', {textContent: '¿Por qué esta?'});
+  why.addEventListener('click', () => show('¿Por qué esta noticia?', el('p', {textContent: s.why})));
+  const n = s.others.length;
+  const oth = n ? el('button', {textContent: n === 1 ? 'Ver otro medio' : `Ver otros ${n} medios`}) : null;
+  oth?.addEventListener('click', () => show('La misma noticia en otros medios',
+    el('ul', {}, s.others.map(o => el('li', {}, el('b', {textContent: o.source}), link(o.link, o.title))))));
+  const done = el('button', {class: 'done', textContent: 'Marcar leída'});
+  done.addEventListener('click', () => markRead(s, art));
+  swipe(art, s);
+  const star = el('button', {class: 'fav', innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>'});
+  star.show = () => { const on = isFav(linksOf(s)); star.setAttribute('aria-pressed', on); star.title = on ? 'Quitar de guardadas' : 'Guardar noticia'; star.setAttribute('aria-label', 'Guardar noticia'); };
+  star.addEventListener('click', () => note(toggleFav({title: s.title, source: s.source, link: s.link, links: linksOf(s)}) ? 'Guardada' : 'Quitada de guardadas'));
+  star.show();
+  const when = ago(s.date);
+  art.append(el('div', {class: 'txt'},
+    el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null, star),
+    el('h3', {}, link(s.link, s.title)),
+    s.summary ? el('p', {class: 'sum', textContent: s.summary}) : null,
+    el('div', {class: 'actions'}, why, oth, done)));
+  return art;
+}
+const open = new Set(); // apartados con «Ver más» pulsado
+function section([id, title, note]) {
+  const sec = el('section', {id}, el('h2', {}, title, el('span', {class: 'count'}), note ? el('small', {textContent: note}) : null),
+    id === 'front' && !read.length ? el('p', {class: 'hint', textContent: 'Desliza una noticia a un lado para marcarla como leída.'}) : null,
+    el('div', {class: 'grid'}));
+  fill(sec);
+  return sec;
+}
+// Muestra las pendientes de un apartado: conserva las tarjetas que siguen y añade las que entran.
+function fill(sec) {
+  const id = sec.id, grid = sec.querySelector('.grid'), all = data.sections[id] || [];
+  const pending = all.filter(s => !isRead(s));
+  const list = id === 'front' || open.has(id) ? pending : pending.slice(0, FIRST);
+  const old = new Map([...grid.children].map(c => [c.story, c]));
+  const cards = list.map((s, i) => { const c = old.get(s) || card(s, i); c.story = s; place(c, i); return c; });
+  [...grid.children].forEach(c => { if (!cards.includes(c)) c.remove(); });
+  cards.forEach((c, i) => { if (grid.children[i] !== c) grid.insertBefore(c, grid.children[i] || null); });
+  sec.querySelectorAll('.more,.empty').forEach(x => x.remove());
+  if (read.length) sec.querySelector('.hint')?.remove();
+  if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : 'Hoy no hay noticias en este apartado.'}));
+  sec.querySelector('.count').textContent = pending.length || '';
+  sec.querySelector('.count').title = `${pending.length} por leer`;
+  countAll();
+  const left = pending.length - list.length;
+  if (left) {
+    const more = el('button', {class: 'more', textContent: `Ver ${left} más`});
+    more.addEventListener('click', () => { open.add(id); fill(sec); grid.children[FIRST]?.querySelector('a').focus({preventScroll: true}); });
+    sec.append(more);
+  }
+}
+const unreadStories = () => Object.values(data.sections).flat().filter(s => !isRead(s));
+function countAll() {
+  const n = unreadStories().length, fresh = countNew();
+  $('total').textContent = !n ? 'No te queda nada por leer' : `${n} por leer` + (fresh ? ` · ${fresh} ${fresh === 1 ? 'nueva' : 'nuevas'}` : '');
+}
+// Nuevas: las pendientes que no estaban en la versión anterior que vio este dispositivo.
+const SHOWN = 'version_vista', marks = s => [...linksOf(s), plain(s.title)];
+let before = null;
+function compareVersions() {
+  const last = load(SHOWN);
+  if (last?.generated === data.generated) { before = last.before && new Set(last.before); return; }
+  before = last && new Set(last.now);
+  save(SHOWN, {generated: data.generated, before: last?.now, now: Object.values(data.sections).flat().flatMap(marks)});
+}
+const countNew = () => before ? unreadStories().filter(s => !marks(s).some(m => before.has(m))).length : 0;
+// Aplica los cambios de leídas sin mover lo que se está leyendo.
+function refresh(fixed) {
+  if (!data) return;
+  const visible = [...main.querySelectorAll('article')].filter(a => a.getBoundingClientRect().bottom > 0).slice(0, 40)
+    .map(a => [a, a.getBoundingClientRect().top]);
+  const y = scrollY;
+  [...main.children].forEach(fill);
+  if (searching()) search();
+  const kept = visible.find(([a]) => a.isConnected);
+  scrollTo({top: y && kept && !fixed ? scrollY + kept[0].getBoundingClientRect().top - kept[1] : y, behavior: 'instant'});
+  mark();
+}
+// El menú del pie marca el apartado que se está leyendo.
+const menu = [...document.querySelectorAll('#menu a')], zones = [...document.querySelectorAll('#zones a')];
+function mark() {
+  if (main.hidden) { [...menu, ...zones].forEach(a => a.removeAttribute('aria-current')); $('zones').hidden = true; $('toast').classList.remove('up'); return; }
+  const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+  const seen = [...main.children].filter(s => s.getBoundingClientRect().top < innerHeight * .4);
+  const now = (end ? main.lastElementChild : seen.pop() || main.firstElementChild)?.id;
+  const inZone = zones.some(a => a.hash === '#' + now);
+  $('zones').hidden = !inZone; $('toast').classList.toggle('up', inZone);
+  const current = (a, on) => on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+  menu.forEach((a, i) => current(a, a.hash === '#' + now || inZone && i === 3));
+  zones.forEach(a => current(a, a.hash === '#' + now));
+}
+// Los saltos del menú no crean historial: si no, un gesto de «atrás» al deslizar devolvía al principio.
+[...menu, ...zones].forEach(a => a.addEventListener('click', e => {
+  const top = a === menu[0];
+  e.preventDefault(); endSearch(); history.replaceState(null, '', top ? location.pathname : a.hash);
+  !top ? $(a.hash.slice(1))?.scrollIntoView() : scrollTo({top: 0});
+}));
+addEventListener('scroll', mark, {passive: true}); addEventListener('resize', mark);
+function render() {
+  if (!data) return;
+  const y = scrollY;
+  main.replaceChildren(...TITLES.map(section));
+  if (searching()) search();
+  if (y) scrollTo({top: y, behavior: 'instant'});
+  else if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior: 'instant'});
+  mark();
+  $('err').textContent = data.errors.length ? 'Fuentes no disponibles hoy: ' + data.errors.map(e => e.split(':')[0]).join(', ') : '';
+}
+const KEY='gh_token', msg=document.getElementById('msg'), upd=document.getElementById('upd'), form=document.getElementById('keyform');
+const say=t=>msg.textContent=t;
+// Toda petición tiene un límite de tiempo: sin él, un corte de red dejaba el botón girando.
+const request=(url,opts={})=>fetch(url,{...opts,signal:AbortSignal.timeout(15000)});
+const published=()=>request('../data.json?'+Date.now()).then(r=>r.json());
+function loadData(news){
+  return (news?Promise.resolve(news):published()).then(d=>{
+    data=d; compareVersions();
+    document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
+    render();return d;
+  });
+}
+const keyInput=document.getElementById('key'), cfg=document.getElementById('cfg'), del=document.getElementById('del');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const store={get(){try{return localStorage.getItem(KEY)}catch{return null}},
+  set(v){try{localStorage.setItem(KEY,v)}catch{}}, del(){try{localStorage.removeItem(KEY)}catch{}}};
+const keymsg=document.getElementById('keymsg');
+function openForm(open,problem=''){
+  if(!open){dlg.close();return;}
+  form.hidden=false; keymsg.textContent=problem; del.hidden=!store.get();
+  if(dlg.open) dlg.close();
+  show('Clave para actualizar',form); keyInput.focus();
+}
+// Las noticias nuevas se leen del repositorio en cuanto se guardan, sin esperar a que GitHub publique la página.
+// El repositorio se llama como la carpeta de la dirección, así que el botón sigue funcionando si cambia de nombre.
+const REPO=location.pathname.split('/')[1]||'talaia', API=`https://api.github.com/repos/danielmerce-sys/${REPO}/`, LIMIT=240;
+document.getElementById('repo').textContent=REPO;
+const github=(path,tok,opts={},accept='application/vnd.github+json')=>request(API+path,
+  {...opts,cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:accept,'X-GitHub-Api-Version':'2022-11-28'}});
+const lastRun=tok=>github('actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=1',tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
+async function waitForNews(tok,before,previous){
+  const start=Date.now(), secs=()=>Math.round((Date.now()-start)/1000);
+  const clock=setInterval(()=>say(`Recogiendo las noticias… ${secs()} s (suele tardar alrededor de un minuto)`),1000);
+  try{
+    for(let n=1;secs()<LIMIT;n++){
+      await wait(4000);
+      const news=await github('contents/docs/data.json?ref=main&t='+Date.now(),tok,{},'application/vnd.github.raw+json')
+        .then(r=>r.ok?r.json():published()).catch(()=>null);
+      if(news&&(!before||news.generated>before)){await loadData(news);const n=countNew();return n?`${n} ${n===1?'noticia nueva':'noticias nuevas'}.`:'Actualizado: no hay noticias nuevas.';}
+      if(n%3===0){
+        const run=await lastRun(tok);
+        if(run&&run.id!==previous&&run.status==='completed'&&run.conclusion!=='success') return 'La actualización ha fallado en GitHub. Inténtalo otra vez dentro de unos minutos.';
+      }
+    }
+    return 'Está tardando más de lo normal. Vuelve a intentarlo dentro de unos minutos.';
+  }finally{clearInterval(clock);}
+}
+async function update(tok){
+  upd.disabled=true; say('Pidiendo las noticias…');
+  try{
+    const previous=(await lastRun(tok))?.id;
+    const r=await github('actions/workflows/daily.yml/dispatches',tok,{method:'POST',body:JSON.stringify({ref:'main'})});
+    if(r.ok) say(await waitForNews(tok,data&&data.generated,previous));
+    else if([401,403,404].includes(r.status)){
+      if(r.status===401) store.del();
+      say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
+        :`La clave no tiene permiso. Debe incluir el repositorio ${REPO} y el permiso Actions (lectura y escritura).`);
+      openForm(true,msg.textContent);
+    }
+    else say('GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.');
+  }catch{say('No se pudo conectar con GitHub. Revisa tu conexión.');}
+  finally{upd.disabled=false;}
+}
+upd.addEventListener('click',()=>{const tok=store.get(); if(tok) update(tok); else openForm(true);});
+cfg.addEventListener('click',()=>openForm(true));
+form.addEventListener('submit',e=>{e.preventDefault();const v=keyInput.value.trim(); if(!v) return;
+  store.set(v);keyInput.value='';openForm(false);update(v);});
+del.addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada de este navegador.');});
+// Al volver a la página, muestra las noticias nuevas si las hay.
+document.addEventListener('visibilitychange',async()=>{
+  if(document.hidden||dlg.open||upd.disabled) return;
+  try{const d=await published(); if(!data||d.generated>data.generated) await loadData(d);}catch{}
+});
+sync();
+loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
+</script>
+</body>
+</html>
