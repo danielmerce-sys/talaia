@@ -4,7 +4,7 @@
 Solo usa la librería estándar (coste cero). Los criterios de elección son
 explícitos para poder explicar al lector por qué se eligió cada noticia.
 """
-import gzip, json, math, re, sys, time, unicodedata, urllib.error, urllib.request
+import gzip, json, math, re, sys, time, unicodedata, urllib.error, urllib.request, zlib
 import xml.etree.ElementTree as ET
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -113,8 +113,101 @@ def find_image(item):
                 break
     for _, url in sorted(found, key=lambda f: -f[0]):
         if re.match(r"https?://", url):
-            return re.sub(r"^http:", "https:", url)
+            # Algunos medios escapan dos veces los «&» de la dirección y sin corregirlo el tamaño pedido no llega.
+            return re.sub(r"^http:", "https:", url.replace("&amp;", "&"))
     return None
+
+
+# Fotos: muchos RSS solo traen una miniatura. Se mide cada una y, si es pequeña, se busca otra mayor.
+SHARP = 1000  # anchura suficiente para un móvil o una columna de escritorio
+BIGGER = [
+    (re.compile(r"(europapress\.es/.*fotonoticia_\d+)_\d+\."), r"\1_1200."),
+    (re.compile(r"(ichef\.bbci\.co\.uk/(?:ace|news)/(?:ws/|standard/)?)\d+/"), r"\g<1>1024/"),
+    (re.compile(r"-\d{2,4}x\d{2,4}(\.(?:jpe?g|png|webp))$", re.I), r"\1"),  # copias reducidas de WordPress
+]
+# Infobae ofrece el original, de hasta 8.000 píxeles: demasiado para un móvil.
+HUGE = re.compile(r"(infobae\.com/resizer/[^#]*[?&])width=\d{4,}&height=\d+")
+
+
+def download(url, size, timeout=8):
+    req = urllib.request.Request(url, headers={"User-Agent": "DailyNewsPanel/1.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw = r.read(size)
+    if raw[:2] == b"\x1f\x8b":
+        raw = zlib.decompressobj(31).decompress(raw)  # admite una descarga cortada
+    return raw
+
+
+def image_width(raw):
+    """Anchura de una foto a partir de sus primeros bytes; 0 si no se reconoce."""
+    if raw[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(raw[16:20], "big")
+    if raw[:3] == b"GIF":
+        return int.from_bytes(raw[6:8], "little")
+    if raw[:4] == b"RIFF" and raw[8:12] == b"WEBP":
+        if raw[12:16] == b"VP8X":
+            return int.from_bytes(raw[24:27], "little") + 1
+        if raw[12:16] == b"VP8L":
+            return (int.from_bytes(raw[21:23], "little") & 0x3FFF) + 1
+        return int.from_bytes(raw[26:28], "little") & 0x3FFF
+    if raw[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(raw) and raw[i] == 0xFF:
+            if raw[i + 1] in (0xC0, 0xC1, 0xC2, 0xC3):
+                return int.from_bytes(raw[i + 7:i + 9], "big")
+            i += 2 + int.from_bytes(raw[i + 2:i + 4], "big")
+    return 0
+
+
+def measure(url):
+    try:
+        return image_width(download(url, 200_000))
+    except Exception:
+        return 0
+
+
+def page_image(link):
+    """Foto que el artículo ofrece para compartirlo (og:image), que suele ser la grande."""
+    try:
+        page = download(link, 400_000).decode("utf-8", "replace")
+    except Exception:
+        return None
+    for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
+        if re.search(r"[\"']og:image(:url)?[\"']", tag):
+            m = re.search(r"\bcontent=[\"']([^\"']+)", tag)
+            if m and m[1].startswith("http"):
+                return re.sub(r"^http:", "https:", unescape(m[1]))
+    return None
+
+
+def photo_options(story):
+    """Direcciones donde buscar una foto mejor, por orden: el mismo medio y, después, los demás del grupo."""
+    url, source = story["image"], story["image_source"]
+    for pattern, big in BIGGER:
+        if pattern.search(url):
+            yield pattern.sub(big, url), source
+    link = next((o["link"] for o in [story] + story["others"] if o["source"] == source), None)
+    if link and "news.google." not in link:
+        yield page_image(link), source
+    for photo in story["photos"]:
+        if photo[0] != url:
+            yield photo
+
+
+def sharpen(story):
+    """Cambia la foto de la noticia por otra más grande si la del RSS es pequeña, y apunta su anchura."""
+    if not story.get("image"):
+        return
+    story["image"] = HUGE.sub(r"\1width=1600", story["image"])
+    best = (measure(story["image"]), story["image"], story["image_source"])
+    if best[0] < SHARP:
+        for url, source in photo_options(story):
+            width = measure(url) if url else 0
+            if width > best[0]:
+                best = (width, url, source)
+            if width >= SHARP:
+                break
+    story["image_width"], story["image"], story["image_source"] = best
 
 
 def parse_feed(xml_bytes, source):
@@ -266,6 +359,7 @@ def build_section(items, now, limit=None):
                         "link": best["link"], "why": explain(best, best["_why"], others),
                         "covered_by": len(g), "date": best["date"].isoformat() if best["date"] else None,
                         "image": photo and photo["image"], "image_source": photo and photo["source"],
+                        "photos": [(i["image"], i["source"]) for i in g if i.get("image")],
                         "others": [{"source": o["source"], "title": o["title"], "link": o["link"]} for o in others]})
         if best.get("zone"):  # en caso de empate, la zona más concreta
             votes = Counter(i["zone"] for i in g)
@@ -307,6 +401,7 @@ def absorb(story, twin):
     story["others"] = story["others"] + new
     story["covered_by"] += len(new)
     story["rank"] += 3 * len(new)
+    story["photos"] = story.get("photos", []) + twin.get("photos", [])
     if not story.get("image"):
         story["image"], story["image_source"] = twin.get("image"), twin.get("image_source")
 
@@ -428,8 +523,11 @@ def main():
     stories.update(by_zone(stories.pop("local")))
     front, rest = take_front(one_per_story(stories))
     out["sections"] = {"front": front, **{name: s[:PER_SECTION] for name, s in rest.items()}}
-    for s in (s for section in out["sections"].values() for s in section):
-        del s["rank"]
+    shown = [s for section in out["sections"].values() for s in section]
+    with ThreadPoolExecutor(24) as pool:
+        list(pool.map(sharpen, shown))
+    for s in shown:
+        del s["rank"], s["photos"]
         s.pop("zone", None)
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "data.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
