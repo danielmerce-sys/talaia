@@ -39,7 +39,7 @@ section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-le
 .ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .top{display:flex;align-items:center;gap:10px}.top>:first-child{flex:1;min-width:0}
 .round{width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--acc);display:grid;place-items:center;flex:none}
-.round:disabled .ic{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}#info{flex:none;width:48px;padding:0}
+.round:disabled .ic{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
 #keyform{display:flex;gap:8px;flex-wrap:wrap}#keyform[hidden]{display:none}@media(prefers-reduced-motion:reduce){.round .ic{animation:none!important}}#keyform p{margin:0;flex-basis:100%;font-size:.9rem;color:var(--mut)}
 .lnk{border:0;background:none;padding:6px 0;color:var(--acc);text-decoration:underline}.lnk:disabled{opacity:.55;cursor:default}#msg{font-size:.92rem}#msg:not(:empty){margin-top:4px}
 #keymsg{font-weight:650;color:var(--fg)!important}#keymsg:empty{display:none}#keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
@@ -58,20 +58,25 @@ article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
 #toast{position:fixed;inset:auto 0 calc(12px + env(safe-area-inset-bottom));margin:auto;z-index:6;width:min(calc(100vw - 16px),460px);height:56px;display:flex;align-items:center;justify-content:space-between;background:#17171b;color:#fff;border-radius:28px;padding:0 6px 0 20px;visibility:hidden;opacity:0;transition:opacity .15s}
 #toast.on{visibility:visible;opacity:1}
 #toast button{border:0;background:#fff;color:#000;font-weight:650;border-radius:22px;height:44px;padding:0 20px}
-.sheet li .lnk{font-size:.86rem}.acts{display:flex;flex-wrap:wrap;gap:0 18px}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.sheet .saved li{padding:14px 0}
+.saved a{display:block;margin-top:3px;color:var(--fg);font-weight:600;line-height:1.35;text-decoration:none}
+.pill{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 11px;white-space:nowrap;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--fg);font-size:.86rem}
+.pill svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}.pill.on svg{fill:#e0a100;stroke:#e0a100}
+.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}
 @media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
-.sheet{padding:20px 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0 0 12px}
+.sheet{padding:0 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0}
 .sheet ul{list-style:none;margin:0;padding:0}.sheet li{padding:10px 0;border-top:1px solid var(--line)}.sheet li b{display:block;font-size:.85rem;color:var(--mut)}
 .media .note+p{margin-top:5px}.media h4{font:700 1.05rem/1.3 var(--head);margin:18px 0 4px}.media h4 small{font:400 .85rem system-ui,sans-serif;color:var(--mut)}.media p{margin:0;line-height:1.6}.media .off{color:var(--mut)}.media .note{font-size:.92rem;color:var(--mut)}
+.sheet .head{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:12px;margin:0 -24px 6px;padding:12px 12px 8px 24px;background:var(--card)}.head h3{flex:1;margin:0}.x{flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--bg);display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
 .sheet .close{margin-top:16px;border:1px solid var(--line);background:none;border-radius:6px;padding:8px 16px}
 
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .err{color:var(--mut);font-size:.85rem;padding-bottom:12px}.key{display:inline-flex;align-items:center;gap:8px;margin:0 22px 20px 0;font-size:.9rem;color:var(--mut)}.key .ic{width:18px;height:18px}
 header.wrap{padding-top:14px!important}.top{gap:2px}.top h1{margin:0;line-height:1}.round{border:0;background:none;color:var(--fg);width:44px;height:44px}.round:last-child{margin-right:-10px}
 .sub{font-size:.88rem;margin-top:2px}#total:not(:empty)::before{content:'· '}header .find{max-width:none;margin-top:12px;min-height:48px;border-radius:16px;border:0;background:var(--card)}[hidden]{display:none!important}
-section{padding-top:30px}section>h2{border:0;padding:0;margin:0 0 14px}section>h2 small,.count{font-family:inherit;letter-spacing:0;font-weight:500}
+section{padding-top:30px}section>h2{border:0;padding:0;margin:0 0 14px;position:relative}section:has(.all:not([hidden]))>h2{padding-right:92px}h2 .all{position:absolute;right:0;top:-2px;background:var(--card);border:0;font-weight:600;letter-spacing:0}.more.quiet{background:none;color:var(--mut);margin-top:6px}section>h2 small,.count{font-family:inherit;letter-spacing:0;font-weight:500}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(6,minmax(0,1fr))}#main{padding-bottom:28px}
 article{display:flex;flex-direction:column;min-width:0;position:relative;grid-column:span 2;overflow:hidden}
 .pic{overflow:hidden;position:relative;flex:none;background:var(--ph)}.pic img,.glow img{width:100%;height:100%;object-fit:cover;display:block}
@@ -89,7 +94,7 @@ nav .wrap,nav #menu.wrap{padding:0;gap:0;justify-content:center}nav a,#menu a{pa
 .sum{position:relative;z-index:2;cursor:pointer}.sum.all{-webkit-line-clamp:none!important}
 body{padding-bottom:calc(120px + env(safe-area-inset-bottom))}dialog{border-radius:26px}
 @media(max-width:900px){article{grid-column:span 3}.n0{grid-column:1/-1}}
-@media(max-width:600px){.wrap{padding:0 16px}article{grid-column:1/-1}.sheet{padding:20px}section>h2 small{display:block;margin:4px 0 0;line-height:1.4}#menu a{padding:12px 2.3vw;font-size:min(.88rem,3.6vw)}#zones a{padding:8px 10px;font-size:min(.86rem,3.6vw)}}
+@media(max-width:600px){.wrap{padding:0 16px}article{grid-column:1/-1}.sheet{padding:0 20px 20px}.sheet .head{margin-inline:-20px;padding-left:20px}section>h2 small{display:block;margin:4px 0 0;line-height:1.4}#menu a{padding:12px 2.3vw;font-size:min(.88rem,3.6vw)}#zones a{padding:8px 10px;font-size:min(.86rem,3.6vw)}}
 @font-face{font-family:Geist;src:url(geist.woff2);font-weight:100 900;font-display:swap}
 :root{--bg:#fff;--card:#f0f0f2;--fg:#0b0b0d;--mut:#62626a;--line:#e3e3e7;--acc:#3a3af0;--ph:#26262b;--head:Geist,system-ui,sans-serif}
 @media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1b1b1f;--fg:#fafafa;--mut:#a2a2aa;--line:#2c2c31;--acc:#a9a9ff}}
@@ -143,7 +148,7 @@ nav{background:#17171bd9;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur
 </div><div class="wrap" id="menu">
   <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#barcelona">Locales</a>
 </div></nav>
-<dialog id="dlg" aria-labelledby="dt"><div class="sheet"><h3 id="dt" tabindex="-1" autofocus></h3><div id="db"></div><button class="close">Cerrar</button></div></dialog>
+<dialog id="dlg" aria-labelledby="dt"><div class="sheet"><div class="head"><h3 id="dt" tabindex="-1" autofocus></h3><button class="x" aria-label="Cerrar" title="Cerrar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="db"></div><button class="close">Cerrar</button></div></dialog>
 <script>
 const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
 const TITLES = [['front', 'Portada'], ['international', 'Internacionales'], ['national', 'Nacionales'], ['barcelona', 'Barcelona'], ['maresme', 'Maresme'],
@@ -165,7 +170,7 @@ function ago(d) {
   return m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : m < 2880 ? 'ayer' : `hace ${Math.floor(m / 1440)} días`;
 }
 function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); }
-dlg.addEventListener('click', e => { if (e.target === dlg || e.target.className === 'close') dlg.close(); });
+dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.close,.x')) dlg.close(); });
 // Noticias leídas: se guardan en este navegador y se reconocen por los enlaces de todos los medios del grupo.
 const READ = 'leidas', DAYS = 30;
 let read = [];
@@ -264,12 +269,12 @@ addEventListener('hashchange', () => { if (location.hash.startsWith('#sync=')) l
 saveRead();
 let toastTimer, toastAt = 0;
 const hideToast = () => { clearTimeout(toastTimer); $('toast').classList.remove('on'); };
-function note(message, undo) {
+function note(message, undo, time = undo ? 5000 : 2500) {
   const t = $('toast'), button = t.querySelector('button');
   t.firstElementChild.textContent = message; button.hidden = !undo;
   button.onclick = () => { hideToast(); undo(); };
   toastAt = scrollY; t.classList.add('on');
-  clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, undo ? 5000 : 2500);
+  clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, time);
 }
 // El menú vuelve enseguida si se toca el aviso o se sigue leyendo.
 $('toast').firstElementChild.addEventListener('click', hideToast);
@@ -280,10 +285,24 @@ function unread(entry) {
   read = read.filter(r => !out.includes(r));
   out.forEach(r => queue(r.id, null)); saveRead(); refresh(true);
 }
+const readEntry = s => ({id: newId(), title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()});
+// Marca un apartado entero, también lo que está detrás de «Ver más». Se deshace de una vez.
+function markAll(sec) {
+  const entries = (data.sections[sec.id] || []).filter(s => !isRead(s)).map(readEntry), n = entries.length;
+  if (!n) return;
+  const ids = new Set(entries.map(e => e.id));
+  read.unshift(...entries); entries.forEach(e => queue(e.id, e)); saveRead();
+  const y = scrollY;
+  fill(sec); scrollTo({top: y, behavior: 'instant'});
+  if (sec.getBoundingClientRect().top < 0) sec.scrollIntoView({behavior: 'instant'});
+  note(n === 1 ? '1 noticia leída' : `${n} noticias leídas`, () => {
+    read = read.filter(r => !ids.has(r.id)); ids.forEach(id => queue(id, null)); saveRead(); refresh(true);
+  }, 10000);
+}
 function markRead(s, art, side = 1) {
   if (art.dataset.gone) return;
   art.dataset.gone = 1;
-  const entry = {id: newId(), title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()};
+  const entry = readEntry(s);
   read.unshift(entry); queue(entry.id, entry); saveRead();
   art.classList.remove('drag'); art.classList.add('gone');
   art.style.transform = `translateX(${side * 110}%)`;
@@ -326,18 +345,23 @@ $('readbtn').addEventListener('click', () => openRead());
 const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
 function openRead(text) {
   openList('Noticias leídas', 'leída', read, text, 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.', (r, li) => {
-    const undo = el('button', {class: 'lnk', textContent: 'Volver a pendientes'});
+    const undo = el('button', {class: 'pill', textContent: 'A pendientes'});
     undo.addEventListener('click', () => { li.remove(); unread(r); });
-    return [undo, favText(r)];
+    return [undo, favButton(r, 'Guardada')];
   });
 }
 $('favbtn').addEventListener('click', () => openFavs());
 function openFavs(text) {
-  openList('Noticias guardadas', 'guardada', favs, text, 'Todavía no hay ninguna. Toca la estrella de una noticia para guardarla.', f => [favText(f)]);
+  openList('Noticias guardadas', 'guardada', favs, text, 'Todavía no hay ninguna. Toca la estrella de una noticia para guardarla.', f => [favButton(f)]);
 }
-// Botón de texto de las listas; al quitar una guardada se queda en la lista abierta por si fue un error.
-function favText(entry) {
-  const b = el('button', {class: 'lnk'}), label = () => { b.textContent = isFav(entry.links) ? 'Quitar de guardadas' : 'Guardar'; };
+// Botón de guardar de las listas; al quitar una guardada se queda en la lista abierta por si fue un error.
+function favButton(entry, onText = 'Quitar') {
+  const b = el('button', {class: 'pill', innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg><span></span>'});
+  const label = () => {
+    const on = isFav(entry.links);
+    b.classList.toggle('on', on); b.lastChild.textContent = on ? onText : 'Guardar';
+    b.setAttribute('aria-label', on ? 'Quitar de guardadas' : 'Guardar noticia');
+  };
   b.addEventListener('click', () => { toggleFav(entry); label(); });
   label();
   return b;
@@ -358,7 +382,7 @@ $('info').addEventListener('click', () => {
     block('catalonia', 'Medios de toda Cataluña', 'Solo se toman sus noticias de Barcelona y el Maresme, y cada una va a la zona que nombra.')));
 });
 function openList(title, verb, entries, text = '', empty, actions) {
-  const list = el('ul', {}, entries.map(r => {
+  const list = el('ul', {class: 'saved'}, entries.map(r => {
     const li = el('li', {}, el('b', {textContent: `${r.source} · ${verb} el ${day(r.at % FOREVER)}`}), link(r.link, r.title));
     li.append(el('div', {class: 'acts'}, actions(r, li))); li.words = plain(r.title + ' ' + r.source);
     return li;
@@ -462,7 +486,10 @@ function card(s, i) {
 }
 const open = new Set(); // apartados con «Ver más» pulsado
 function section([id, title, note]) {
-  const sec = el('section', {id}, el('h2', {}, title, el('span', {class: 'count'}), note ? el('small', {textContent: note}) : null),
+  const all = el('button', {class: 'pill all', innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg>Todas', title: 'Marcar todas como leídas'});
+  all.setAttribute('aria-label', `${title}: marcar todas como leídas`);
+  all.addEventListener('click', () => markAll(all.closest('section')));
+  const sec = el('section', {id}, el('h2', {}, title, el('span', {class: 'count'}), note ? el('small', {textContent: note}) : null, all),
     id === 'front' && !read.length ? el('p', {class: 'hint', textContent: 'Desliza una noticia a un lado para marcarla como leída.'}) : null,
     el('div', {class: 'grid'}));
   fill(sec);
@@ -478,6 +505,7 @@ function fill(sec) {
   [...grid.children].forEach(c => { if (!cards.includes(c)) c.remove(); });
   cards.forEach((c, i) => { if (grid.children[i] !== c) grid.insertBefore(c, grid.children[i] || null); });
   sec.querySelectorAll('.more,.empty').forEach(x => x.remove());
+  sec.querySelector('.all').hidden = !pending.length;
   if (read.length) sec.querySelector('.hint')?.remove();
   if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : 'Hoy no hay noticias en este apartado.'}));
   sec.querySelector('.count').textContent = pending.length || '';
@@ -488,6 +516,11 @@ function fill(sec) {
     const more = el('button', {class: 'more', textContent: `Ver ${left} más`});
     more.addEventListener('click', () => { open.add(id); fill(sec); grid.children[FIRST]?.querySelector('a').focus({preventScroll: true}); });
     sec.append(more);
+  }
+  if (pending.length > 1) {
+    const all = el('button', {class: 'more quiet', textContent: `Marcar las ${pending.length} como leídas`});
+    all.addEventListener('click', () => markAll(sec));
+    sec.append(all);
   }
 }
 const unreadStories = () => Object.values(data.sections).flat().filter(s => !isRead(s));
