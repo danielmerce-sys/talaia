@@ -169,7 +169,7 @@ function ago(d) {
   const m = Math.max(1, Math.round((Date.now() - new Date(d)) / 6e4));
   return m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : m < 2880 ? 'ayer' : `hace ${Math.floor(m / 1440)} días`;
 }
-function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); }
+function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); dlg.scrollTop = 0; }
 dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.close,.x')) dlg.close(); });
 // Noticias leídas: se guardan en este navegador y se reconocen por los enlaces de todos los medios del grupo.
 const READ = 'leidas', DAYS = 30;
