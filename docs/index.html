@@ -76,7 +76,7 @@ dialog::backdrop{background:#0008}
 .err{color:var(--mut);font-size:.85rem;padding-bottom:12px}.key{display:inline-flex;align-items:center;gap:8px;margin:0 22px 20px 0;font-size:.9rem;color:var(--mut)}.key .ic{width:18px;height:18px}
 header.wrap{padding-top:14px!important}.top{gap:2px}.top h1{margin:0;line-height:1}.round{border:0;background:none;color:var(--fg);width:44px;height:44px}.round:last-child{margin-right:-10px}
 .sub{font-size:.88rem;margin-top:2px}#total:not(:empty)::before{content:'· '}header .find{max-width:none;margin-top:12px;min-height:48px;border-radius:16px;border:0;background:var(--card)}[hidden]{display:none!important}
-section{padding-top:30px}section>h2{border:0;padding:0;margin:0 0 14px;position:relative}section:has(.all:not([hidden]))>h2{padding-right:92px}h2 .all{position:absolute;right:0;top:-2px;background:var(--card);border:0;font-weight:600;letter-spacing:0}.more.quiet{background:none;color:var(--mut);margin-top:6px}section>h2 small,.count{font-family:inherit;letter-spacing:0;font-weight:500}
+section{padding-top:30px}section>h2{border:0;padding:0;margin:0 0 14px;position:relative}section:has(.all:not([hidden]))>h2{padding-right:92px}h2 .all{position:absolute;right:0;top:-2px;background:var(--card);border:0;font-weight:600;letter-spacing:0}section>h2 small,.count{font-family:inherit;letter-spacing:0;font-weight:500}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(6,minmax(0,1fr))}#main{padding-bottom:28px}
 article{display:flex;flex-direction:column;min-width:0;position:relative;grid-column:span 2;overflow:hidden}
 .pic{overflow:hidden;position:relative;flex:none;background:var(--ph)}.pic img,.glow img{width:100%;height:100%;object-fit:cover;display:block}
@@ -91,6 +91,7 @@ h3{margin:8px 0;text-wrap:balance;overflow-wrap:break-word}h3 a{color:inherit;te
 nav{border:0;inset:auto 0 calc(12px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100vw - 16px);margin:auto;border-radius:28px;padding:5px;box-shadow:0 10px 34px #0005}
 nav .wrap,nav #menu.wrap{padding:0;gap:0;justify-content:center}nav a,#menu a{padding:12px 15px;margin:0;border:0;border-radius:23px;font-weight:550}#zones,#zones.wrap{border:0;padding:0 0 4px}#zones a{border:0;border-radius:20px;padding:8px 13px}
 .more{border:0;border-radius:99px;font-weight:650;padding:14px 26px;background:var(--card);color:var(--fg)}
+.more.finish{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;max-width:420px;min-height:54px;margin-top:12px;background:var(--fg);color:var(--bg);-webkit-tap-highlight-color:transparent}
 .sum{position:relative;z-index:2;cursor:pointer}.sum.all{-webkit-line-clamp:none!important}
 body{padding-bottom:calc(120px + env(safe-area-inset-bottom))}dialog{border-radius:26px}
 @media(max-width:900px){article{grid-column:span 3}.n0{grid-column:1/-1}}
@@ -517,8 +518,9 @@ function fill(sec) {
     more.addEventListener('click', () => { open.add(id); fill(sec); grid.children[FIRST]?.querySelector('a').focus({preventScroll: true}); });
     sec.append(more);
   }
-  if (pending.length > 1) {
-    const all = el('button', {class: 'more quiet', textContent: `Marcar las ${pending.length} como leídas`});
+  if (pending.length) {
+    const all = el('button', {class: 'more finish', innerHTML: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg>'});
+    all.append(pending.length === 1 ? 'Marcar como leída' : `Marcar las ${pending.length} como leídas`);
     all.addEventListener('click', () => markAll(sec));
     sec.append(all);
   }
