@@ -2,16 +2,34 @@
 "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html": {
 "free": true
 },
+"https://cincodias.elpais.com/companias/2027-01-01/el-gobierno-cierra-tras-20-anos-el-fondo-para-tecnologicas-que-ayudo-a-financiar-cabify.html": {
+"free": true
+},
+"https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html": {
+"free": true
+},
 "https://efe.com/agencia-efe-comunidad-cantabria/2027-01-01/laura-velasco-la-meta-es-seguir-creciendo-la-sensacion-es-que-los-cantabros-quieren-mas-vox/": {
 "free": true,
 "summary": "",
 "image": "https://efe.com/wp-content/uploads/2026/12/GRAF4850-CANT-PARTIDOS-VOX-1024x669.webp",
 "foreign": false
 },
+"https://efe.com/andalucia/2027-01-01/dos-fallecidos-y-3-heridos-en-tres-incendios-ocurridos-en-las-ultimas-horas-en-andalucia/": {
+"free": true,
+"summary": "Dos personas han fallecido y otras tres han resultado heridas, dos de ellas graves, en tres incendios ocurridos en Andalucía.",
+"image": "https://efe.com/wp-content/uploads/2027/01/GRAF2464-ESPANA-SUCESOS-EXPLOSION.webp",
+"foreign": false
+},
 "https://efe.com/andalucia/2027-01-01/el-112-gestiona-2-419-emergencias-durante-la-nochevieja-en-andalucia/": {
 "free": true,
 "summary": "El servicio 112 de la Agencia de Emergencias de Andalucía (EMA) ha coordinado 2.419 emergencias durante Nochevieja.",
 "image": "https://efe.com/wp-content/uploads/2027/01/GRAF7346-ESPANA-SUCESOS-SEVILLA.webp",
+"foreign": false
+},
+"https://efe.com/andalucia/2027-01-01/el-primer-bebe-de-2027-en-andalucia-es-almeriense-y-se-llama-aaron/": {
+"free": true,
+"summary": "El primer bebé nacido en 2027 en los hospitales públicos de Andalucía ha sido un niño, Aaron, y es almeriense.",
+"image": "https://efe.com/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-10.51.02.webp",
 "foreign": false
 },
 "https://efe.com/andalucia/2027-01-01/moreno-apela-a-la-concordia-y-promete-exigir-lo-justo-para-andalucia-al-nuevo-gobierno/": {
@@ -24,6 +42,24 @@
 "free": true,
 "summary": "",
 "image": "https://efe.com/wp-content/uploads/2027/01/rss-efee11e41a9a2919bdc62aa7f0c77688e8c04b9c911w.webp",
+"foreign": false
+},
+"https://efe.com/cataluna/2027-01-01/flick-eric-garcia-espanyol/": {
+"free": true,
+"summary": "El entrenador del Barcelona, Hansi Flick, ha confirmado que el defensa Eric Garcia estará disponible para medirse al Espanyol.",
+"image": "https://efe.com/wp-content/uploads/2027/01/GRAF2859-ESPANA-FUTBOL-BARCELONA.webp",
+"foreign": false
+},
+"https://efe.com/ciencia-y-tecnologia/2027-01-01/china-ley-inteligencia-artificial-control-humano/": {
+"free": true,
+"summary": "China planteó obligar a los desarrolladores de inteligencia artificial (IA) a prevenir que sus sistemas escapen al control humano o manipulen a las personas.",
+"image": "https://efe.com/wp-content/uploads/2027/01/Asamblea.webp",
+"foreign": false
+},
+"https://efe.com/comunidad-valenciana/2027-01-01/rosa-peris-pspv-afirma-que-a-perez-llorca-se-le-ha-acabado-el-chollo-del-victimismo/": {
+"free": true,
+"summary": "La nueva síndica del PSPV-PSOE en Les Corts Valencianes, Rosa Peris, ha afirmado que al president de la Generalitat, Juanfran Pérez Llorca, \"se le ha acabado el chollo del victimismo\" tras una \"única política\" basada en exigir al Gobierno de España \"incluso cosas que eran competencia suya\" y \"se va a tener que poner a gestionar\".",
+"image": "https://efe.com/wp-content/uploads/2027/01/rss-efed0fbed69d88af8b255f2623c322e804e705efa75w.webp",
 "foreign": false
 },
 "https://efe.com/cultura/2027-01-01/concierto-ano-nuevo-viena-recibe-2027/": {
@@ -56,22 +92,10 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/cris.webp",
 "foreign": false
 },
-"https://efe.com/economia/2026-12-31/petroleo-texas-posibles-ataques-eeuu-iran/": {
-"free": true,
-"summary": "El petróleo intermedio de Texas (WTI, por sus siglas en inglés) subió este jueves un 5,9%, hasta 80,87 dólares el barril, ante la noticia de que el presidente de EE.UU., Donald Trump, sopesa nuevos ataques contra Irán.",
-"image": "https://efe.com/wp-content/uploads/2026/12/petrobras_ganancias.webp",
-"foreign": false
-},
 "https://efe.com/economia/2027-01-01/aceite-de-oliva-espana-china/": {
 "free": true,
 "summary": "China comenzó este viernes a aplicar una rebaja del 10 % al 5 % de los aranceles a la importación de aceite de oliva,",
 "image": "https://efe.com/wp-content/uploads/2027/01/ACEITE.webp",
-"foreign": false
-},
-"https://efe.com/economia/2027-01-01/canada-amenaza-represalias-arancel-estados-unidos-automoviles/": {
-"free": true,
-"summary": "El primer ministro de Canadá, Mark Carney, amenazó con represalias por el arancel de Estados Unidos a sus automóviles.",
-"image": "https://efe.com/wp-content/uploads/2027/01/Mark_Carney_Canada.webp",
 "foreign": false
 },
 "https://efe.com/economia/2027-01-01/china-eeuu-represalias-restriccion-vehiculos/": {
@@ -110,6 +134,12 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/IBEWROA.webp",
 "foreign": false
 },
+"https://efe.com/economia/2027-01-01/justicia-china-declara-quiebra-evergrande/": {
+"free": true,
+"summary": "La Justicia china declaró en quiebra a Evergrande Real Estate, principal filial del endeudado gigante inmobiliario Evergrande.",
+"image": "https://efe.com/wp-content/uploads/2027/01/evergrrande.webp",
+"foreign": false
+},
 "https://efe.com/economia/2027-01-01/la-ue-se-despide-gas-ruso-por-barco/": {
 "free": true,
 "summary": "La Unión Europea (UE) hará efectivo este viernes el veto total a las importaciones de gas natural licuado (GNL) ruso.",
@@ -128,22 +158,28 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/presupuestos.webp",
 "foreign": false
 },
+"https://efe.com/economia/2027-01-01/vigencia-acuerdo-mercosur-singapur-argentina/": {
+"free": true,
+"summary": "El acuerdo de libre comercio firmado en 2023 por el Mercosur y Singapur entró en vigencia este viernes para Argentina, luego de que el Parlamento de este país ratificara el pacto a finales de agosto pasado.",
+"image": "https://efe.com/wp-content/uploads/2027/01/cancilleres_mercosur.webp",
+"foreign": false
+},
 "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/": {
 "free": true,
 "summary": "Wall Street acumuló ganancias de un 3 % en un año marcado por las repercusiones económicas de la guerra con Irán y la IA.",
 "image": "https://efe.com/wp-content/uploads/2026/12/Bolsa_Nueva_York.webp",
 "foreign": false
 },
-"https://efe.com/espana/2026-12-31/ayuso-2027-cambio-espana-venezuela-cuba/": {
-"free": true,
-"summary": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, ha llamado a encarar 2027 \"sin miedo\" en su mensaje de fin de año.",
-"image": "https://efe.com/wp-content/uploads/2026/12/GRAF2050-EEUU-CUBA.webp",
-"foreign": false
-},
 "https://efe.com/espana/2027-01-01/aemet-avisos-viento-nieve-lluvia-11-comunidades/": {
 "free": true,
 "summary": "La Agencia Estatal de Meteorología (Aemet) activa este viernes alertas naranjas en Asturias, Cantabria, Galicia y País Vasco.",
 "image": "https://efe.com/wp-content/uploads/2027/01/avisos.webp",
+"foreign": false
+},
+"https://efe.com/espana/2027-01-01/agresion-sexual-menor-mallorca-detenidos/": {
+"free": true,
+"summary": "La Guardia Civil ha detenido en Mallorca a cinco jóvenes, cuatro de ellos menores, como presuntos autores de una agresión sexual a una menor.",
+"image": "https://efe.com/wp-content/uploads/2027/01/agresion.webp",
 "foreign": false
 },
 "https://efe.com/espana/2027-01-01/el-2027-judicial-espana/": {
@@ -200,22 +236,16 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/CORUNA.webp",
 "foreign": false
 },
-"https://efe.com/extremadura/2026-12-31/guardiola-valor-educacion-blindar-publico/": {
+"https://efe.com/espana/2027-01-01/vera-primer-bebe-ano-comunidad-de-madrid/": {
 "free": true,
-"summary": "La presidenta extremeña, María Guardiola, ha defendido en su mensaje de fin de año el valor de la educación y blindar lo público",
-"image": "https://i0.wp.com/efe.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.49.01.webp?fit=1600%2C1067&ssl=1",
+"summary": "Vera, una niña con 2,980 kilogramos, ha sido el primer bebé de este 2027 en los hospitales públicos de la Comunidad de Madrid.",
+"image": "https://efe.com/wp-content/uploads/2027/01/bebe.webp",
 "foreign": false
 },
 "https://efe.com/la-rioja/2027-01-01/la-cocina-economica-encara-el-inicio-de-ano-con-preocupacion-por-el-aumento-de-atenciones/": {
 "free": true,
 "summary": "La-Cocina-Económica-asiste-con-preocupación-a-un-aumento-de-las-necesidades-básicas-en-familias-y-jóvenes-trabajadores",
 "image": "https://efe.com/wp-content/uploads/2027/01/GRAF9054-ESPANA-COCINA-ECONOMICA.webp",
-"foreign": false
-},
-"https://efe.com/mundo/2026-12-31/trump-evacuacion-estadounidenses-cuba/": {
-"free": true,
-"summary": "El presidente de Estados Unidos, Donald Trump, aseguró este jueves que EE.UU. está trabajando para sacar a los ciudadanos estadounidenses que permanecen varados en Cuba.",
-"image": "https://efe.com/wp-content/uploads/2026/12/trump_francia.webp",
 "foreign": false
 },
 "https://efe.com/mundo/2027-01-01/2027-mayoria-democrata-eeuu-comicios-clave-cuba/": {
@@ -234,6 +264,18 @@
 "free": true,
 "summary": "Efectivos de rescate y equipos médicos del Ejército de la India lograron llegar este viernes a la remota aldea de Gund Gul Sheikh.",
 "image": "https://efe.com/wp-content/uploads/2027/01/alud.webp",
+"foreign": false
+},
+"https://efe.com/mundo/2027-01-01/alud-muertos-cachemira-india-rescate/": {
+"free": true,
+"summary": "Una nueva avalancha ha golpeado otra aldea de la Cachemira administrada por la India, con un saldo de 13 cadáveres recuperados.",
+"image": "https://efe.com/wp-content/uploads/2027/01/EPA923-INDIA-KASHMIR-AVALANCHE.webp",
+"foreign": false
+},
+"https://efe.com/mundo/2027-01-01/cronologia-venezuela-tras-captura-nicolas-maduro/": {
+"free": true,
+"summary": "Venezuela cumple este domingo 3 de enero un año de cambios profundos tras la captura por parte de Estados Unidos del ahora presidente depuesto Nicolás Maduro y su esposa, Cilia Flores.",
+"image": "https://efe.com/wp-content/uploads/2027/01/captura_maduro.webp",
 "foreign": false
 },
 "https://efe.com/mundo/2027-01-01/cuba-miguel-diaz-canel-68-aniversario-revolucion/": {
@@ -278,22 +320,34 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/atentado_col.webp",
 "foreign": false
 },
+"https://efe.com/mundo/2027-01-01/numero-fallecidos-el-nino-ecuador/": {
+"free": true,
+"summary": "La cifra de fallecidos por las lluvias asociadas al fenómeno de El Niño en Ecuador ascendió a 114 desde que se decretó la alerta roja.",
+"image": "https://efe.com/wp-content/uploads/2027/01/rrssAME9720-ECUADOR-EL-NINO.webp",
+"foreign": false
+},
 "https://efe.com/mundo/2027-01-01/raul-castro-cuba-reaccion-ataque-la-habana/": {
 "free": true,
 "summary": "El expresidente cubano Raúl Castro se pronunció por primera vez tras el ataque estadounidense en La Habana: \"Saldremos adelante y venceremos\".",
 "image": "https://efe.com/wp-content/uploads/2027/01/Raul_Castro_Cuba.webp",
 "foreign": false
 },
-"https://efe.com/mundo/2027-01-01/rodriguez-mensaje-economico-maduro/": {
+"https://efe.com/mundo/2027-01-01/rusia-ucrania-tregua-ataques/": {
 "free": true,
-"summary": "La presidenta encargada de Venezuela, Delcy Rodríguez, centró su primer mensaje de fin de año en los logros económicos de estos meses.",
-"image": "https://efe.com/wp-content/uploads/2027/01/delcy-1.webp",
+"summary": "Ucrania atacó con drones y artillería la región fronteriza de Kursk pese a la tregua pactada entre Kiev y Moscú por Año Nuevo.",
+"image": "https://efe.com/wp-content/uploads/2027/01/tregua.webp",
 "foreign": false
 },
 "https://efe.com/mundo/2027-01-01/trump-memorando-prevenir-conspiraciones-cuba/": {
 "free": true,
 "summary": "Donald Trump firmó este un memorando para \"prevenir que organizaciones extremistas \" conspiren ilegalmente con el \"régimen en Cuba\".",
 "image": "https://efe.com/wp-content/uploads/2026/12/trump_iran-3.webp",
+"foreign": false
+},
+"https://efe.com/navarra/2027-01-01/irai-primer-nacimiento-de-2027-en-la-sanidad-publica-navarra/": {
+"free": true,
+"summary": "Un niño llamado Irai es el primer nacimiento registrado en el año 2027 en los hospitales públicos de Navarra",
+"image": "https://efe.com/wp-content/uploads/2027/01/3-NACIMIENTOS-2027.webp",
 "foreign": false
 },
 "https://efe.com/pais-vasco/2027-01-01/primer-bebe-inigo/": {
@@ -306,6 +360,12 @@
 "free": true,
 "summary": "En plenas campanadas, de este 1 de enero de 2027, llegaban al mundo Vera, en Madrid, y Aitana Alejandra, en Valencia.",
 "image": "https://efe.com/wp-content/uploads/2027/01/GRAF2831-ESPANA-NACIMIENTOS-2027.webp",
+"foreign": false
+},
+"https://efe.com/salud/2027-01-01/reino-unido-prohibe-vender-tabaco-a-quienes-cumplan-18-anos/": {
+"free": true,
+"summary": "Una nueva ley que prohíbe la venta de tabaco a quienes alcancen la mayoría de edad a partir de este viernes entra en vigor en el Reino Unido.",
+"image": "https://efe.com/wp-content/uploads/2027/01/tabaco.webp",
 "foreign": false
 },
 "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html": {
@@ -323,7 +383,13 @@
 "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html": {
 "free": false
 },
+"https://elpais.com/cultura/cine/2027-01-01/prime-robert-pattinson-busca-el-oscar-y-se-lo-merece-con-este-oscuro-cazador-televisivo-de-pederastas.html": {
+"free": false
+},
 "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html": {
+"free": false
+},
+"https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html": {
 "free": false
 },
 "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html": {
@@ -341,7 +407,16 @@
 "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html": {
 "free": false
 },
+"https://elpais.com/eps/2027-01-01/las-visitas-guiadas-que-cambian-los-monumentos-por-la-memoria-de-magaluf-a-madrid.html": {
+"free": false
+},
 "https://elpais.com/espana/2027-01-01/desde-2020-sin-consultorio-medico-a-villaflor-viene-el-cura-pero-no-los-sanitarios.html": {
+"free": false
+},
+"https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html": {
+"free": false
+},
+"https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html": {
 "free": false
 },
 "https://elpais.com/espana/2027-01-01/interior-busca-una-maquina-para-automatizar-la-destruccion-de-mas-de-80000-armas-almacenadas.html": {
@@ -371,6 +446,9 @@
 "https://elpais.com/gente/2027-01-01/los-famosos-celebran-la-llegada-del-ano-nuevo-karol-g-en-tokio-la-confesion-de-rebel-wilson-o-dabiz-munoz-con-pedroche-en-la-puerta-del-sol.html": {
 "free": true
 },
+"https://elpais.com/icon/2027-01-01/lukas-dhont-director-de-cine-cobarde-es-el-termino-que-el-patriarcado-usa-para-enviar-a-los-hombres-a-morir.html": {
+"free": true
+},
 "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html": {
 "free": true
 },
@@ -387,6 +465,12 @@
 "free": false
 },
 "https://elpais.com/internacional/2027-01-01/suiza-recuerda-a-las-victimas-del-bar-incendiado-hace-un-ano-en-la-estacion-de-esqui-de-crans-montana.html": {
+"free": true
+},
+"https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html": {
+"free": true
+},
+"https://elpais.com/smoda/moda/2027-01-01/gemma-dauria-experta-en-lujo-por-primera-vez-hay-gente-que-ha-sustituido-el-comprar-un-bolso-por-una-pieza-de-joyeria.html": {
 "free": true
 },
 "https://elpais.com/smoda/placeres/2027-01-01/manuela-calle-nominada-al-goya-por-el-retrato-del-patronato-de-proteccion-a-la-mujer-lo-que-contamos-en-la-pelicula-se-queda-corto.html": {
@@ -406,6 +490,9 @@
 },
 "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html": {
 "free": true
+},
+"https://elpais.com/television/series/2027-01-01/yaga-y-los-crimenes-de-are-de-vancouver-al-centro-de-suecia.html": {
+"free": false
 },
 "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html": {
 "free": false
@@ -998,6 +1085,12 @@
 "https://www.lavanguardia.com/vivo/longevity/20270101/11711023/chapuzones-invierno-partir-60-anos-solemos-15-20-minutos-agua-balsamo-suelo-pillar-ningun-virus.html": {
 "free": false
 },
+"https://www.publico.es/internacional/asia/alud-provoca-13-muertos-cachemira-pleno-rescate-supervivientes-avalancha.html": {
+"free": true,
+"summary": "El desprendimiento afectó a Abdulahan, cerca de Gund Gul Sheikh, donde murieron más de 65 personas.",
+"image": "https://www.publico.es/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37d4bac5794.r_d.907-799-0.jpeg",
+"foreign": false
+},
 "https://www.publico.es/internacional/borrasca-eric-deja-herido-grave-400-000-viviendas-electricidad-francia.html": {
 "free": true,
 "summary": "El Reino Unido también ha sufrido las consecuencias del temporal, con alertas por nieve y lluvia por todo el país.",
@@ -1010,10 +1103,22 @@
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37a31a1020c.jpeg",
 "foreign": false
 },
+"https://www.publico.es/internacional/israel-mata-13-palestinos-gaza-primeras-horas-2027-pese-alto-fuego.html": {
+"free": true,
+"summary": "Entre las víctimas hay siete miembros de una misma familia y dos menores de edad. Hamás acusa al nuevo Gobierno de Eisenkot de \"intensificar el genocidio\"",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37876368ccd.jpeg",
+"foreign": false
+},
 "https://www.publico.es/internacional/millones-personas-alerta-maxima-fuertes-lluvias-e-inundaciones-california.html": {
 "free": true,
 "summary": "Una masa de aire húmedo procedente del Pacífico, conocida como río atmosférico, descargará con intensidad este viernes, afectando sobre todo a las áreas metropolitanas de Los Ángeles y San Diego....",
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37d48293815.jpeg",
+"foreign": false
+},
+"https://www.publico.es/sociedad/primer-bebe-nacido-espana-2027-llama-vera-madrilena.html": {
+"free": true,
+"summary": "Dos niñas nacidas en La Palma y Tenerife figuran entre los bebés con mayor peso al nacer: más de 3,8 kilos.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37b0401d106.jpeg",
 "foreign": false
 },
 "https://www.rtve.es/noticias/20261231/ano-nuevo-2027-mundo-celebraciones-fotos/17380170.shtml": {

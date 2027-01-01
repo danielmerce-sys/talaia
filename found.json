@@ -127,6 +127,46 @@
    "group": "national",
    "home": "https://www.latribunadecuenca.es",
    "added": "2027-01-01"
+  },
+  {
+   "name": "Dxtadaptado",
+   "url": "https://dxtadaptado.com/feed/",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://dxtadaptado.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "El Distrito",
+   "url": "https://eldistrito.es/feed/",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://eldistrito.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "MARCA",
+   "url": "https://www.marca.com/rss/googlenews/portada.xml",
+   "weight": 1.0,
+   "group": "international",
+   "home": "https://www.marca.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "GaliciaPress",
+   "url": "https://www.galiciapress.es/feed/all",
+   "weight": 1.0,
+   "group": "international",
+   "home": "https://www.galiciapress.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Córdoba Buenas Noticias",
+   "url": "https://www.cordobabn.com/rss/",
+   "weight": 1.0,
+   "group": "international",
+   "home": "https://www.cordobabn.com",
+   "added": "2027-01-01"
   }
  ]
 }
