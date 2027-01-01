@@ -1,16 +1,12 @@
+python scripts/build.py
 python - <<'P'
-import sys,json,time;sys.path.insert(0,'scripts');import build as b
-from datetime import datetime,timezone
-c=json.load(open('sources.json'));now=datetime.now(timezone.utc)
-for k in('national','local'):
-    s=[x for x in c[k] if x.get('sitemap')];t=time.time();i,e=b.collect(s,now,zones=k=='local');print(k,len(i),e,round(time.time()-t,1),'s')
-    for x in i:print('-',x['_cat'],'|',x.get('foreign'),'|',x['zone'],'|',x['title'][:60],'|',x['summary'][:90],'|',bool(x['image']))
-P
-time python scripts/build.py
-python - <<'P'
-import json
-d=json.load(open('docs/data.json'))
-for k,v in d['sections'].items():
+import json,sys;sys.path.insert(0,'scripts');import build as b
+d=json.load(open('docs/data.json'));n=0
+for g in('sections','reserve'):
+  for k,v in d[g].items():
     for s in v:
-        if 'RTVE' in s['source'] or any('RTVE' in o['source'] for o in s['others']):print('*',k,s['source'],s['covered_by'],s.get('image_width'),s['title'][:80])
+        if 'img.rtve' in (s['image'] or '') and n<8:
+            n+=1
+            for u in(s['image'],s['image'].split('?')[0]):
+                r=b.download(u,20_000_000);print('*',k,s['source'],b.image_width(r),len(r)//1024,'KB',u[-50:])
 P

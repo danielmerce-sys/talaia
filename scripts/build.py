@@ -272,11 +272,12 @@ def complete(item):
         if name and content:
             meta.setdefault(name[2].lower(), clean(unescape(content[2])))
     summary = meta.get("description", "")
-    item["summary"] = summary if norm(summary) != norm(item["title"]) else ""
+    item["summary"] = summary if len(summary) > 30 and norm(summary) != norm(item["title"]) else ""
     image = meta.get("og:image", "")
     item["image"] = re.sub(r"^http:", "https:", image) if image.startswith("http") else None
+    if item["image"] and "img.rtve.es/" in image:
+        item["image"] = image.split("?")[0] + "?w=1600"  # el original llega a 5.000 píxeles
     item["foreign"] = bool(re.search(r"\b(mundo|internacional)\b", norm(meta.get("rtve.cat_principal", ""))))
-    item["_cat"] = meta.get("rtve.cat_principal")
 
 
 def fetch(source, timeout=20, retry=True):

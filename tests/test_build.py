@@ -164,6 +164,21 @@ class T(unittest.TestCase):
         self.assertEqual(base[0]["covered_by"], 1)  # no cuenta hasta que el lector la activa
         self.assertEqual([s["link"] for s in alone["national"]], ["http://n/2"])
 
+    def test_source_read_from_its_news_sitemap(self):
+        xml = b'''<urlset xmlns:news="n"><url><loc>https://www.rtve.es/noticias/1.shtml</loc><news:news><news:publication><news:name>RTVE</news:name>
+            </news:publication><news:publication_date>2026-12-24T05:00:00+01:00</news:publication_date><news:title>Titular</news:title></news:news></url>
+            <url><loc>https://www.rtve.es/deportes/2.shtml</loc><news:news><news:title>Gol</news:title></news:news></url></urlset>'''
+        page = '''<meta name="description" content="Un resumen &quot;largo&quot; de lo que ha pasado hoy"/><meta property="og:image" content="https://img.rtve.es/a.jpg"/>
+            <meta name="RTVE.cat_principal" content="_Noticias Mundo Asia"/>'''.encode()
+        now = datetime(2026, 12, 24, 6, 0, tzinfo=timezone.utc)
+        source = {"name": "RTVE", "url": "x", "sitemap": True, "path": "/noticias/"}
+        with mock.patch.object(build, "fetch", return_value=xml), mock.patch.object(build, "download", return_value=page):
+            items, errors = build.collect([source], now)
+        self.assertEqual([(i["title"], i["summary"], i["image"]) for i in items],
+                         [("Titular", 'Un resumen "largo" de lo que ha pasado hoy', "https://img.rtve.es/a.jpg?w=1600")])
+        self.assertEqual(errors, [])
+        self.assertEqual(build.split_foreign(items, []), ([], items))
+
     def test_found_source_checks(self):
         text = "<p>" + "palabra " * 130 + "</p>"
         self.assertTrue(find_sources.is_free(text))
