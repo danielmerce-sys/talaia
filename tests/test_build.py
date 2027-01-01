@@ -179,6 +179,20 @@ class T(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual(build.split_foreign(items, []), ([], items))
 
+    def test_paid_articles_are_dropped(self):
+        now = datetime(2026, 12, 24, 6, 0, tzinfo=timezone.utc)
+        feed = rss([("Noticia abierta de hoy", "http://m/1", "a"), ("Noticia de pago", "http://m/2", "b"), ("Sin comprobar", "http://m/3", "c")])
+        def page(url, *_, **__):
+            if url.endswith("3"):
+                raise OSError("403")
+            return b'{"isAccessibleForFree": false}' if url.endswith("2") else b'{"isAccessibleForFree": true}'
+        with mock.patch.object(build, "fetch", return_value=feed), mock.patch.object(build, "download", side_effect=page) as get:
+            for _ in range(2):  # la segunda vez solo se vuelve a pedir lo que falló
+                items, _e = build.collect([{"name": "M", "url": "x", "mixed": True}], now)
+                self.assertEqual([i["title"] for i in items], ["Noticia abierta de hoy"])
+        self.assertEqual(get.call_count, 4)
+        self.assertTrue(build.PAID_MEDIA.search(build.norm("El Periódico")))
+
     def test_found_source_checks(self):
         text = "<p>" + "palabra " * 130 + "</p>"
         self.assertTrue(find_sources.is_free(text))

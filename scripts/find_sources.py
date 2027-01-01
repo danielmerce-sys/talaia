@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urljoin, urlsplit
 
-from build import NOT_NEWS, ROOT, ZONES, ZONE_PLACES, download, is_local, norm, parse_feed, story_similarity
+from build import NOT_NEWS, PAID, PAID_MEDIA, ROOT, ZONES, ZONE_PLACES, download, is_local, norm, parse_feed, story_similarity
 import xml.etree.ElementTree as ET
 
 NEWS = "https://news.google.com/rss"
@@ -35,8 +35,6 @@ SKIP = re.compile(r"(^|\.)(google|youtube|facebook|instagram|twitter|x|tiktok|li
 NOT_MEDIA = re.compile(r"\b(ajuntament|ayuntamiento|generalitat|gobierno|ministerio|universi\w+|hospital|fundaci\w+|club|"
                        r"diputaci\w+|federaci\w+|moncloa|policia|comision europea)\b")
 FEED_PATHS = ("/feed/", "/rss", "/rss.xml", "/feed", "/rss/", "/index.xml", "/rss/portada.xml", "/rss/home.xml")
-PAID = re.compile(r"isAccessibleForFree[\"']?\s*:\s*[\"']?false|"
-                  r"content_tier[\"'][^>]{0,40}content=[\"'](locked|metered)|content=[\"'](locked|metered)[\"'][^>]{0,40}content_tier", re.I)
 
 
 def domain(url):
@@ -54,7 +52,7 @@ def candidates(feeds):
             url, name = e.get("url") or "", (e.text or "").strip()
             d = domain(url)
             if url.startswith("http") and name and not SKIP.search(d) and not NOT_MEDIA.search(norm(name)) \
-                    and not NOT_NEWS.search(norm(name)):
+                    and not NOT_NEWS.search(norm(name)) and not PAID_MEDIA.search(norm(name)):
                 votes[d][group] += 1
                 names.setdefault(d, name); homes.setdefault(d, url)
     order = sorted(votes, key=lambda d: -sum(votes[d].values()))
@@ -149,14 +147,14 @@ def check(c, now, panel):
     if not group:
         return None, "no trata la actualidad del panel"
     verdicts = []
-    for i in recent[:5]:
+    for i in recent[:12]:  # con pocos se colaban medios que cierran solo una parte
         try:
             verdicts.append(is_free(text_of(i["link"])))
         except Exception:
             verdicts.append(None)
     if False in verdicts:
         return None, "de pago"
-    if verdicts.count(True) < 3:
+    if verdicts.count(True) < 6:
         return None, "no se pudo comprobar que sea gratuita"
     return {"name": c["name"], "url": url, "weight": 1.0, "group": group, "home": c["home"],
             "added": now.date().isoformat()}, None
