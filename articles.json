@@ -2,6 +2,9 @@
 "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html": {
 "free": true
 },
+"https://cincodias.elpais.com/companias/2027-01-01/el-fundador-de-gotham-denuncia-amenazas-y-pide-al-juez-de-nueva-york-ocultar-sus-datos-personales-en-el-juicio-con-grifols.html": {
+"free": true
+},
 "https://cincodias.elpais.com/companias/2027-01-01/el-gobierno-cierra-tras-20-anos-el-fondo-para-tecnologicas-que-ayudo-a-financiar-cabify.html": {
 "free": true
 },
@@ -48,12 +51,6 @@
 "free": true,
 "summary": "El entrenador del Barcelona, Hansi Flick, ha confirmado que el defensa Eric Garcia estará disponible para medirse al Espanyol.",
 "image": "https://efe.com/wp-content/uploads/2027/01/GRAF2859-ESPANA-FUTBOL-BARCELONA.webp",
-"foreign": false
-},
-"https://efe.com/ciencia-y-tecnologia/2027-01-01/china-ley-inteligencia-artificial-control-humano/": {
-"free": true,
-"summary": "China planteó obligar a los desarrolladores de inteligencia artificial (IA) a prevenir que sus sistemas escapen al control humano o manipulen a las personas.",
-"image": "https://efe.com/wp-content/uploads/2027/01/Asamblea.webp",
 "foreign": false
 },
 "https://efe.com/comunidad-valenciana/2027-01-01/rosa-peris-pspv-afirma-que-a-perez-llorca-se-le-ha-acabado-el-chollo-del-victimismo/": {
@@ -326,6 +323,12 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/gaza.webp",
 "foreign": false
 },
+"https://efe.com/mundo/2027-01-01/maria-corina-machado-liberacion-venezuela-convocatoria-marchas/": {
+"free": true,
+"summary": "La opositora venezolana María Corina Machado aseguró que 2027 será el año de \"la liberación\" y convocó marchas el próximo 23 de enero.",
+"image": "https://efe.com/wp-content/uploads/2027/01/Maria_Corina_Machado.webp",
+"foreign": false
+},
 "https://efe.com/mundo/2027-01-01/muertos-heridos-atentado-explosivos-colombia-pamplona/": {
 "free": true,
 "summary": "Al menos dos civiles murieron y varias personas más resultaron heridas por un atentado con explosivos, el primero de 2027 en Colombia.",
@@ -386,8 +389,14 @@
 "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html": {
 "free": false
 },
+"https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html": {
+"free": false
+},
 "https://elpais.com/cultura/cine/2027-01-01/prime-robert-pattinson-busca-el-oscar-y-se-lo-merece-con-este-oscuro-cazador-televisivo-de-pederastas.html": {
 "free": false
+},
+"https://elpais.com/deportes/baloncesto/2027-01-01/el-barca-de-baloncesto-despide-a-aleksander-sekulic-y-contrata-a-paolo-galbiati-hasta-2029.html": {
+"free": true
 },
 "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html": {
 "free": false
@@ -401,6 +410,9 @@
 "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html": {
 "free": false
 },
+"https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html": {
+"free": true
+},
 "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html": {
 "free": true
 },
@@ -409,6 +421,9 @@
 },
 "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html": {
 "free": false
+},
+"https://elpais.com/elviajero/escapadas/2027-01-01/27-planes-divididos-por-meses-para-un-2027-viajero-del-eclipse-del-siglo-a-las-fiestas-populares.html": {
+"free": true
 },
 "https://elpais.com/eps/2027-01-01/las-visitas-guiadas-que-cambian-los-monumentos-por-la-memoria-de-magaluf-a-madrid.html": {
 "free": false
@@ -446,6 +461,9 @@
 "https://elpais.com/espana/madrid/2027-01-01/balance-de-nochevieja-en-madrid-capital-21-agresiones-45-intoxicaciones-etilicas-y-14-accidentes-de-trafico.html": {
 "free": true
 },
+"https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html": {
+"free": true
+},
 "https://elpais.com/gente/2027-01-01/el-actor-kiefer-sutherland-es-acusado-de-tres-delitos-menores-por-la-presunta-agresion-a-un-conductor-de-uber.html": {
 "free": true
 },
@@ -453,6 +471,9 @@
 "free": true
 },
 "https://elpais.com/icon/2027-01-01/lukas-dhont-director-de-cine-cobarde-es-el-termino-que-el-patriarcado-usa-para-enviar-a-los-hombres-a-morir.html": {
+"free": true
+},
+"https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html": {
 "free": true
 },
 "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html": {
@@ -1091,6 +1112,12 @@
 "https://www.lavanguardia.com/vivo/longevity/20270101/11711023/chapuzones-invierno-partir-60-anos-solemos-15-20-minutos-agua-balsamo-suelo-pillar-ningun-virus.html": {
 "free": false
 },
+"https://www.publico.es/culturas/cine-tv/cosecha-26-cine-espanol-firma-ano-pelicula-espera-incertidumbre-llegada-pp-vox.html": {
+"free": false,
+"summary": "Taquillas de récord, presencia inédita en festivales y premios por todo el mundo, el cine español celebra su buen estado de salud con 'La bola negra' como máximo exponente y el miedo a Vox en el ho...",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37e877e08bd.png",
+"foreign": false
+},
 "https://www.publico.es/internacional/america-latina/29-paramilitares-mueren-colombia-bombardeo-ordenado-espriella.html": {
 "free": true,
 "summary": "El ataque se produjo en el departamento de La Guajira, en el extremo norte del país, durante la madrugada.",
@@ -1131,6 +1158,18 @@
 "free": true,
 "summary": "Una masa de aire húmedo procedente del Pacífico, conocida como río atmosférico, descargará con intensidad este viernes, afectando sobre todo a las áreas metropolitanas de Los Ángeles y San Diego....",
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37d48293815.jpeg",
+"foreign": false
+},
+"https://www.publico.es/politica/llegada-feijoo-moncloa-municipales-alianca-acecho-abren-nuevo-ciclo-politico-catalunya.html": {
+"free": false,
+"summary": "Illa pretende explorar una negociación con Feijóo para calibrar si hay margen para una nueva financiación para Catalunya mientras protege el autogobierno, con el objetivo de agotar la legislatura.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2026/12/18/6b24ff589b8f3.jpeg",
+"foreign": false
+},
+"https://www.publico.es/politica/partidos/adhesion-incondicional-vox-trump-ataque-cuba-abre-grieta-abascal-aliados-europeos.html": {
+"free": false,
+"summary": "Los partidos de Marine Le Pen en Francia o André Ventura en Portugal, socios de Santiago Abascal, han rechazado el uso de la fuerza por parte de EEUU, algo que ha defendido Vox.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2026/12/30/6b34e4b0ab3cc.jpeg",
 "foreign": false
 },
 "https://www.publico.es/sociedad/educacion/lucha-ciudadana-abre-puerta-cerrar-vacio-legal-permitido-abrir-mcdonald-s-gigante-colegio.html": {
@@ -1247,12 +1286,6 @@
 "image": "https://img.rtve.es/n/17374488?w=1200",
 "foreign": true
 },
-"https://www.rtve.es/noticias/20270101/cuba-fabricaba-drones-complejo-atacado-niega-caracter-ofensivo/17381208.shtml": {
-"free": true,
-"summary": "Cuba ha reconocido que fabricaba drones en el complejo atacado por EE.UU. pero niega su carácter \"ofensivo\". El país ha permitido el acceso de periodistas al complejo",
-"image": "https://img.rtve.es/n/17381208?w=1200",
-"foreign": true
-},
 "https://www.rtve.es/noticias/20270101/cuba-revolucion-desafio-imperio-atrapada-suenos-promesas/17377671.shtml": {
 "free": true,
 "summary": "Los logros sociales explican la fuerza histórica de un proyecto político que agoniza, pero que nunca dejará de ser un símbolo contra el imperialismo",
@@ -1263,12 +1296,6 @@
 "free": true,
 "summary": "La restricción de movilidad afectará a seis provincias especialmente golpeadas por la violencia y las lluvias, con excepciones para servicios esenciales.",
 "image": "https://img.rtve.es/n/17380833?w=1200",
-"foreign": true
-},
-"https://www.rtve.es/noticias/20270101/grecia-prohibe-redes-sociales-menores-15-anos-europa-estudia-seguir-pasos/17381188.shtml": {
-"free": true,
-"summary": "Grecia se convierte este 1 de enero en el primer país de la UE en prohibir las cuentas a estos menores, mientras la propia UE y otros países plantean restricciones.",
-"image": "https://img.rtve.es/n/17381188?w=1200",
 "foreign": true
 },
 "https://www.rtve.es/noticias/20270101/lituania-asume-presidencia-ue-objetivo-reforzar-defensa-conjurar-amenaza-rusa/17380227.shtml": {
@@ -1540,11 +1567,6 @@
 "https://www.vozpopuli.com/espana/madrid/ayuso-despide-el-ano-apelando-a-la-reconstruccion-nacional-tras-el-sanchismo-madrid-sera-fundamental.html": {
 "free": true,
 "summary": "\"Somos la España de siempre, con más ganas que nunca\", ha asegurado la presidenta madrileña en su mensaje navideño",
-"foreign": false
-},
-"https://www.vozpopuli.com/espana/page-habla-en-su-discurso-de-coherencia-y-defiende-que-castilla-la-mancha-tiene-la-conciencia-tranquila.html": {
-"free": true,
-"summary": "El presidente regional ha comenzado su discurso recordando a las víctimas de los accidentes ferroviarios de Adamuz (Córdoba) y Urda",
 "foreign": false
 },
 "https://www.vozpopuli.com/espana/politica/ano-i-despues-de-sanchez-feijoo-tiene-doce-semanas-para-cuadrar-su-reconstruccion-nacional.html": {
