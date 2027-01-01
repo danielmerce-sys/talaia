@@ -95,6 +95,54 @@
    "group": "national",
    "home": "https://www.lavozdegalicia.es",
    "added": "2027-01-01"
+  },
+  {
+   "name": "Barna Diario",
+   "url": "https://barnadiario.com/feed/",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://barnadiario.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Diario de Sevilla",
+   "url": "https://www.diariodesevilla.es/rss/",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.diariodesevilla.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "La Tribuna de Ciudad Real",
+   "url": "http://www.latribunadeciudadreal.es/RSS/TCRPortada.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.latribunadeciudadreal.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Sportlife Ibérica S.L",
+   "url": "https://www.sportlife.es/rss.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.sportlife.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Diario Palentino",
+   "url": "http://www.diariopalentino.es/RSS/DPPortada.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.diariopalentino.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "La Tribuna de Cuenca",
+   "url": "http://www.latribunadecuenca.es/RSS/TCUPortada.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.latribunadecuenca.es",
+   "added": "2027-01-01"
   }
  ]
 }
