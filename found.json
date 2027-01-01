@@ -1,0 +1,100 @@
+{
+ "sources": [
+  {
+   "name": "OkDiario",
+   "url": "https://okdiario.com/feed",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://okdiario.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Lloret Gaceta",
+   "url": "https://lloretgaceta.com/feed/",
+   "weight": 1.0,
+   "group": "maresme",
+   "home": "https://lloretgaceta.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "El Catalán",
+   "url": "https://www.elcatalan.es/feed",
+   "weight": 1.0,
+   "group": "maresme",
+   "home": "https://www.elcatalan.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "The New Barcelona Post",
+   "url": "https://www.thenewbarcelonapost.com/uploads/feeds/feed_the-new-barcelona-post_ca.xml",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://www.thenewbarcelonapost.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "La Voz de Galicia",
+   "url": "https://www.lavozdegalicia.es/index.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.lavozdegalicia.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Récord",
+   "url": "https://www.record.com.mx/rss",
+   "weight": 1.0,
+   "group": "mataro",
+   "home": "https://www.record.com.mx",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Brains Real Estate News",
+   "url": "https://brainsre.news/feed/",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://brainsre.news",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Clarín",
+   "url": "https://www.clarin.com/rss",
+   "weight": 1.0,
+   "group": "international",
+   "home": "https://www.clarin.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Diario Del Viajero",
+   "url": "https://www.diariodelviajero.com/index.xml",
+   "weight": 1.0,
+   "group": "maresme",
+   "home": "https://www.diariodelviajero.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Xataka",
+   "url": "https://www.xataka.com/index.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.xataka.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Minuto60",
+   "url": "https://www.minuto60.com/feed",
+   "weight": 1.0,
+   "group": "mataro",
+   "home": "https://www.minuto60.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "La Ciutat",
+   "url": "https://laciutat.cat/uploads/feeds/feed_laciutat_ca.xml",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://laciutat.cat",
+   "added": "2027-01-01"
+  }
+ ]
+}
