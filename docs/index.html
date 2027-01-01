@@ -68,6 +68,11 @@ dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px))
 dialog::backdrop{background:#0008}
 .sheet{padding:0 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0}
 .sheet ul{list-style:none;margin:0;padding:0}.sheet li{padding:10px 0;border-top:1px solid var(--line)}.sheet li b{display:block;font-size:.85rem;color:var(--mut)}
+details{border-bottom:1px solid var(--line)}summary{display:flex;align-items:center;gap:10px;min-height:54px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}summary::-webkit-details-marker{display:none}summary b{font-weight:650;flex:1}summary small{color:var(--mut);font-size:.86rem}
+summary::after{content:'';width:8px;height:8px;margin:-4px 5px 0 2px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg)}[open]>summary::after{transform:rotate(225deg);margin-top:4px}details .pill{margin:8px 0 16px}
+.sw{display:flex;align-items:center;gap:14px;min-height:50px;padding:5px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}.sw span{flex:1;min-width:0;overflow-wrap:anywhere}.sw small{display:block;color:var(--mut);font-size:.84rem}
+.sw input{appearance:none;-webkit-appearance:none;flex:none;width:50px;height:30px;margin:0;border-radius:99px;background:#8e8e98;position:relative;cursor:pointer;transition:background .15s}.sw input::after{content:'';position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s}.sw input:checked{background:#3b3bff}.sw input:checked::after{transform:translateX(20px)}.sw input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.more:disabled{opacity:.6}#seekmsg{margin:10px 0 0}#seekmsg:empty{display:none}
 .media .note+p{margin-top:5px}.media h4{font:700 1.05rem/1.3 var(--head);margin:18px 0 4px}.media h4 small{font:400 .85rem system-ui,sans-serif;color:var(--mut)}.media p{margin:0;line-height:1.6}.media .off{color:var(--mut)}.media .note{font-size:.92rem;color:var(--mut)}
 .sheet .head{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:12px;margin:0 -24px 6px;padding:12px 12px 8px 24px;background:var(--card)}.head h3{flex:1;margin:0}.x{flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--bg);display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
 .sheet .close{margin-top:16px;border:1px solid var(--line);background:none;border-radius:6px;padding:8px 16px}
@@ -131,7 +136,7 @@ nav{background:#17171bd9;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur
   <input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias" hidden>
   <div id="msg"></div>
 </header>
-<div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div><button id="info" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 11v5.5M12 7.6v.1"/></svg> Medios consultados</button><button id="cfg" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10a5 5 0 1 0-1.8 3.8L14 15.5h2.5V18H19v2.5h2.5V17l-7.8-5.2M7.5 9.6v.1"/></svg> Clave para actualizar</button></div>
+<div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div><button id="info" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 11v5.5M12 7.6v.1"/></svg> Elegir medios</button><button id="cfg" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10a5 5 0 1 0-1.8 3.8L14 15.5h2.5V18H19v2.5h2.5V17l-7.8-5.2M7.5 9.6v.1"/></svg> Clave para actualizar</button></div>
 <form id="keyform" hidden>
 <p id="keymsg" role="alert"></p>
   <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
@@ -156,7 +161,7 @@ const TITLES = [['front', 'Portada'], ['international', 'Internacionales'], ['na
   ['mataro', 'Mataró'], ['viles', 'Les 3 Viles', 'Llavaneres, Sant Vicenç de Montalt y Caldes d’Estrac']];
 const FIRST = 9; // noticias a la vista en cada apartado; el resto, con «Ver más»
 const SECTION = {international: 'Internacional', national: 'Nacional', barcelona: 'Barcelona', maresme: 'Maresme', mataro: 'Mataró', viles: 'Les 3 Viles'};
-let data;
+let raw, data; // lo publicado y lo que queda con los medios elegidos
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) k === 'class' ? e.className = v : e[k] = v;
@@ -187,7 +192,7 @@ function saveRead() {
 }
 // Noticias guardadas: no caducan. Viajan por la misma lista común que las leídas, con «fav-» en el identificador
 // y una fecha muy lejana, porque el servicio borra lo que tiene más de 30 días.
-const FAV = 'guardadas', FOREVER = 1e14, isFavEntry = e => e.id.startsWith('fav-');
+const FAV = 'guardadas', FOREVER = 1e14, isFavEntry = e => e.id.startsWith('fav-'), isMediaEntry = e => e.id.startsWith('med-');
 let favs = [];
 try { favs = JSON.parse(localStorage.getItem(FAV)) || []; } catch {}
 let favSeen;
@@ -197,6 +202,54 @@ function saveFavs() {
   $('favbtn').lastElementChild.textContent = favs.length || '';
   document.querySelectorAll('.fav').forEach(b => b.show());
 }
+// Medios activados o desactivados por el lector. Solo se apunta lo que cambia respecto a lo normal (los del panel,
+// activos; los encontrados con el buscador, inactivos) y viaja por la lista común igual que las guardadas.
+const MEDIA = 'medios';
+let media = [], mediaChanged = false;
+try { media = JSON.parse(localStorage.getItem(MEDIA)) || []; } catch {}
+const isFound = name => (raw?.found || []).some(f => f.name === name);
+const mediaOn = name => { const e = media.find(m => m.title === name); return e ? e.source === 'on' : !isFound(name); };
+function setMedia(name, on) {
+  media.filter(m => m.title === name).forEach(m => queue(m.id, null));
+  media = media.filter(m => m.title !== name);
+  if (on === isFound(name)) {
+    const entry = {id: 'med-' + newId(), title: name, source: on ? 'on' : 'off', link: '', links: [], at: Date.now() + FOREVER};
+    media.unshift(entry); queue(entry.id, entry);
+  }
+  save(MEDIA, media); mediaChanged = true;
+}
+// Noticias de los medios activos. Si el medio elegido está desactivado, pasa a contarla el mejor de los demás.
+const QUOTA = {national: 5, international: 4, local: 3}, PER_SECTION = 35;
+function withMedia(news) {
+  if (!media.some(m => m.source === 'off' || isFound(m.title))) return news;
+  const on = v => mediaOn(v.via || v.source), pool = {}, sections = {};
+  const pick = s => {
+    const more = s.more || [], versions = [s, ...s.others, ...more], live = versions.filter(on);
+    if (!live.length) return null;
+    const best = live.includes(s) ? s : live.reduce((a, b) => b.score > a.score ? b : a);
+    const {title, source, link, summary = '', date = null, score = 0, via} = best;
+    const others = live.filter(v => v !== best), shown = new Set(live.map(v => v.link));
+    return {...s, title, source, link, summary, date, score, via, others, covered_by: live.length, rank: 3 * live.length + score + (isFound(source) ? 3 : 0), // lo que el lector añade tiene que verse
+      also: [...(s.also || []), ...versions.map(v => v.link).filter(u => !shown.has(u))]};
+  };
+  for (const group of [news.sections, news.reserve || {}, news.extra || {}]) for (const [id, stories] of Object.entries(group))
+    for (const s of stories) { const story = pick(s), home = s.section || id; if (story) { delete story.section; (pool[home] ||= []).push(story); } }
+  const order = (a, b) => b.covered_by - a.covered_by || b.rank - a.rank, front = [];
+  for (const [name, n] of Object.entries(QUOTA)) {
+    const homes = name === 'local' ? ['barcelona', 'maresme', 'mataro', 'viles'] : [name];
+    front.push(...homes.flatMap(h => (pool[h] || []).map(s => [h, s])).sort((a, b) => order(a[1], b[1])).slice(0, n));
+  }
+  const up = new Set(front.map(([, s]) => s));
+  sections.front = front.sort((a, b) => order(a[1], b[1])).map(([section, s]) => ({...s, section}));
+  for (const [id] of TITLES.slice(1)) sections[id] = (pool[id] || []).filter(s => !up.has(s)).sort((a, b) => b.rank - a.rank).slice(0, PER_SECTION);
+  return {...news, sections};
+}
+// Rehace la página con los medios elegidos; con una ventana abierta espera a que se cierre.
+function applyMedia() {
+  if (!mediaChanged || dlg.open || !raw) return;
+  mediaChanged = false; data = withMedia(raw); render();
+}
+dlg.addEventListener('close', applyMedia);
 const isFav = links => links.some(u => favSeen.has(u));
 // Guarda la noticia o la quita. `s` lleva título, medio y enlaces; devuelve si ha quedado guardada.
 function toggleFav({title, source, link, links}) {
@@ -232,7 +285,7 @@ let justLinked = false;
   } catch {}
 })();
 read.forEach(r => { if (!r.id) r.id = newId(); });
-if (justLinked) ops = [...read, ...favs].map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
+if (justLinked) ops = [...read, ...favs, ...media].map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
 function queue(id, entry) {
   if (!syncTo) return;
   ops = ops.filter(o => o.id !== id); ops.push({id, entry}); save(OPS, ops);
@@ -252,9 +305,10 @@ async function sync() {
     const touched = new Map(ops.map(o => [o.id, o.entry]));
     const next = [...[...touched.values()].filter(Boolean), ...list.filter(e => !touched.has(e.id))].sort((a, b) => b.at - a.at);
     const key = l => l.map(e => e.id).sort().join();
-    const nextRead = next.filter(e => !isFavEntry(e)), changed = key(nextRead) !== key(read);
-    read = nextRead; favs = next.filter(isFavEntry); saveRead(); saveFavs(); syncState = 'ok';
-    if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
+    const nextRead = next.filter(e => !isFavEntry(e) && !isMediaEntry(e)), nextMedia = next.filter(isMediaEntry), newMedia = key(nextMedia) !== key(media), changed = key(nextRead) !== key(read);
+    read = nextRead; favs = next.filter(isFavEntry); saveRead(); saveFavs(); media = nextMedia; save(MEDIA, media); syncState = 'ok';
+    if (newMedia && data) { mediaChanged = true; applyMedia(); }
+    else if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
     if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
   } catch (e) {
     syncState = e === 401 ? 'clave' : 'red';
@@ -367,21 +421,45 @@ function favButton(entry, onText = 'Quitar') {
   label();
   return b;
 }
-// Medios que se consultan en cada apartado. La lista sale de sources.json en cada actualización.
-$('info').addEventListener('click', () => {
-  const src = data?.sources;
-  if (!src) return show('Medios consultados', el('p', {textContent: 'La lista estará disponible en la próxima actualización de las noticias.'}));
-  const all = Object.values(src).flat();
-  const block = (id, title, about) => src[id] ? [el('h4', {}, title + ' ', el('small', {textContent: `(${src[id].length})`})),
-    about ? el('p', {class: 'note', textContent: about}) : null,
-    el('p', {}, src[id].flatMap((s, i) => [i ? ' · ' : null, el('span', {class: s.failed ? 'off' : '', textContent: s.name + (s.failed ? ' (sin noticias)' : '')})]))] : [];
-  show('Medios consultados', el('div', {class: 'media'},
-    el('p', {class: 'note', textContent: `Se consultan ${all.length} canales de noticias gratuitos en cada actualización.` + (all.some(s => s.failed) ? ' Los marcados «sin noticias» no respondieron o no dieron nada nuevo en la última.' : '')}),
-    el('h4', {}, 'Portada'), el('p', {class: 'note', textContent: 'No tiene medios propios: reúne las noticias que cubren más medios de los demás apartados.'}),
-    block('international', 'Internacionales', 'También entran las noticias internacionales de los medios nacionales.'), block('national', 'Nacionales'),
-    block('barcelona', 'Barcelona'), block('maresme', 'Maresme'), block('mataro', 'Mataró'), block('viles', 'Les 3 Viles'),
-    block('catalonia', 'Medios de toda Cataluña', 'Solo se toman sus noticias de Barcelona y el Maresme, y cada una va a la zona que nombra.')));
-});
+// Medios de cada apartado, con un interruptor para cada uno, y el buscador de fuentes nuevas.
+const GROUPS = [['international', 'Internacionales', 'También entran las noticias internacionales de los medios nacionales.'], ['national', 'Nacionales'],
+  ['barcelona', 'Barcelona'], ['maresme', 'Maresme'], ['mataro', 'Mataró'], ['viles', 'Les 3 Viles'],
+  ['catalonia', 'Medios de toda Cataluña', 'Solo se toman sus noticias de Barcelona y el Maresme, y cada una va a la zona que nombra.']];
+let searchState = '', searchingMedia = false;
+function openMedia() {
+  const src = raw?.sources;
+  if (!src) return show('Elegir medios', el('p', {textContent: 'La lista estará disponible cuando se carguen las noticias.'}));
+  const body = el('div', {class: 'media'}), counters = [];
+  const count = () => { counters.forEach(f => f()); body.querySelectorAll('input').forEach(i => i.checked = mediaOn(i.name)); };
+  const row = (s, about) => {
+    const box = el('input', {type: 'checkbox', name: s.name, checked: mediaOn(s.name)});
+    box.setAttribute('role', 'switch');
+    box.addEventListener('change', () => { setMedia(s.name, box.checked); count(); });
+    return el('label', {class: 'sw'}, el('span', {}, s.name, about || s.failed ? el('small', {textContent: [about, s.failed ? 'sin noticias en la última actualización' : ''].filter(Boolean).join(' · ')}) : null), box);
+  };
+  const group = (title, list, about, rows) => {
+    const names = [...new Set(list.map(s => s.name))], n = el('small'), all = el('button', {class: 'pill'});
+    const active = () => names.filter(mediaOn).length;
+    counters.push(() => { n.textContent = `${active()} de ${names.length}`; n.title = 'Medios activos'; all.textContent = active() ? 'Desactivar todos' : 'Activar todos'; });
+    all.addEventListener('click', () => { const on = !active(); names.forEach(m => mediaOn(m) !== on && setMedia(m, on)); count(); });
+    return el('details', {}, el('summary', {}, el('b', {textContent: title}), n), about ? el('p', {class: 'note', textContent: about}) : null, rows || list.map(s => row(s)), all);
+  };
+  const go = el('button', {class: 'more finish', id: 'seek', textContent: searchingMedia ? 'Buscando…' : 'Buscar fuentes nuevas', disabled: searchingMedia});
+  go.addEventListener('click', () => { const tok = store.get(); tok ? seek(tok) : openForm(true, 'Para buscar fuentes hace falta la clave de GitHub.', seek); });
+  const found = [...(raw.found || [])].reverse(), name = Object.fromEntries(GROUPS);
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  body.append(el('p', {class: 'note', textContent: 'Activa solo los medios que quieras leer. El cambio se ve al cerrar esta ventana' + (syncTo ? ' y vale en todos tus dispositivos.' : '.')}),
+    ...GROUPS.filter(([id]) => src[id]).map(([id, title, about]) => group(title, src[id], about)),
+    el('h4', {}, 'Fuentes nuevas'),
+    el('p', {class: 'note', textContent: 'Busca medios que traten la misma actualidad y abre varios de sus artículos para descartar los de pago. Los que encuentra quedan apagados hasta que los actives.'}),
+    go, el('p', {class: 'note', id: 'seekmsg', role: 'status', textContent: searchState}));
+  if (found.length) {
+    const list = group('Encontradas', found, '', found.map(f => row(f, `${name[f.group]} · ${host(f.home)}`)));
+    list.open = true; body.append(list);
+  }
+  count(); show('Elegir medios', body);
+}
+$('info').addEventListener('click', openMedia);
 function openList(title, verb, entries, text = '', empty, actions) {
   const list = el('ul', {class: 'saved'}, entries.map(r => {
     const li = el('li', {}, el('b', {textContent: `${r.source} · ${verb} el ${day(r.at % FOREVER)}`}), link(r.link, r.title));
@@ -506,7 +584,7 @@ function fill(sec) {
   sec.querySelectorAll('.more,.empty').forEach(x => x.remove());
   sec.querySelector('.all').hidden = !pending.length;
   if (read.length) sec.querySelector('.hint')?.remove();
-  if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : 'Hoy no hay noticias en este apartado.'}));
+  if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : media.length ? 'No hay noticias de los medios que tienes activos.' : 'Hoy no hay noticias en este apartado.'}));
   sec.querySelector('.count').textContent = pending.length || '';
   sec.querySelector('.count').title = `${pending.length} por leer`;
   countAll();
@@ -578,7 +656,8 @@ function render() {
   if (y) scrollTo({top: y, behavior: 'instant'});
   else if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior: 'instant'});
   mark();
-  $('err').textContent = data.errors.length ? 'Fuentes no disponibles hoy: ' + data.errors.map(e => e.split(':')[0]).join(', ') : '';
+  const failed = data.errors.map(e => e.split(':')[0]).filter(mediaOn);
+  $('err').textContent = failed.length ? 'Fuentes no disponibles hoy: ' + failed.join(', ') : '';
 }
 const KEY='gh_token', msg=document.getElementById('msg'), upd=document.getElementById('upd'), form=document.getElementById('keyform');
 const say=t=>msg.textContent=t;
@@ -587,7 +666,7 @@ const request=(url,opts={})=>fetch(url,{...opts,signal:AbortSignal.timeout(15000
 const published=()=>request('data.json?'+Date.now()).then(r=>r.json());
 function loadData(news){
   return (news?Promise.resolve(news):published()).then(d=>{
-    data=d; compareVersions();
+    raw=d; data=withMedia(d); compareVersions();
     document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
     render();return d;
   });
@@ -597,7 +676,9 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const store={get(){try{return localStorage.getItem(KEY)}catch{return null}},
   set(v){try{localStorage.setItem(KEY,v)}catch{}}, del(){try{localStorage.removeItem(KEY)}catch{}}};
 const keymsg=document.getElementById('keymsg');
-function openForm(open,problem=''){
+let afterKey=update; // qué se hace al guardar la clave: actualizar o buscar fuentes
+function openForm(open,problem='',then=update){
+  afterKey=then; form.querySelector('[type=submit]').textContent=then===seek?'Guardar y buscar':'Guardar y actualizar';
   if(!open){dlg.close();return;}
   form.hidden=false; keymsg.textContent=problem; del.hidden=!store.get();
   if(dlg.open) dlg.close();
@@ -609,15 +690,16 @@ const REPO=location.pathname.split('/')[1]||'talaia', API=`https://api.github.co
 document.getElementById('repo').textContent=REPO;
 const github=(path,tok,opts={},accept='application/vnd.github+json')=>request(API+path,
   {...opts,cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:accept,'X-GitHub-Api-Version':'2022-11-28'}});
-const lastRun=tok=>github('actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=1',tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
+const lastRun=(tok,flow='daily.yml')=>github(`actions/workflows/${flow}/runs?event=workflow_dispatch&per_page=1`,tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
+const latest=tok=>github('contents/docs/data.json?ref=main&t='+Date.now(),tok,{},'application/vnd.github.raw+json')
+  .then(r=>r.ok?r.json():published()).catch(()=>null);
 async function waitForNews(tok,before,previous){
   const start=Date.now(), secs=()=>Math.round((Date.now()-start)/1000);
   const clock=setInterval(()=>say(`Recogiendo las noticias… ${secs()} s (suele tardar alrededor de un minuto)`),1000);
   try{
     for(let n=1;secs()<LIMIT;n++){
       await wait(4000);
-      const news=await github('contents/docs/data.json?ref=main&t='+Date.now(),tok,{},'application/vnd.github.raw+json')
-        .then(r=>r.ok?r.json():published()).catch(()=>null);
+      const news=await latest(tok);
       if(news&&(!before||news.generated>before)){await loadData(news);const n=countNew();return n?`${n} ${n===1?'noticia nueva':'noticias nuevas'}.`:'Actualizado: no hay noticias nuevas.';}
       if(n%3===0){
         const run=await lastRun(tok);
@@ -627,26 +709,66 @@ async function waitForNews(tok,before,previous){
     return 'Está tardando más de lo normal. Vuelve a intentarlo dentro de unos minutos.';
   }finally{clearInterval(clock);}
 }
+// Lanza un proceso en GitHub. Devuelve '' si lo acepta o el problema, y pide otra clave si es culpa de ella.
+async function launch(flow,tok,then){
+  const r=await github(`actions/workflows/${flow}/dispatches`,tok,{method:'POST',body:JSON.stringify({ref:'main'})});
+  if(r.ok) return '';
+  if(![401,403,404].includes(r.status)) return 'GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.';
+  if(r.status===401) store.del();
+  const problem=r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
+    :`La clave no tiene permiso. Debe incluir el repositorio ${REPO} y el permiso Actions (lectura y escritura).`;
+  openForm(true,problem,then); return problem;
+}
 async function update(tok){
   upd.disabled=true; say('Pidiendo las noticias…');
   try{
     const previous=(await lastRun(tok))?.id;
-    const r=await github('actions/workflows/daily.yml/dispatches',tok,{method:'POST',body:JSON.stringify({ref:'main'})});
-    if(r.ok) say(await waitForNews(tok,data&&data.generated,previous));
-    else if([401,403,404].includes(r.status)){
-      if(r.status===401) store.del();
-      say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
-        :`La clave no tiene permiso. Debe incluir el repositorio ${REPO} y el permiso Actions (lectura y escritura).`);
-      openForm(true,msg.textContent);
-    }
-    else say('GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.');
+    say(await launch('daily.yml',tok,update)||await waitForNews(tok,data&&data.generated,previous));
   }catch{say('No se pudo conectar con GitHub. Revisa tu conexión.');}
   finally{upd.disabled=false;}
+}
+// Busca fuentes nuevas. Tarda un par de minutos; se puede cerrar la ventana y seguir leyendo.
+async function seek(tok){
+  if(searchingMedia) return;
+  const tell=t=>{searchState=t; const p=$('seekmsg'); if(p) p.textContent=t; else say(t);};
+  const start=Date.now(), secs=()=>Math.round((Date.now()-start)/1000), had=new Set((raw.found||[]).map(f=>f.name));
+  searchingMedia=true; searchState='Preparando la búsqueda…'; if(!$('seekmsg')||!dlg.open) openMediaAgain(); else {$('seek').disabled=true;$('seek').textContent='Buscando…';tell(searchState);}
+  let clock, result='';
+  try{
+    const previous=(await lastRun(tok,'sources.yml'))?.id;
+    result=await launch('sources.yml',tok,seek);
+    if(!result){
+      clock=setInterval(()=>tell(`Buscando y comprobando medios… ${secs()} s (suele tardar unos dos minutos)`),1000);
+      result='Está tardando más de lo normal. Las fuentes aparecerán aquí cuando termine.';
+      while(secs()<420){
+        await wait(5000);
+        const run=await lastRun(tok,'sources.yml');
+        if(!run||run.id===previous||run.status!=='completed') continue;
+        if(run.conclusion!=='success'){result='La búsqueda ha fallado. Inténtalo otra vez dentro de unos minutos.';break;}
+        const news=await latest(tok);
+        if(!news) continue;
+        const n=(news.found||[]).filter(f=>!had.has(f.name)).length;
+        await loadData(news);
+        result=n?`${n===1?'1 fuente nueva':n+' fuentes nuevas'}. Activa las que quieras leer.`:'No he encontrado fuentes nuevas esta vez. Prueba otro día: salen de las noticias del momento.';
+        break;
+      }
+    }
+  }catch{result='No se pudo conectar con GitHub. Revisa tu conexión.';}
+  clearInterval(clock); searchingMedia=false; tell(result);
+  if(dlg.open&&$('seekmsg')) openMediaAgain(); else say(result);
+}
+// Repinta la ventana de medios en el mismo punto y con los mismos apartados desplegados.
+function openMediaAgain(){
+  const y=dlg.open&&$('seekmsg')?dlg.scrollTop:null, was=[...dlg.querySelectorAll('details')].map(d=>d.open);
+  if(dlg.open) dlg.close();
+  openMedia();
+  dlg.querySelectorAll('details').forEach((d,i)=>{if(was[i]!==undefined) d.open=was[i];});
+  if(y===null) $('seek').scrollIntoView({block:'center'}); else dlg.scrollTop=y;
 }
 upd.addEventListener('click',()=>{const tok=store.get(); if(tok) update(tok); else openForm(true);});
 cfg.addEventListener('click',()=>openForm(true));
 form.addEventListener('submit',e=>{e.preventDefault();const v=keyInput.value.trim(); if(!v) return;
-  store.set(v);keyInput.value='';openForm(false);update(v);});
+  store.set(v);keyInput.value='';const then=afterKey;openForm(false);then(v);});
 del.addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada de este navegador.');});
 // Al volver a la página, muestra las noticias nuevas si las hay.
 document.addEventListener('visibilitychange',async()=>{

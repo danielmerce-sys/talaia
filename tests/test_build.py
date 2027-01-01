@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from unittest import mock
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-import build
+import build, find_sources
 
 def rss(items):
     body = "".join(f"<item><title>{t}</title><link>{l}</link><description>{d}</description>"
@@ -151,6 +151,29 @@ class T(unittest.TestCase):
             s = story("https://a/mini.jpg")  # si no se puede medir, se queda la que había
             build.sharpen(s)
             self.assertEqual(s["image"], "https://a/mini.jpg")
+
+    def test_found_sources_join_their_story_or_stay_apart(self):
+        now = datetime(2026, 12, 24, 6, 0, tzinfo=timezone.utc)
+        def stories(name, *items):
+            return build.build_section(build.parse_feed(rss(items), {"name": name}), now)
+        base = stories("A", ("El Supremo confirma la condena al alcalde de Lugo por prevaricación", "http://a/1", "Condena firme"))
+        found = {"national": stories("N", ("El Supremo confirma la condena por prevaricación al alcalde de Lugo", "http://n/1", "Firme"),
+                                     ("Nueva línea de tren entre Soria y Burgos", "http://n/2", "Obras"))}
+        alone = build.add_found(base, found)
+        self.assertEqual([m["source"] for m in base[0]["more"]], ["N"])
+        self.assertEqual(base[0]["covered_by"], 1)  # no cuenta hasta que el lector la activa
+        self.assertEqual([s["link"] for s in alone["national"]], ["http://n/2"])
+
+    def test_found_source_checks(self):
+        text = "<p>" + "palabra " * 130 + "</p>"
+        self.assertTrue(find_sources.is_free(text))
+        self.assertFalse(find_sources.is_free('<script>{"isAccessibleForFree": "False"}</script>' + text))
+        self.assertIsNone(find_sources.is_free("<p>Acepta las cookies</p>"))
+        feed = b'<rss><channel><item><source url="https://www.nuevo.es">Nuevo</source></item>' \
+               b'<item><source url="https://www.youtube.com">YouTube</source></item></channel></rss>'
+        self.assertEqual([c["name"] for c in find_sources.candidates([("national", feed)])], ["Nuevo"])
+        known = find_sources.known_labels({"local": [{"name": "M", "url": "https://metropoliabierta.elespanol.com/rss"}]}, [], {})
+        self.assertIn(find_sources.domain("https://www.metropoliabierta.cat").split(".")[0], known)
 
 
 if __name__ == "__main__":

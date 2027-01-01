@@ -245,7 +245,7 @@ def parse_feed(xml_bytes, source):
         if title and link:
             items.append({"source": name, "weight": source.get("weight", 1.0), "title": title,
                           "link": link.strip(), "summary": desc if len(desc) <= 400 else desc[:400].rsplit(" ", 1)[0] + "…", "date": date, "image": find_image(it),
-                          "zone": source.get("zone")})
+                          "zone": source.get("zone"), **({"via": source["name"]} if name != source["name"] else {})})
     return items
 
 
@@ -311,24 +311,29 @@ def score(item, now):
     return pts * item["weight"]
 
 
+def version(x):
+    """Lo que el panel necesita de la versión de un medio para mostrarla si el lector desactiva el elegido."""
+    keys = ("source", "title", "link", "summary", "score", "date", "via")  # via: canal por el que llega, si no es el propio medio
+    return {k: x[k] for k in keys if x.get(k) is not None}
+
+
 def build_section(items, now, limit=None):
     """Agrupa las noticias iguales y elige la mejor versión de cada una."""
     groups = cluster(items)
     stories = []
     for g in groups:
         for it in g:
-            it["_score"] = score(it, now)
-        g.sort(key=lambda x: -x["_score"])
-        best, others = g[0], g[1:]
+            it["score"] = round(score(it, now), 2)
+        g.sort(key=lambda x: -x["score"])
+        best = g[0]
         # relevancia: cuántos medios la cubren pesa más que la calidad individual
-        rank = len(g) * 3 + best["_score"]
+        rank = len(g) * 3 + best["score"]
         photo = next((i for i in g if i.get("image")), None)  # la del medio elegido o, si no tiene, la de otro
-        stories.append({"rank": rank, "title": best["title"], "summary": best["summary"], "source": best["source"],
-                        "link": best["link"],
-                        "covered_by": len(g), "date": best["date"].isoformat() if best["date"] else None,
+        versions = [version({**i, "date": i["date"].isoformat() if i["date"] else None}) for i in g]
+        stories.append({"rank": rank, **versions[0], "covered_by": len(g),
                         "image": photo and photo["image"], "image_source": photo and photo["source"],
                         "photos": [(i["image"], i["source"]) for i in g if i.get("image")],
-                        "others": [{"source": o["source"], "title": o["title"], "link": o["link"]} for o in others]})
+                        "others": versions[1:]})
         if best.get("zone"):  # en caso de empate, la zona más concreta
             votes = Counter(i["zone"] for i in g)
             stories[-1]["zone"] = max(ZONES, key=lambda z: votes[z])
@@ -340,6 +345,8 @@ def build_section(items, now, limit=None):
 FOREIGN_URL = re.compile(r"^https?://[^/]+/(?:[^?#]*/)?(internacional|mundo|international)/", re.I)
 FRONT_QUOTA = {"national": 5, "international": 4, "local": 3}  # 12 noticias: llena la cuadrícula
 PER_SECTION = 35  # se ven 9; el resto entra al marcar noticias como leídas o con «Ver más»
+RESERVE = 25  # noticias de más por apartado, para rellenarlo cuando el lector desactiva medios
+PER_FOUND = 8  # noticias de cada fuente encontrada con el buscador, que el lector activa si quiere
 
 
 def split_foreign(national, international):
@@ -361,7 +368,7 @@ def story_similarity(stories):
 def absorb(story, twin):
     """Suma a `story` los medios de `twin`, que cuenta la misma noticia en otra sección."""
     have = {story["source"]} | {o["source"] for o in story["others"]}
-    new = [o for o in [{k: twin[k] for k in ("source", "title", "link")}] + twin["others"] if o["source"] not in have]
+    new = [o for o in [version(twin)] + twin["others"] if o["source"] not in have]
     # El panel reconoce las noticias ya leídas por sus enlaces: se guardan también los que no se muestran.
     shown = {story["link"]} | {o["link"] for o in story["others"] + new}
     links = [twin["link"]] + [o["link"] for o in twin["others"]] + twin.get("also", [])
@@ -475,6 +482,46 @@ def list_sources(section, sources, errors):
     return groups
 
 
+def collect_found(found, now):
+    """Noticias de las fuentes encontradas por el buscador, por apartado, y nombres de las que no responden."""
+    items, failed = {}, set()
+    for name in ("national", "international", "local"):
+        feeds = [s for s in found if (s["group"] if s["group"] in FRONT_QUOTA else "local") == name]
+        feeds = [{**s, "zone": s["group"], "only_places": True} if name == "local" else s for s in feeds]
+        got, errors = collect(feeds, now, zones=name == "local")
+        failed |= {e.split(":")[0] for e in errors}
+        count, items[name] = Counter(), []
+        for i in got:
+            count[i["source"]] += 1
+            if count[i["source"]] <= PER_FOUND:
+                items[name].append(i)
+    items["national"], items["international"] = split_foreign(items["national"], items["international"])
+    sections = {name: build_section(items[name], now) for name in items}
+    sections.update(by_zone(sections.pop("local")))
+    return one_per_story(sections, depth=None), failed
+
+
+def add_found(base, found, threshold=0.32):
+    """Une a cada noticia del panel las versiones de las fuentes encontradas (`more`) y devuelve las que no tenían pareja."""
+    extra = [(name, s) for name, stories in found.items() for s in stories]
+    vecs = [group_vec(s) for s in base] + [group_vec(s) for _, s in extra]
+    df = Counter(w for v in vecs for w in v)
+    idf = {w: math.log((len(vecs) + 1) / (c + 0.5)) + 1 for w, c in df.items()}
+    links = {v["link"]: s for s in base for v in [s] + s["others"]}
+    alone = {name: [] for name in found}
+    for (name, s), v in zip(extra, vecs[len(base):]):
+        twin = links.get(s["link"])
+        if twin is None and base:
+            best, k = max((cosine(v, vecs[k], idf), k) for k in range(len(base)))
+            twin = base[k] if best >= threshold else None
+        if twin is None:
+            alone[name].append(s)
+        else:
+            have = {x["source"] for x in [twin] + twin["others"] + twin.get("more", [])}
+            twin["more"] = twin.get("more", []) + [x for x in [version(s)] + s["others"] if x["source"] not in have]
+    return alone
+
+
 def main():
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
@@ -491,8 +538,16 @@ def main():
     stories.update(by_zone(stories.pop("local")))
     front, rest = take_front(one_per_story(stories))
     out["sections"] = {"front": front, **{name: s[:PER_SECTION] for name, s in rest.items()}}
-    shown = [s for section in out["sections"].values() for s in section]
-    with ThreadPoolExecutor(24) as pool:
+    out["reserve"] = {name: s[PER_SECTION:PER_SECTION + RESERVE] for name, s in rest.items()}
+    shown = [s for group in ("sections", "reserve") for section in out[group].values() for s in section]
+    path = ROOT / "found.json"
+    found = json.loads(path.read_text(encoding="utf-8"))["sources"] if path.exists() else []
+    stories, failed = collect_found(found, now)
+    out["extra"] = add_found(shown, stories)
+    out["found"] = [{**{k: s[k] for k in ("name", "group", "home", "added")},
+                     **({"failed": True} if s["name"] in failed else {})} for s in found]
+    shown += [s for section in out["extra"].values() for s in section]
+    with ThreadPoolExecutor(48) as pool:
         list(pool.map(sharpen, shown))
     for s in shown:
         del s["rank"], s["photos"]
