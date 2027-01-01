@@ -109,6 +109,13 @@
       "name": "Maldita.es",
       "url": "https://maldita.es/feed/",
       "weight": 1.0
+    },
+    {
+      "name": "RTVE",
+      "url": "https://www.rtve.es/sitemaps/sitemaps-news.xml",
+      "weight": 1.0,
+      "sitemap": true,
+      "path": "rtve\\.es/noticias/"
     }
   ],
   "international": [
@@ -340,6 +347,14 @@
       "name": "Europa Press Catalunya",
       "url": "https://www.europapress.es/rss/rss.aspx?ch=00056",
       "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "RTVE Catalunya",
+      "url": "https://www.rtve.es/sitemaps/sitemaps-news.xml",
+      "weight": 1.0,
+      "sitemap": true,
+      "path": "rtve\\.es/catalunya/",
       "only_places": true
     }
   ]

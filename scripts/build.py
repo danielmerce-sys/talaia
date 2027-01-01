@@ -249,6 +249,36 @@ def parse_feed(xml_bytes, source):
     return items
 
 
+def parse_sitemap(xml_bytes, source):
+    """Noticias del mapa web que un medio publica para los buscadores (formato de Google News), si no tiene RSS."""
+    items = []
+    for u in ET.fromstring(xml_bytes):
+        g = {e.tag.rpartition("}")[2]: (e.text or "").strip() for e in u.iter()}
+        if g.get("title") and re.search(source.get("path", ""), g.get("loc", "")):
+            items.append({"source": source["name"], "weight": source.get("weight", 1.0), "title": clean(g["title"]), "link": g["loc"],
+                          "summary": "", "date": parse_date(g.get("publication_date")), "image": None, "zone": source.get("zone")})
+    return items
+
+
+def complete(item):
+    """Añade lo que el mapa web no trae: resumen, foto y sección, de la cabecera del propio artículo."""
+    try:
+        page = download(item["link"], 200_000).decode("utf-8", "replace")
+    except Exception:
+        return
+    meta = {}
+    for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
+        name, content = (re.search(rf"\b{k}=([\"'])(.*?)\1", tag, re.S) for k in ("(?:name|property)", "content"))
+        if name and content:
+            meta.setdefault(name[2].lower(), clean(unescape(content[2])))
+    summary = meta.get("description", "")
+    item["summary"] = summary if norm(summary) != norm(item["title"]) else ""
+    image = meta.get("og:image", "")
+    item["image"] = re.sub(r"^http:", "https:", image) if image.startswith("http") else None
+    item["foreign"] = bool(re.search(r"\b(mundo|internacional)\b", norm(meta.get("rtve.cat_principal", ""))))
+    item["_cat"] = meta.get("rtve.cat_principal")
+
+
 def fetch(source, timeout=20, retry=True):
     req = urllib.request.Request(source["url"], headers={"User-Agent": "DailyNewsPanel/1.0"})
     try:
@@ -351,10 +381,11 @@ PER_FOUND = 8  # noticias de cada fuente encontrada con el buscador, que el lect
 
 def split_foreign(national, international):
     """Pasa a internacional las noticias que las portadas nacionales publican en esa sección."""
-    moved = [i for i in national if FOREIGN_URL.match(i["link"])]
+    foreign = lambda i: i.get("foreign") or FOREIGN_URL.match(i["link"])
+    moved = [i for i in national if foreign(i)]
     seen = {i["link"] for i in international} | {(i["source"], norm(i["title"])) for i in international}
     extra = [i for i in moved if i["link"] not in seen and (i["source"], norm(i["title"])) not in seen]
-    return [i for i in national if not FOREIGN_URL.match(i["link"])], international + extra
+    return [i for i in national if not foreign(i)], international + extra
 
 
 def story_similarity(stories):
@@ -447,7 +478,7 @@ def collect(sources, now, hours=30, zones=False):
         feeds = [(s, pool.submit(fetch, s)) for s in sources]
     for s, feed in feeds:
         try:
-            got = parse_feed(feed.result(), s)
+            got = (parse_sitemap if s.get("sitemap") else parse_feed)(feed.result(), s)
         except Exception as e:
             errors.append(f"{s['name']}: {e}")
             continue
@@ -455,6 +486,10 @@ def collect(sources, now, hours=30, zones=False):
         if not got or (dates and now - max(dates) > timedelta(days=7)):
             errors.append(f"{s['name']}: la fuente responde pero no publica noticias recientes")
             continue
+        if s.get("sitemap"):
+            got = [i for i in got if i["date"] and now - i["date"] <= timedelta(hours=hours)][:MAX_PER_SOURCE]
+            with ThreadPoolExecutor(8) as pool:
+                list(pool.map(complete, got))
         if s.get("only_places"):
             got = [i for i in got if is_local(i)]
         if s.get("per_item_source"):
