@@ -323,12 +323,6 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/gaza.webp",
 "foreign": false
 },
-"https://efe.com/mundo/2027-01-01/maria-corina-machado-liberacion-venezuela-convocatoria-marchas/": {
-"free": true,
-"summary": "La opositora venezolana María Corina Machado aseguró que 2027 será el año de \"la liberación\" y convocó marchas el próximo 23 de enero.",
-"image": "https://efe.com/wp-content/uploads/2027/01/Maria_Corina_Machado.webp",
-"foreign": false
-},
 "https://efe.com/mundo/2027-01-01/muertos-heridos-atentado-explosivos-colombia-pamplona/": {
 "free": true,
 "summary": "Al menos dos civiles murieron y varias personas más resultaron heridas por un atentado con explosivos, el primero de 2027 en Colombia.",
@@ -345,6 +339,12 @@
 "free": true,
 "summary": "Ucrania atacó con drones y artillería la región fronteriza de Kursk pese a la tregua pactada entre Kiev y Moscú por Año Nuevo.",
 "image": "https://efe.com/wp-content/uploads/2027/01/tregua.webp",
+"foreign": false
+},
+"https://efe.com/mundo/2027-01-01/suiza-homenajea-victimas-crans-montana-en-el-primer-aniversario/": {
+"free": true,
+"summary": "Una solemne y emotiva ceremonia conmemoró este viernes el primer aniversario del incendio del bar Le Constellation de Crans-Montana,",
+"image": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/crans.webp?fit=900%2C600&ssl=1",
 "foreign": false
 },
 "https://efe.com/navarra/2027-01-01/irai-primer-nacimiento-de-2027-en-la-sanidad-publica-navarra/": {
@@ -600,36 +600,6 @@
 "free": true
 },
 "https://www.elconfidencial.com/espana/cataluna/2027-01-01/rave-no-autorizada-lleida-mossos-1tna-1tps_4497088/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/ano-europa-su-guerra-a-la-vuelta-esquina-debemos-prepararnos-lo-peor_4496808/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/atentado-explosivos-batallon-pamplona-colombia-1tps_4497072/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/avalanchas-cachemira-muertos-rescatados-1tps_4497084/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/heridos-explosion-fuegos-artificiales-montataire-1tps_4496917/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/iran-reunion-seguridad-regional-1tps_4496927/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/machado-convoca-movilizacion-venezuela-elecciones-1tps_4497096/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/muere-hombre-accidente-pirotecnia-paises-bajos-1tps_4496918/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/rusia-ucrania-violaciones-tregua-ano-nuevo-1tps_4496980/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/trump-iran-ataques-guerra-1tps_4496923/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/europa/2027-01-01/tormenta-eric-francia-cortes-electricidad-1tps_4497129/": {
 "free": true
 },
 "https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html": {
@@ -1112,6 +1082,12 @@
 "https://www.lavanguardia.com/vivo/longevity/20270101/11711023/chapuzones-invierno-partir-60-anos-solemos-15-20-minutos-agua-balsamo-suelo-pillar-ningun-virus.html": {
 "free": false
 },
+"https://www.publico.es/culturas/arte/claudia-pages-artista-izquierda-espanola-pecado-hablar-siempre-moral.html": {
+"free": false,
+"summary": "Tras representar a Catalunya en la Bienal de Venecia, la creadora presenta Buffer Studies en la galería madrileña Travesía Cuatro, donde explora las relaciones entre el poder, la arquitectura y la ...",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2026/12/22/6b2ab02573dba.jpeg",
+"foreign": false
+},
 "https://www.publico.es/culturas/cine-tv/cosecha-26-cine-espanol-firma-ano-pelicula-espera-incertidumbre-llegada-pp-vox.html": {
 "free": false,
 "summary": "Taquillas de récord, presencia inédita en festivales y premios por todo el mundo, el cine español celebra su buen estado de salud con 'La bola negra' como máximo exponente y el miedo a Vox en el ho...",
@@ -1160,6 +1136,12 @@
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37d48293815.jpeg",
 "foreign": false
 },
+"https://www.publico.es/mira/estrenos-ver-enero-2027-netflix-prime-video-disney-hbo-max-apple-tv.html": {
+"free": false,
+"summary": "El primer mes del año llega cargadísimo de novedades en las plataformas de streaming, estos son los 18 títulos más destacados.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2026/12/29/6b33fc3d77cb5.jpeg",
+"foreign": false
+},
 "https://www.publico.es/politica/llegada-feijoo-moncloa-municipales-alianca-acecho-abren-nuevo-ciclo-politico-catalunya.html": {
 "free": false,
 "summary": "Illa pretende explorar una negociación con Feijóo para calibrar si hay margen para una nueva financiación para Catalunya mientras protege el autogobierno, con el objetivo de agotar la legislatura.",
@@ -1182,6 +1164,12 @@
 "free": true,
 "summary": "Dos niñas nacidas en La Palma y Tenerife figuran entre los bebés con mayor peso al nacer: más de 3,8 kilos.",
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37b0401d106.jpeg",
+"foreign": false
+},
+"https://www.publico.es/sociedad/redes-cada-vez-sociales-algoritmos-sustituyen-amigos-contenidos-desconocidos-ia.html": {
+"free": false,
+"summary": "Las plataformas que nacieron para conectarnos con nuestros amigos recomiendan cada vez más los contenido de cuentas que no seguimos, pero que el algoritmo cree que pueden interesarnos....",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37746193e48.jpeg",
 "foreign": false
 },
 "https://www.rtve.es/noticias/20261231/ano-nuevo-2027-mundo-celebraciones-fotos/17380170.shtml": {
@@ -1238,12 +1226,6 @@
 "image": "https://img.rtve.es/n/17369953?w=1200",
 "foreign": false
 },
-"https://www.rtve.es/noticias/20270101/52-mujeres-asesinadas-espana-balance-2026/17380911.shtml": {
-"free": true,
-"summary": "Se rompe la tendencia descendente de los últimos años con 49 mujeres asesinadas en 2024 y 48 en 2025",
-"image": "https://img.rtve.es/n/17380911?w=1200",
-"foreign": false
-},
 "https://www.rtve.es/noticias/20270101/alina-fernandez-hija-discola-fidel-batalla-imperialismo-perdio-cuba-acepten-derrota/17380849.shtml": {
 "free": true,
 "summary": "Entrevista a Alina Fernández, la hija díscola de Fidel Castro, que vive exiliada en Miami. Pide a las autoridades en la isla que admitan su derrota.",
@@ -1268,23 +1250,11 @@
 "image": "https://img.rtve.es/n/17377985?w=1200",
 "foreign": false
 },
-"https://www.rtve.es/noticias/20270101/concierto-ano-nuevo-2027-directo-viena-filarmonica-video/17377496.shtml": {
-"free": true,
-"summary": "El Concierto de Año Nuevo de la Orquesta Filarmónica de Viena ha dado la bienvenida a 2027 por primera vez bajo la batuta de Tugán Sójiev",
-"image": "https://img.rtve.es/n/17377496?w=1200",
-"foreign": false
-},
 "https://www.rtve.es/noticias/20270101/concierto-ano-nuevo-no-terminado/17377363.shtml": {
 "free": true,
 "summary": "Martín Llade repasa sus 10 años comentando el Concierto de Año Nuevo en RTVE recordando a unos de sus antecesores y referentes, José Luis Pérez de Arteaga",
 "image": "https://img.rtve.es/n/17377363?w=1200",
 "foreign": false
-},
-"https://www.rtve.es/noticias/20270101/conversar-leon-tolstoi-gracias-inteligencia-artificial/17374488.shtml": {
-"free": true,
-"summary": "Un 'chatbot' ofrece la posibilidad de hacerle preguntas al escritor ruso. La voz que responde la grabó el propio Tolstói con un gramófono de Thomas Edison",
-"image": "https://img.rtve.es/n/17374488?w=1200",
-"foreign": true
 },
 "https://www.rtve.es/noticias/20270101/cuba-revolucion-desafio-imperio-atrapada-suenos-promesas/17377671.shtml": {
 "free": true,
@@ -1304,46 +1274,10 @@
 "image": "https://img.rtve.es/n/17380227?w=1200",
 "foreign": true
 },
-"https://www.rtve.es/noticias/20270101/making-off-resumen-2026-carlos-del-amor/17381132.shtml": {
-"free": true,
-"summary": "Repeticiones, bromas y tres camiones de atrezo en Tabacalera antes de dar paso al orgullo por el deporte español y al apoyo a la selección.",
-"image": "https://img.rtve.es/n/17381132?w=1200",
-"foreign": false
-},
-"https://www.rtve.es/noticias/20270101/menos-15-muertos-gaza-primer-ataque-israel-franja-2027/17381047.shtml": {
-"free": true,
-"summary": "Siete de los asesinados eran miembros de una misma familia. Entre los fallecidos hay al menos dos menores y una mujer.",
-"image": "https://img.rtve.es/n/17381047?w=1200",
-"foreign": true
-},
-"https://www.rtve.es/noticias/20270101/papa-leon-xvi-afirma-culto-poder-aceleracion-tecnologica-no-dan-salvacion/17381049.shtml": {
-"free": true,
-"summary": "El papa celebra la misa de Año Nuevo en el Vaticano en medio de la Jornada Mundial de la Paz",
-"image": "https://img.rtve.es/n/17381049?w=1200",
-"foreign": true
-},
-"https://www.rtve.es/noticias/20270101/primeros-bebes-2027-espana/17380937.shtml": {
-"free": true,
-"summary": "",
-"image": "https://img.rtve.es/n/17380937?w=1200",
-"foreign": false
-},
 "https://www.rtve.es/noticias/20270101/raul-castro-reaparece-tras-ataque-eeuu-cuba/17380867.shtml": {
 "free": true,
 "summary": "Raúl Castro ha enviado su primer mensaje tras el ataque estadounidense a La Habana, mientras Trump endurece su presión sobre Cuba",
 "image": "https://img.rtve.es/n/17380867?w=1200",
-"foreign": true
-},
-"https://www.rtve.es/noticias/20270101/riders-huelga-ano-nuevo-condiciones-laborales-dignas/17380890.shtml": {
-"free": true,
-"summary": "CCOO y CGT reclaman condiciones laborales dignas. Ya convocaron un paro el Día de Navidad en todo el sector del reparto de comida a domicilio",
-"image": "https://img.rtve.es/n/17380890?w=1200",
-"foreign": false
-},
-"https://www.rtve.es/noticias/20270101/rusia-ucrania-acusan-mutuamente-violar-alto-fuego-segundo-dia-tregua-ano-nuevo/17380938.shtml": {
-"free": true,
-"summary": "Kiev denuncia ataques rusos que han dejado seis muertos y Rusia bombardeos sobre la región fronteriza de Kursk.",
-"image": "https://img.rtve.es/n/17380938?w=1200",
 "foreign": true
 },
 "https://www.rtve.es/noticias/20270101/sube-baja-economia-impuestos-2027/17372377.shtml": {
@@ -1351,12 +1285,6 @@
 "summary": "Aumentarán las pensiones y el salario de los funcionarios, pero también las cotizaciones. El foco sigue en la vivienda, con los tipos de interés al alza",
 "image": "https://img.rtve.es/n/17372377?w=1200",
 "foreign": false
-},
-"https://www.rtve.es/noticias/20270101/suiza-homenajea-victimas-crans-montana-primer-aniversario-tragedia/17381169.shtml": {
-"free": true,
-"summary": "Las autoridades homenajean a las 41 víctimas del incendio, por el que están imputadas 17 personas.",
-"image": "https://img.rtve.es/n/17381169?w=1200",
-"foreign": true
 },
 "https://www.rtve.es/noticias/20270101/tarifa-regulada-gas-sube-enero/17378672.shtml": {
 "free": true,
@@ -1386,12 +1314,6 @@
 "free": true,
 "summary": "De Los García a las colas en los bancos: así explicó TVE la llegada del euro y el adiós a la peseta en sus primeros informativos y reportajes del año 2002.",
 "image": "https://img.rtve.es/n/17377156?w=1200",
-"foreign": false
-},
-"https://www.rtve.es/noticias/20270101/videojuegos-2027-ano-del-regreso-franquicias-como-fable-final-fantasy-god-of-war-kingdom-hearts/17380168.shtml": {
-"free": true,
-"summary": "En 2027 regresan grandes franquicias del videojuego como 'Fable', 'Final Fantasy', 'God of War' y 'Kingdom Hearts', junto a nuevas propuestas y remakes",
-"image": "https://img.rtve.es/n/17380168?w=1200",
 "foreign": false
 },
 "https://www.vozpopuli.com/altavoz/cultura/concierto-ano-nuevo-en-viena-2027-a-que-hora-es-programa-completo-y-donde-ver-en-television.html": {
