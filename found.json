@@ -1,0 +1,100 @@
+{
+ "sources": [
+  {
+   "name": "OkDiario",
+   "url": "https://okdiario.com/feed",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://okdiario.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "The New Barcelona Post",
+   "url": "https://www.thenewbarcelonapost.com/uploads/feeds/feed_the-new-barcelona-post_ca.xml",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://www.thenewbarcelonapost.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "La Ciutat",
+   "url": "https://laciutat.cat/uploads/feeds/feed_laciutat_ca.xml",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://laciutat.cat",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Elplural.com",
+   "url": "https://www.elplural.com/uploads/feeds/feed_elplural_es.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.elplural.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Telemadrid",
+   "url": "https://www.telemadrid.es/rss/",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.telemadrid.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Barcelona Secreta",
+   "url": "https://barcelonasecreta.com/feed/",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://barcelonasecreta.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Independent en Español",
+   "url": "https://www.independentespanol.com/rss",
+   "weight": 1.0,
+   "group": "international",
+   "home": "https://www.independentespanol.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Qué.es",
+   "url": "https://www.que.es/feed/",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://www.que.es",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "MUNDIARIO",
+   "url": "https://www.mundiario.com/rss/",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.mundiario.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Metrópoli",
+   "url": "https://www.metropoliabierta.cat/rss/",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://www.metropoliabierta.cat",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Barna Diario",
+   "url": "https://barnadiario.com/feed/",
+   "weight": 1.0,
+   "group": "barcelona",
+   "home": "https://barnadiario.com",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "La Voz de Galicia",
+   "url": "https://www.lavozdegalicia.es/index.xml",
+   "weight": 1.0,
+   "group": "national",
+   "home": "https://www.lavozdegalicia.es",
+   "added": "2027-01-01"
+  }
+ ]
+}
