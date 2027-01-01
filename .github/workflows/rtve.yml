@@ -1,0 +1,10 @@
+name: Prueba RTVE
+on:
+  push:
+    branches: [prueba-rtve]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash probe.sh
