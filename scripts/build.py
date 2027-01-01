@@ -253,32 +253,64 @@ def parse_sitemap(xml_bytes, source):
     """Noticias del mapa web que un medio publica para los buscadores (formato de Google News), si no tiene RSS."""
     items = []
     for u in ET.fromstring(xml_bytes):
-        g = {e.tag.rpartition("}")[2]: (e.text or "").strip() for e in u.iter()}
+        g = {}
+        for e in u.iter():
+            ns, _, tag = e.tag.rpartition("}")
+            g.setdefault(("image_" if ns.endswith("sitemap-image/1.1") else "") + tag, (e.text or "").strip())
         if g.get("title") and re.search(source.get("path", ""), g.get("loc", "")):
             items.append({"source": source["name"], "weight": source.get("weight", 1.0), "title": clean(g["title"]), "link": g["loc"],
-                          "summary": "", "date": parse_date(g.get("publication_date")), "image": None, "zone": source.get("zone")})
+                          "summary": "", "date": parse_date(g.get("publication_date")), "image": g.get("image_loc") or None,
+                          "zone": source.get("zone")})
     return items
 
 
-def complete(item):
-    """Añade lo que el mapa web no trae: resumen, foto y sección, de la cabecera del propio artículo."""
-    try:
-        page = download(item["link"], 200_000).decode("utf-8", "replace")
-    except Exception:
-        return
-    meta = {}
-    for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
-        name, content = (re.search(rf"\b{k}=([\"'])(.*?)\1", tag, re.S) for k in ("(?:name|property)", "content"))
-        if name and content:
-            meta.setdefault(name[2].lower(), clean(unescape(content[2])))
-    summary = meta.get("description", "")
-    item["summary"] = summary if len(summary) > 30 and norm(summary) != norm(item["title"]) else ""
-    image = meta.get("og:image", "")
-    item["image"] = re.sub(r"^http:", "https:", image) if image.startswith("http") else None
-    rtve = re.search(r"rtve\.es/.*/(\d+)\.shtml", item["link"])
-    if item["image"] and rtve:  # la misma foto en un tamaño de móvil: el original pesa más de 1 MB
-        item["image"] = f"https://img.rtve.es/n/{rtve[1]}?w=1200"
-    item["foreign"] = bool(re.search(r"\b(mundo|internacional)\b", norm(meta.get("rtve.cat_principal", ""))))
+# Lo que el medio declara en el artículo cuando no se puede leer entero sin pagar.
+PAID = re.compile(r"isAccessibleForFree[\"']?\s*:\s*[\"']?false|paywall--in-content|"
+                  r"content_tier[\"'][^>]{0,40}content=[\"'](locked|metered)|content=[\"'](locked|metered)[\"'][^>]{0,40}content_tier", re.I)
+# Medios de suscripción: no entran ni a través de Google Noticias ni del buscador de fuentes.
+PAID_MEDIA = re.compile(r"^(el mundo|abc|ara|diari ara|infolibre|(the )?new york times.*|el periodico.*|expansion|el economista|"
+                        r"diario de sevilla|la voz de galicia|heraldo.*|el correo|diario vasco|el diario vasco|ultima hora)$")
+ARTICLES = {}  # artículos ya abiertos, por dirección, para no volver a pedirlos en cada actualización
+CACHE, SEEN = ROOT / "articles.json", set()
+
+
+def read_article(item, source):
+    """Abre el artículo una sola vez y apunta si es gratuito y, si el medio no tiene RSS, su resumen, foto y sección."""
+    page = download(item["link"], 3_000_000, timeout=12).decode("utf-8", "replace")
+    found = {"free": not re.search(source["paid"], page) if source.get("paid") else not PAID.search(page)}
+    if source.get("sitemap"):
+        meta = {}
+        for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
+            name, content = (re.search(rf"\b{k}=([\"'])(.*?)\1", tag, re.S) for k in ("(?:name|property)", "content"))
+            if name and content:
+                meta.setdefault(name[2].lower(), clean(unescape(content[2])))
+        summary, image = meta.get("description", ""), meta.get("og:image", "")
+        found["summary"] = summary if len(summary) > 30 and norm(summary) != norm(item["title"]) else ""
+        rtve = re.search(r"rtve\.es/.*/(\d+)\.shtml", item["link"])
+        if image.startswith("http"):  # en RTVE, la misma foto en un tamaño de móvil: el original pesa más de 1 MB
+            found["image"] = f"https://img.rtve.es/n/{rtve[1]}?w=1200" if rtve else re.sub(r"^http:", "https:", image)
+        found["foreign"] = bool(re.search(r"\b(mundo|internacional)\b", norm(meta.get("rtve.cat_principal", ""))))
+    return found
+
+
+def open_articles(items, source):
+    """Completa las noticias con lo que dice cada artículo y quita las de pago. Las que no se pueden comprobar esperan."""
+    SEEN.update(i["link"] for i in items)
+    delay, todo = source.get("delay", 0), [i for i in items if i["link"] not in ARTICLES]
+
+    def visit(item):
+        try:
+            ARTICLES[item["link"]] = read_article(item, source)
+        except Exception:
+            pass
+        time.sleep(delay)
+    # Si el medio pide espaciar las visitas, se abren pocos artículos en cada actualización.
+    with ThreadPoolExecutor(1 if delay else 4) as pool:
+        list(pool.map(visit, todo[:6] if delay else todo))
+    for i in items:
+        i.update({k: v for k, v in ARTICLES.get(i["link"], {}).items() if k != "free" and v})
+    known = lambda i: ARTICLES.get(i["link"], {"free": not source.get("mixed")})
+    return [i for i in items if known(i)["free"]]
 
 
 def fetch(source, timeout=20, retry=True):
@@ -488,20 +520,18 @@ def collect(sources, now, hours=30, zones=False):
         if not got or (dates and now - max(dates) > timedelta(days=7)):
             errors.append(f"{s['name']}: la fuente responde pero no publica noticias recientes")
             continue
-        if s.get("sitemap"):
-            got = [i for i in got if i["date"] and now - i["date"] <= timedelta(hours=hours)][:MAX_PER_SOURCE]
-            with ThreadPoolExecutor(8) as pool:
-                list(pool.map(complete, got))
         if s.get("only_places"):
             got = [i for i in got if is_local(i)]
         if s.get("per_item_source"):
-            got = [i for i in got if not NOT_NEWS.search(norm(i["title"] + " " + i["source"]))]
+            got = [i for i in got if not NOT_NEWS.search(norm(i["title"] + " " + i["source"]))
+                   and not PAID_MEDIA.search(norm(i["source"]))]
         for i in got:
             i["zone"] = zone_of(i) if zones else None
         limit = lambda i: timedelta(hours=ZONE_HOURS[i["zone"]] if zones else hours)
         got = [i for i in got if i["date"] is None or timedelta(hours=-1) <= now - i["date"] <= limit(i)]
         seen = {i["link"] for i in items} | {norm(i["title"]) for i in items}
-        items += [i for i in got if i["link"] not in seen and norm(i["title"]) not in seen][:MAX_PER_SOURCE]
+        got = [i for i in got if i["link"] not in seen and norm(i["title"]) not in seen][:MAX_PER_SOURCE]
+        items += open_articles(got, s) if s.get("sitemap") or s.get("mixed") else got
     return items, errors
 
 
@@ -562,6 +592,8 @@ def add_found(base, found, threshold=0.32):
 def main():
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
+    if CACHE.exists():
+        ARTICLES.update(json.loads(CACHE.read_text(encoding="utf-8")))
     out = {"generated": now.isoformat(), "sections": {}, "sources": {}, "errors": []}
     items = {}
     for name in ("national", "international", "local"):
@@ -589,6 +621,8 @@ def main():
     for s in shown:
         del s["rank"], s["photos"]
         s.pop("zone", None)
+    # Solo se recuerdan los artículos que los medios siguen anunciando.
+    CACHE.write_text(json.dumps({u: ARTICLES[u] for u in sorted(ARTICLES) if u in SEEN}, ensure_ascii=False, indent=0), encoding="utf-8")
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "data.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     for e in out["errors"]:
