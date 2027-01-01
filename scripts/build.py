@@ -313,8 +313,8 @@ def score(item, now):
 
 def version(x):
     """Lo que el panel necesita de la versión de un medio para mostrarla si el lector desactiva el elegido."""
-    v = {k: x[k] for k in ("source", "title", "link", "summary", "score", "date")}
-    return {**v, **({"via": x["via"]} if x.get("via") else {})}  # canal por el que llega, si no es el propio medio
+    keys = ("source", "title", "link", "summary", "score", "date", "via")  # via: canal por el que llega, si no es el propio medio
+    return {k: x[k] for k in keys if x.get(k) is not None}
 
 
 def build_section(items, now, limit=None):
