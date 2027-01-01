@@ -24,7 +24,6 @@ class T(unittest.TestCase):
         self.assertEqual(top["source"], "A")
         self.assertEqual(top["covered_by"], 2)
         self.assertEqual(top["others"][0]["source"], "B")
-        self.assertIn("sensacionalista", top["why"])
         self.assertEqual(len(stories), 2)
 
     def test_media_title_does_not_replace_headline(self):

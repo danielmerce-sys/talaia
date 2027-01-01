@@ -2,7 +2,7 @@
 """Genera docs/data.json: agrupa noticias iguales de distintos medios y elige la mejor.
 
 Solo usa la librería estándar (coste cero). Los criterios de elección son
-explícitos para poder explicar al lector por qué se eligió cada noticia.
+fijos y están en `score`.
 """
 import gzip, json, math, re, sys, time, unicodedata, urllib.error, urllib.request, zlib
 import xml.etree.ElementTree as ET
@@ -298,49 +298,17 @@ def cluster(items, threshold=0.38):
 
 
 def score(item, now):
-    """Devuelve (puntuación, lista de motivos legibles)."""
-    pts, why = 0.0, {}
+    """Puntuación de la versión de un medio: detalle, datos, titular claro y sobrio, y frescura."""
     t, s = item["title"], item["summary"]
-    ln = len(s)
-    detail = min(ln / 300, 1.0)
-    pts += 3 * detail
-    why["detalle"] = detail
-    nums = len(re.findall(r"\d", t + " " + s)) > 0
-    pts += 1 if nums else 0
-    why["datos"] = nums
-    sens = bool(CLICKBAIT.search(norm(t))) or t.count("!") > 0 or t.count("?") > 1 or \
+    pts = 3 * min(len(s) / 300, 1.0)
+    pts += 1 if re.search(r"\d", t + " " + s) else 0
+    sensational = bool(CLICKBAIT.search(norm(t))) or t.count("!") > 0 or t.count("?") > 1 or \
         sum(w.isupper() and len(w) > 3 for w in t.split()) > 1
-    pts -= 2 if sens else 0
-    why["sensacionalismo"] = sens
-    good_len = 40 <= len(t) <= 120
-    pts += 1 if good_len else 0
-    why["titular_claro"] = good_len
+    pts -= 2 if sensational else 0
+    pts += 1 if 40 <= len(t) <= 120 else 0
     age = (now - item["date"]).total_seconds() / 3600 if item["date"] else 24
-    fresh = max(0.0, 1 - age / 24)
-    pts += 1.5 * fresh
-    pts *= item["weight"]
-    return pts, why
-
-
-def explain(best, why, others):
-    parts = []
-    if why["detalle"] >= 0.6:
-        parts.append("ofrece un resumen más completo")
-    if why["datos"]:
-        parts.append("incluye datos concretos")
-    if why["titular_claro"] and not why["sensacionalismo"]:
-        parts.append("tiene un titular claro y sobrio")
-    if not parts:
-        parts.append("fue la versión mejor valorada según nuestros criterios")
-    txt = f"Elegimos {best['source']} porque " + ", ".join(parts) + "."
-    if others:
-        sens = [o["source"] for o in others if o["_why"]["sensacionalismo"]]
-        if sens:
-            txt += " " + ", ".join(sens[:3]) + (" usa" if len(sens) == 1 else " usan") + " un tono más sensacionalista."
-        weak = [o["source"] for o in others if o["_why"]["detalle"] < 0.3]
-        if weak:
-            txt += " " + ", ".join(weak[:3]) + " aporta" + ("" if len(weak) == 1 else "n") + " menos detalle."
-    return txt
+    pts += 1.5 * max(0.0, 1 - age / 24)
+    return pts * item["weight"]
 
 
 def build_section(items, now, limit=None):
@@ -349,14 +317,14 @@ def build_section(items, now, limit=None):
     stories = []
     for g in groups:
         for it in g:
-            it["_score"], it["_why"] = score(it, now)
+            it["_score"] = score(it, now)
         g.sort(key=lambda x: -x["_score"])
         best, others = g[0], g[1:]
         # relevancia: cuántos medios la cubren pesa más que la calidad individual
         rank = len(g) * 3 + best["_score"]
         photo = next((i for i in g if i.get("image")), None)  # la del medio elegido o, si no tiene, la de otro
         stories.append({"rank": rank, "title": best["title"], "summary": best["summary"], "source": best["source"],
-                        "link": best["link"], "why": explain(best, best["_why"], others),
+                        "link": best["link"],
                         "covered_by": len(g), "date": best["date"].isoformat() if best["date"] else None,
                         "image": photo and photo["image"], "image_source": photo and photo["source"],
                         "photos": [(i["image"], i["source"]) for i in g if i.get("image")],

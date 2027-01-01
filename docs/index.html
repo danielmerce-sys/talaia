@@ -466,8 +466,6 @@ function card(s, i) {
   oth?.setAttribute('aria-label', 'Ver la noticia en otros medios: ' + n);
   oth?.addEventListener('click', () => show('La misma noticia en otros medios',
     el('ul', {}, s.others.map(o => el('li', {}, el('b', {textContent: o.source}), link(o.link, o.title))))));
-  const why = el('button', {class: 'why', textContent: '¿Por qué?'});
-  why.addEventListener('click', () => show('¿Por qué esta noticia?', el('p', {textContent: s.why})));
   const done = el('button', {class: 'done', textContent: 'Leída', title: 'Marcar leída'});
   done.addEventListener('click', () => markRead(s, art));
   swipe(art, s);
@@ -482,7 +480,7 @@ function card(s, i) {
     el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? el('span', {textContent: when}) : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null),
     el('h3', {}, link(s.link, s.title)),
     sum,
-    el('div', {class: 'actions'}, oth, why, done, star)));
+    el('div', {class: 'actions'}, oth, done, star)));
   return art;
 }
 const open = new Set(); // apartados con «Ver más» pulsado
