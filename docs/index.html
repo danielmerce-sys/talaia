@@ -62,7 +62,7 @@ article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
 .saved a{display:block;margin-top:3px;color:var(--fg);font-weight:600;line-height:1.35;text-decoration:none}
 .pill{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 11px;white-space:nowrap;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--fg);font-size:.86rem}
 .pill svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}.pill.on svg{fill:#e0a100;stroke:#e0a100}
-.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}.syncinfo .lnk+.lnk{margin-left:20px}.tip{color:var(--fg)}.sheet .syncinfo ul{margin:6px 0 4px}.sheet .syncinfo li{border:0;padding:3px 0 3px 16px;color:var(--fg);position:relative}.syncinfo li::before{content:'';position:absolute;left:1px;top:.72em;width:7px;height:7px;border-radius:50%;background:#2fa866}
+.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}.syncinfo .lnk+.lnk{margin-left:20px}.tip{color:var(--fg)}.sheet .syncinfo ul{margin:6px 0 4px}.syncinfo li{display:flex;gap:12px;align-items:center}.syncinfo li span{flex:1}.syncinfo li .lnk{flex:none;padding:8px 0}.sheet .syncinfo li{border:0;padding:3px 0 3px 16px;color:var(--fg);position:relative}.syncinfo li::before{content:'';position:absolute;left:1px;top:.72em;width:7px;height:7px;border-radius:50%;background:#2fa866}
 @media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
@@ -330,7 +330,8 @@ async function sync() {
     const key = l => l.map(e => e.id).sort().join();
     const nextRead = next.filter(e => !isFavEntry(e) && !isMediaEntry(e) && !isDeviceEntry(e)), nextMedia = next.filter(isMediaEntry), newMedia = key(nextMedia) !== key(media), changed = key(nextRead) !== key(read);
     read = nextRead; favs = next.filter(isFavEntry); saveRead(); saveFavs(); media = nextMedia; save(MEDIA, media); syncState = 'ok';
-    devices = next.filter(isDeviceEntry).filter((e, i, all) => all.findIndex(o => deviceOf(o) === deviceOf(e)) === i); save('dispositivos', devices);
+    devices = next.filter(isDeviceEntry).filter((e, i, all) => all.findIndex(o => deviceOf(o) === deviceOf(e)) === i)
+      .map(e => ({...e, ids: next.filter(o => isDeviceEntry(o) && deviceOf(o) === deviceOf(e)).map(o => o.id)})); save('dispositivos', devices);
     if (newMedia && data) { mediaChanged = true; applyMedia(); }
     else if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
     if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
@@ -563,7 +564,16 @@ function syncInfo() {
   });
   const tip = el('div', {class: 'tip'});
   return el('div', {class: 'syncinfo'}, el('div', {textContent: state}),
-    syncState === 'ok' && others.length ? el('ul', {}, el('li', {textContent: `${named(all.at(-1))} · este`}), others.map(d => el('li', {textContent: `${named(d)} · visto ${when(d.at)}`}))) : null, share, pin, tip);
+    syncState === 'ok' && others.length ? el('ul', {}, el('li', {textContent: `${named(all.at(-1))} · este`}), others.map(d => {
+      const out = el('button', {class: 'lnk', textContent: 'Quitar'});
+      out.setAttribute('aria-label', `Quitar ${named(d)} de la lista`);
+      out.addEventListener('click', () => {
+        (d.ids || [d.id]).forEach(id => queue(id, null));
+        devices = devices.filter(o => o !== d); save('dispositivos', devices);
+        $('db').querySelector('.syncinfo')?.replaceWith(syncInfo());
+      });
+      return el('li', {}, el('span', {textContent: `${named(d)} · visto ${when(d.at)}`}), out);
+    })) : null, share, pin, tip);
 }
 function place(art, i) {
   art.className = art.className.replace(/\b(n\d+|rest)\b/g, '').trim();
