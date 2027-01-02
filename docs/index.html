@@ -62,7 +62,7 @@ article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
 .saved a{display:block;margin-top:3px;color:var(--fg);font-weight:600;line-height:1.35;text-decoration:none}
 .pill{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 11px;white-space:nowrap;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--fg);font-size:.86rem}
 .pill svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}.pill.on svg{fill:#e0a100;stroke:#e0a100}
-.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}
+.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}.sheet .syncinfo ul{margin:6px 0 4px}.sheet .syncinfo li{border:0;padding:3px 0 3px 16px;color:var(--fg);position:relative}.syncinfo li::before{content:'';position:absolute;left:1px;top:.72em;width:7px;height:7px;border-radius:50%;background:#2fa866}
 @media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
@@ -181,7 +181,7 @@ dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.
 const READ = 'leidas', DAYS = 30;
 let read = [];
 try { read = JSON.parse(localStorage.getItem(READ)) || []; } catch {}
-read = read.filter(r => Date.now() - r.at < DAYS * 864e5);
+read = read.filter(r => Date.now() - r.at < DAYS * 864e5 && !/^(dev|med)-/.test(r.id));
 const linksOf = s => [s.link, ...s.others.map(o => o.link), ...(s.also || [])];
 const plain = t => t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
 let seen;
@@ -274,6 +274,23 @@ const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
 let syncTo = load(SYNC), ops = load(OPS) || [], syncState = '', syncTimer, syncing = false;
 const personalLink = () => location.origin + location.pathname + '#sync=' + btoa(JSON.stringify(syncTo)).replace(/=+$/, '');
 let justLinked = false;
+// Cada dispositivo se apunta una vez al día en la lista común, con «dev-» en el identificador. Como el servicio borra
+// lo que tiene más de 30 días, los que dejan de usarse desaparecen solos.
+const ME = load('dispositivo') || newId(), isDeviceEntry = e => e.id.startsWith('dev-'), deviceOf = e => e.id.split('-')[1];
+save('dispositivo', ME);
+let devices = load('dispositivos') || [];
+function deviceName() {
+  const ua = navigator.userAgent, has = (...names) => names.find(([re]) => re.test(ua))?.[1];
+  const kind = has([/iPhone/, 'iPhone'], [/iPad/, 'iPad'], [/Android.*Mobile/, 'Móvil Android'], [/Android/, 'Tableta Android'],
+    [/Windows/, 'Ordenador Windows'], [/Macintosh/, 'Mac'], [/CrOS/, 'Chromebook'], [/Linux/, 'Ordenador Linux']) || 'Dispositivo';
+  const app = has([/Edg/, 'Edge'], [/OPR/, 'Opera'], [/SamsungBrowser/, 'Samsung Internet'], [/Firefox|FxiOS/, 'Firefox'], [/Chrome|CriOS/, 'Chrome'], [/Safari/, 'Safari']);
+  return kind + (app ? ` (${app})` : '');
+}
+function checkIn(force) {
+  const id = `dev-${ME}-${new Date().toLocaleDateString('sv').replace(/-/g, '')}`;
+  if (!syncTo || !force && load('apuntado') === id) return;
+  save('apuntado', id); queue(id, {id, title: deviceName(), source: '', link: '', links: [], at: Date.now()});
+}
 (function () {
   const m = location.hash.match(/^#sync=(.+)$/);
   if (!m) return;
@@ -305,8 +322,9 @@ async function sync() {
     const touched = new Map(ops.map(o => [o.id, o.entry]));
     const next = [...[...touched.values()].filter(Boolean), ...list.filter(e => !touched.has(e.id))].sort((a, b) => b.at - a.at);
     const key = l => l.map(e => e.id).sort().join();
-    const nextRead = next.filter(e => !isFavEntry(e) && !isMediaEntry(e)), nextMedia = next.filter(isMediaEntry), newMedia = key(nextMedia) !== key(media), changed = key(nextRead) !== key(read);
+    const nextRead = next.filter(e => !isFavEntry(e) && !isMediaEntry(e) && !isDeviceEntry(e)), nextMedia = next.filter(isMediaEntry), newMedia = key(nextMedia) !== key(media), changed = key(nextRead) !== key(read);
     read = nextRead; favs = next.filter(isFavEntry); saveRead(); saveFavs(); media = nextMedia; save(MEDIA, media); syncState = 'ok';
+    devices = next.filter(isDeviceEntry).filter((e, i, all) => all.findIndex(o => deviceOf(o) === deviceOf(e)) === i); save('dispositivos', devices);
     if (newMedia && data) { mediaChanged = true; applyMedia(); }
     else if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
     if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
@@ -315,9 +333,11 @@ async function sync() {
     if (justLinked) { justLinked = false; note('No se pudo sincronizar. Se volverá a intentar.'); }
   }
   syncing = false;
+  const shown = dlg.open && $('db').querySelector('.syncinfo'), fresh = shown && syncInfo();
+  if (shown && shown.textContent !== fresh.textContent) shown.replaceWith(fresh);
   if (ops.length && syncState === 'ok') sync();
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden || ops.length) sync(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) checkIn(); if (!document.hidden || ops.length) sync(); });
 addEventListener('online', sync);
 saveFavs();
 addEventListener('hashchange', () => { if (location.hash.startsWith('#sync=')) location.reload(); });
@@ -514,7 +534,11 @@ $('srch').addEventListener('click', () => {
 function endSearch() { if (find.value) { find.value = ''; search(); } }
 function syncInfo() {
   if (!syncTo) return el('p', {class: 'syncinfo', textContent: 'Esta lista solo está en este dispositivo.'});
-  const state = {ok: 'Lista sincronizada entre tus dispositivos.', clave: 'La clave de sincronización no es válida. Abre de nuevo tu enlace personal.',
+  const others = devices.filter(d => deviceOf(d) !== ME), when = t => { const n = new Date().setHours(0, 0, 0, 0); return t >= n ? 'hoy' : t >= n - 864e5 ? 'ayer' : 'el ' + day(t); };
+  // Dos aparatos iguales se numeran, con el mismo número en todos los dispositivos.
+  const all = [...others, {id: `dev-${ME}`, title: deviceName()}];
+  const named = d => { const same = all.filter(o => o.title === d.title).map(deviceOf).sort(); return d.title + (same.length > 1 ? ` n.º ${same.indexOf(deviceOf(d)) + 1}` : ''); };
+  const state = {ok: others.length ? 'Lista sincronizada entre estos dispositivos:' : 'La sincronización funciona, pero por ahora solo aparece este dispositivo. Si ya conectaste otros, saldrán aquí cuando abras Talaia en ellos.', clave: 'La clave de sincronización no es válida. Abre de nuevo tu enlace personal.',
     red: 'Sin conexión con la lista común. Lo pendiente se enviará más tarde.'}[syncState] || 'Sincronizando…';
   const share = el('button', {class: 'lnk', textContent: 'Conectar otro dispositivo'});
   share.addEventListener('click', async () => {
@@ -524,7 +548,8 @@ function syncInfo() {
       else { await navigator.clipboard.writeText(url); share.textContent = 'Enlace copiado: ábrelo en el otro dispositivo'; }
     } catch {}
   });
-  return el('p', {class: 'syncinfo'}, state + ' ', share);
+  return el('div', {class: 'syncinfo'}, el('div', {textContent: state}),
+    syncState === 'ok' && others.length ? el('ul', {}, el('li', {textContent: `${named(all.at(-1))} · este`}), others.map(d => el('li', {textContent: `${named(d)} · visto ${when(d.at)}`}))) : null, share);
 }
 function place(art, i) {
   art.className = art.className.replace(/\b(n\d+|rest)\b/g, '').trim();
@@ -775,6 +800,7 @@ document.addEventListener('visibilitychange',async()=>{
   if(document.hidden||dlg.open||upd.disabled) return;
   try{const d=await published(); if(!data||d.generated>data.generated) await loadData(d);}catch{}
 });
+checkIn(justLinked);
 sync();
 loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
 </script>
