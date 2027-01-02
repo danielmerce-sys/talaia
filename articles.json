@@ -8,6 +8,9 @@
 "https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html": {
 "free": true
 },
+"https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html": {
+"free": true
+},
 "https://efe.com/andalucia/2027-01-01/dos-fallecidos-y-3-heridos-en-tres-incendios-ocurridos-en-las-ultimas-horas-en-andalucia/": {
 "free": true,
 "summary": "Dos personas han fallecido y otras tres han resultado heridas, dos de ellas graves, en tres incendios ocurridos en Andalucía.",
@@ -380,19 +383,31 @@
 "https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html": {
 "free": false
 },
+"https://elpais.com/babelia/2027-01-02/lorca-y-la-generacion-del-27-el-teatro-del-futuro-lo-sonaron-los-poetas.html": {
+"free": false
+},
 "https://elpais.com/clima-y-medio-ambiente/2027-01-01/vox-deja-al-centro-de-cria-del-urogallo-de-castilla-y-leon-sin-los-expertos-que-lo-han-convertido-en-un-referente-es-tirar-a-la-basura-todo-el-trabajo.html": {
 "free": true
 },
 "https://elpais.com/cultura/cine/2027-01-02/javier-fesser-cineasta-cuanto-mas-sufren-los-personajes-mejor-lo-pasa-el-espectador.html": {
 "free": false
 },
+"https://elpais.com/cultura/cine/2027-01-02/las-infinitas-vidas-de-del-sr-scrooge-en-cuento-de-navidad.html": {
+"free": false
+},
 "https://elpais.com/deportes/2027-01-02/2027-el-gran-salto-adelante-del-deporte-de-mujeres.html": {
 "free": false
+},
+"https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html": {
+"free": true
 },
 "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html": {
 "free": false
 },
 "https://elpais.com/eps/2027-01-02/lo-que-el-diablo-espera-de-nosotros.html": {
+"free": false
+},
+"https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html": {
 "free": false
 },
 "https://elpais.com/espana/catalunya/2027-01-02/dos-millones-de-pasajeros-abandonan-rodalies-en-el-ano-de-la-peor-crisis-ferroviaria.html": {
@@ -440,6 +455,9 @@
 "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html": {
 "free": true
 },
+"https://elpais.com/internacional/2027-01-02/que-es-la-doctrina-donroe-que-trump-invoca-tras-atacar-cuba.html": {
+"free": true
+},
 "https://elpais.com/opinion/2027-01-02/aprender-como-un-nino.html": {
 "free": false
 },
@@ -485,11 +503,17 @@
 "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html": {
 "free": true
 },
+"https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html": {
+"free": true
+},
 "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html": {
 "free": false
 },
 "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html": {
 "free": true
+},
+"https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html": {
+"free": false
 },
 "https://elpais.com/us/2027-01-02/varios-heridos-despues-de-que-un-avion-aterrice-con-la-nariz-tocando-la-pista-en-fort-lauderdale-en-florida.html": {
 "free": true
@@ -576,9 +600,6 @@
 "free": true
 },
 "https://www.elconfidencial.com/mundo/2027-01-01/avalanchas-cachemira-muertos-rescatados-1tps_4497084/": {
-"free": true
-},
-"https://www.elconfidencial.com/mundo/2027-01-01/heridos-explosion-fuegos-artificiales-montataire-1tps_4496917/": {
 "free": true
 },
 "https://www.elconfidencial.com/mundo/2027-01-01/iran-reunion-seguridad-regional-1tps_4496927/": {
@@ -1007,9 +1028,6 @@
 "https://www.lavanguardia.com/neo/ia/20270102/11712954/ana-maria-molina-empresaria-experta-robotica-agricola-humanoides-son-utiles-campo.html": {
 "free": true
 },
-"https://www.lavanguardia.com/opinion/20270101/11719331/noticias-psoe-sur-sede-vacante-guerra-civil.html": {
-"free": false
-},
 "https://www.lavanguardia.com/opinion/20270101/11720403/remigro-remigras.html": {
 "free": false
 },
@@ -1124,6 +1142,12 @@
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/02/6b3899b625857.jpeg",
 "foreign": false
 },
+"https://www.publico.es/internacional/eeuu/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-pronuncia-ataque.html": {
+"free": true,
+"summary": "El presidente de Estados Unidos augura la salida de los Castro, aunque evita desvelar los próximos movimientos militares de Washington en la isla.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b377ea633bf8.jpeg",
+"foreign": false
+},
 "https://www.publico.es/internacional/europa/ucrania-rusia-acusan-mutuamente-violar-tregua-ano-nuevo.html": {
 "free": true,
 "summary": "Kiev y Moscú se acusan mutuamente de incumplir el alto el fuego acordado con motivo del Año Nuevo.",
@@ -1176,6 +1200,18 @@
 "free": false,
 "summary": "Los partidos de Marine Le Pen en Francia o André Ventura en Portugal, socios de Santiago Abascal, han rechazado el uso de la fuerza por parte de EEUU, algo que ha defendido Vox.",
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2026/12/30/6b34e4b0ab3cc.jpeg",
+"foreign": false
+},
+"https://www.publico.es/politica/partidos/colocan-imagen-exalcalde-pp-condenado-corrupcion-lugar-retrato-rey-ayuntamiento-cantabria.html": {
+"free": true,
+"summary": "El PRC ha denunciado que los representantes 'populares' actuaron \"con normalidad\" al ver la fotografía, mientras que el partido gobernante en Noja habla de un \"intento de inocentada\" de un empleado...",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b379ffa9a9f7.jpeg",
+"foreign": false
+},
+"https://www.publico.es/sociedad/ccoo-valora-amplio-seguimiento-huelga-repartidores-domicilio-ano-nuevo.html": {
+"free": true,
+"summary": "El sindicato destaca que la convocatoria evidencia \"la capacidad de organización y lucha de un colectivo que durante demasiado tiempo ha sido sometido a unas condiciones de precariedad estructural\"...",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b378fcf618c0.jpeg",
 "foreign": false
 },
 "https://www.publico.es/sociedad/cuatro-menores-adulto-detenidos-sineu-mallorca-agredir-sexualmente-menor.html": {
@@ -1443,6 +1479,11 @@
 "summary": "La superluna de enero, conjunciones planetarias y lunas entre las Pléyades: repaso completo a los mejores fenómenos astronómicos de 2027.",
 "foreign": false
 },
+"https://www.vozpopuli.com/economia/distribucion/precio-del-aceite-de-oliva-hoy-2-de-enero-cuanto-cuesta-el-litro-de-virgen-extra-en-mercadona-carrefour-dia-y-alcampo.html": {
+"free": true,
+"summary": "Precio del aceite de oliva virgen extra hoy, 2 de enero, en Mercadona, Carrefour, Dia y Alcampo: 4,00 € el litro en todas. Datos de FACUA.",
+"foreign": false
+},
 "https://www.vozpopuli.com/economia/empleo/el-sepe-quita-el-subsidio-para-mayores-de-52-anos-a-un-desempleado-que-heredo-53521-euros-pero-la-justicia-limita-la-suspension-a-cinco-anos.html": {
 "free": true,
 "summary": "El hombre mantuvo ante el tribunal que una gran parte del dinero que había heredado estaba invertido en fondos por lo que no podía cobrarlos de inmediato.",
@@ -1503,9 +1544,14 @@
 "summary": "Cuando se dan este tipo de situaciones, hay que tomar buena nota de lo que dice la normativa.",
 "foreign": false
 },
-"https://www.vozpopuli.com/economia/la-envenenada-herencia-de-sanchez-las-pensiones-han-subido-siete-puntos-mas-que-los-precios.html": {
+"https://www.vozpopuli.com/economia/inmobiliario/un-vecino-monta-un-taller-con-compresor-y-radial-en-su-plaza-de-garaje-y-otros-propietarios-se-quejan-la-ley-de-propiedad-horizontal-aclara-si-le-pueden-prohibir-continuar-con-su-actividad.html": {
 "free": true,
-"summary": "Durante la “era Sánchez”, la pensión media ha subido un 38,52%, mientras que el Índice de Precios de Consumo lo ha hecho en un 32%",
+"summary": "Si el ruido de las herramientas de tu vecino no te deja descansar, hay dos documentos que conviene consultar antes de presentar una queja.",
+"foreign": false
+},
+"https://www.vozpopuli.com/economia/la-seguridad-social-paga-el-ingreso-minimo-vital-a-los-hijos-que-vuelvan-a-casa-de-sus-padres-tras-divorciarse.html": {
+"free": true,
+"summary": "Deberán cumplir el requisito de que el divorcio se haya producido después de tres años como unidad independiente.",
 "foreign": false
 },
 "https://www.vozpopuli.com/economia/los-electricistas-coinciden-la-nueva-normativa-va-a-obligar-a-cambiar-el-cuadro-electrico-de-muchas-viviendas.html": {
@@ -1566,16 +1612,6 @@
 "https://www.vozpopuli.com/espana/los-40-minutos-de-desesperacion-de-chicote-y-pedroche-tras-las-campanadas-no-me-lo-puedo-creer.html": {
 "free": true,
 "summary": "José Villa, que celebraba la Nochevieja en Euskadi, se llevó el premio tras responder \"ande o no ande\" y rectificar en directo.",
-"foreign": false
-},
-"https://www.vozpopuli.com/espana/politica/ano-i-despues-de-sanchez-feijoo-tiene-doce-semanas-para-cuadrar-su-reconstruccion-nacional.html": {
-"free": true,
-"summary": "El presidente del PP debe de crear un marco económico y legal sobre el que pivotar la reversión del sanchismo tras la investidura",
-"foreign": false
-},
-"https://www.vozpopuli.com/espana/politica/el-falso-embargo-a-israel-el-gobierno-adjudico-46-contratos-por-mas-de-1000-millones.html": {
-"free": true,
-"summary": "El Gobierno mantuvo las compras de material militar a empresas israelíes después del 7-O, pese a sus promesas de ruptura. Diez contratos sumaban 817 millones y algunos incluían tecnología estratégica.",
 "foreign": false
 },
 "https://www.vozpopuli.com/espana/politica/la-corrupcion-deja-una-larga-agenda-judicial-para-2027-las-causas-que-siguen-abiertas-y-las-sentencias-de-2026.html": {
