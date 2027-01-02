@@ -1,14 +1,11 @@
 {
-"https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html": {
+"https://cincodias.elpais.com/criptoactivos/2027-01-02/el-ano-del-desencanto-bitcoin-se-enfrenta-a-su-mayor-crisis-de-confianza.html": {
 "free": true
 },
-"https://cincodias.elpais.com/companias/2027-01-01/el-fundador-de-gotham-denuncia-amenazas-y-pide-al-juez-de-nueva-york-ocultar-sus-datos-personales-en-el-juicio-con-grifols.html": {
+"https://cincodias.elpais.com/mercados-financieros/2027-01-02/el-ano-en-que-el-ahorro-perdio-poder-adquisitivo-el-alza-de-los-tipos-no-ha-compensado-la-inflacion.html": {
 "free": true
 },
-"https://cincodias.elpais.com/companias/2027-01-01/el-gobierno-cierra-tras-20-anos-el-fondo-para-tecnologicas-que-ayudo-a-financiar-cabify.html": {
-"free": true
-},
-"https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html": {
+"https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html": {
 "free": true
 },
 "https://efe.com/andalucia/2027-01-01/dos-fallecidos-y-3-heridos-en-tres-incendios-ocurridos-en-las-ultimas-horas-en-andalucia/": {
@@ -41,6 +38,12 @@
 "image": "https://efe.com/wp-content/uploads/2027/01/rss-efee11e41a9a2919bdc62aa7f0c77688e8c04b9c911w.webp",
 "foreign": false
 },
+"https://efe.com/castilla-y-leon/2027-01-01/diablos-y-otras-mascaradas-reciben-el-ano-nuevo-en-el-medio-rural-zamorano/": {
+"free": true,
+"summary": "Diablos y otras mascaradas reciben el año en Zamora",
+"image": "https://efe.com/wp-content/uploads/2027/01/GRAF2881-CYL-TRADICIONES-MASCARADAS.webp",
+"foreign": false
+},
 "https://efe.com/cataluna/2027-01-01/flick-eric-garcia-espanyol/": {
 "free": true,
 "summary": "El entrenador del Barcelona, Hansi Flick, ha confirmado que el defensa Eric Garcia estará disponible para medirse al Espanyol.",
@@ -69,12 +72,6 @@
 "free": true,
 "summary": "Louie Pérez, cofundador y letrista de la banda de rock mexicano-estadounidense Los Lobos, ha fallecido a los 73 años de edad,",
 "image": "https://efe.com/wp-content/uploads/2027/01/kloui.webp",
-"foreign": false
-},
-"https://efe.com/cultura/2027-01-01/novedades-cartelera-2027/": {
-"free": true,
-"summary": "Las salas de cine reciben el Año Nuevo con novedades en cartelera como la comedia 'Perfectos conocidos'.",
-"image": "https://i0.wp.com/efe.com/wp-content/uploads/2027/01/conocidos.webp?fit=900%2C600&ssl=1",
 "foreign": false
 },
 "https://efe.com/cultura/2027-01-01/pedroche-campanadas-fin-ano/": {
@@ -147,6 +144,12 @@
 "free": true,
 "summary": "El acuerdo de libre comercio firmado en 2023 por el Mercosur y Singapur entró en vigencia este viernes para Argentina, luego de que el Parlamento de este país ratificara el pacto a finales de agosto pasado.",
 "image": "https://efe.com/wp-content/uploads/2027/01/cancilleres_mercosur.webp",
+"foreign": false
+},
+"https://efe.com/english/catherine-pollard-asume-secretaria-interina-onu/": {
+"free": true,
+"summary": "",
+"image": "https://efe.com/wp-content/uploads/2026/11/Guterres-alerta-aumento-riesgo-nuclear-insta-ratificar-tratado-prohibicion.webp",
 "foreign": false
 },
 "https://efe.com/english/latest-news/2027-01-01/cuba-acknowledges-defensive-drones/": {
@@ -231,12 +234,6 @@
 "free": true,
 "summary": "La-Cocina-Económica-asiste-con-preocupación-a-un-aumento-de-las-necesidades-básicas-en-familias-y-jóvenes-trabajadores",
 "image": "https://efe.com/wp-content/uploads/2027/01/GRAF9054-ESPANA-COCINA-ECONOMICA.webp",
-"foreign": false
-},
-"https://efe.com/mundo/2027-01-01/2027-mayoria-democrata-eeuu-comicios-clave-cuba/": {
-"free": true,
-"summary": "2027 arranca en EE.UU. con una nueva mayoría demócrata en el Congreso. Un cambio al que podrían seguir otros puntos de inflexión.",
-"image": "https://i0.wp.com/efe.com/wp-content/uploads/2026/12/2027-nueva-mayoria-democrata-en-EEUU-y-comicios-clave-mientras-la-actualidad-mira-a-Cuba.webp?fit=1920%2C1280&ssl=1",
 "foreign": false
 },
 "https://efe.com/mundo/2027-01-01/acto-agresion-venezuela-maduro/": {
@@ -374,88 +371,37 @@
 "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html": {
 "free": true
 },
-"https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html": {
-"free": true
-},
-"https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html": {
+"https://elpais.com/america-colombia/actualidad/2027-01-02/la-isla-colombiana-que-habla-cuatro-lenguas-y-esta-perdiendo-dos.html": {
 "free": false
-},
-"https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html": {
-"free": true
 },
 "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html": {
 "free": true
 },
-"https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html": {
+"https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html": {
 "free": false
-},
-"https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html": {
-"free": true
 },
 "https://elpais.com/clima-y-medio-ambiente/2027-01-01/vox-deja-al-centro-de-cria-del-urogallo-de-castilla-y-leon-sin-los-expertos-que-lo-han-convertido-en-un-referente-es-tirar-a-la-basura-todo-el-trabajo.html": {
 "free": true
 },
-"https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html": {
+"https://elpais.com/cultura/cine/2027-01-02/javier-fesser-cineasta-cuanto-mas-sufren-los-personajes-mejor-lo-pasa-el-espectador.html": {
 "free": false
 },
-"https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html": {
+"https://elpais.com/deportes/2027-01-02/2027-el-gran-salto-adelante-del-deporte-de-mujeres.html": {
 "free": false
 },
-"https://elpais.com/cultura/cine/2027-01-01/prime-robert-pattinson-busca-el-oscar-y-se-lo-merece-con-este-oscuro-cazador-televisivo-de-pederastas.html": {
+"https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html": {
 "free": false
 },
-"https://elpais.com/deportes/2026-12-31/la-san-silvestre-llora-a-sabugueiro-y-celebra-a-marta-garcia-ya-tricampeona-en-vallecas.html": {
-"free": true
-},
-"https://elpais.com/deportes/baloncesto/2027-01-01/el-barca-de-baloncesto-despide-a-aleksander-sekulic-y-contrata-a-paolo-galbiati-hasta-2029.html": {
-"free": true
-},
-"https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html": {
+"https://elpais.com/eps/2027-01-02/lo-que-el-diablo-espera-de-nosotros.html": {
 "free": false
 },
-"https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html": {
+"https://elpais.com/espana/catalunya/2027-01-02/dos-millones-de-pasajeros-abandonan-rodalies-en-el-ano-de-la-peor-crisis-ferroviaria.html": {
+"free": true
+},
+"https://elpais.com/espana/catalunya/2027-01-02/el-relevo-en-la-cupula-del-cava-no-da-tregua-a-las-tensiones-fugas-y-acusaciones-de-insolidaridad.html": {
 "free": false
 },
-"https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html": {
-"free": true
-},
-"https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html": {
-"free": true
-},
-"https://elpais.com/economia/negocios/2027-01-01/las-tres-casas-de-la-semana-antiguo-cortijo-de-un-principe-arabe-por-13-millones-de-euros.html": {
-"free": true
-},
-"https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html": {
-"free": false
-},
-"https://elpais.com/elviajero/escapadas/2027-01-01/27-planes-divididos-por-meses-para-un-2027-viajero-del-eclipse-del-siglo-a-las-fiestas-populares.html": {
-"free": true
-},
-"https://elpais.com/eps/2027-01-01/las-visitas-guiadas-que-cambian-los-monumentos-por-la-memoria-de-magaluf-a-madrid.html": {
-"free": false
-},
-"https://elpais.com/espana/2027-01-01/desde-2020-sin-consultorio-medico-a-villaflor-viene-el-cura-pero-no-los-sanitarios.html": {
-"free": false
-},
-"https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html": {
-"free": false
-},
-"https://elpais.com/espana/2027-01-01/granada-registra-un-terremoto-de-33-el-segundo-de-mayor-magnitud-en-las-ultimas-semanas.html": {
-"free": true
-},
-"https://elpais.com/espana/catalunya/2027-01-01/los-mossos-detienen-en-nochevieja-a-63-personas-en-cataluna-22-por-violencia-machista.html": {
-"free": true
-},
-"https://elpais.com/espana/catalunya/2027-01-01/un-manifiesto-que-pide-recuperar-la-oficialidad-de-los-toponimos-lerida-y-gerona-calienta-el-debate-en-cataluna.html": {
-"free": true
-},
-"https://elpais.com/espana/comunidad-valenciana/2027-01-01/dos-bebes-entre-los-cinco-heridos-por-inhalacion-de-humo-en-un-incendio-en-la-localidad-valenciana-de-benetusser.html": {
-"free": true
-},
-"https://elpais.com/espana/comunidad-valenciana/2027-01-01/valencia-suspende-actividades-navidenas-y-cierra-parques-ante-la-alerta-naranja-por-viento.html": {
-"free": true
-},
-"https://elpais.com/espana/madrid/2026-12-31/ayuso-despide-el-ano-apuntandose-parte-de-la-victoria-de-feijoo.html": {
+"https://elpais.com/espana/catalunya/2027-01-02/la-ansiedad-del-urbanita.html": {
 "free": true
 },
 "https://elpais.com/espana/madrid/2027-01-01/balance-de-nochevieja-en-madrid-capital-21-agresiones-45-intoxicaciones-etilicas-y-14-accidentes-de-trafico.html": {
@@ -464,25 +410,10 @@
 "https://elpais.com/espana/madrid/2027-01-01/rescatados-dos-jovenes-atrapados-en-una-zona-escarpada-del-pico-penalara-en-nochevieja.html": {
 "free": true
 },
-"https://elpais.com/gastronomia/restaurantes/2027-01-01/ni-vegetariano-ni-estatico-polea-y-su-menu-vivo-en-un-rincon-de-murcia.html": {
+"https://elpais.com/estilo-de-vida/2027-01-02/no-competitivas-sin-limite-de-edad-y-durante-todo-el-ano-las-palas-cantabras-que-quieren-conectar-con-los-jovenes.html": {
 "free": true
 },
-"https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html": {
-"free": true
-},
-"https://elpais.com/gente/2027-01-01/el-actor-kiefer-sutherland-es-acusado-de-tres-delitos-menores-por-la-presunta-agresion-a-un-conductor-de-uber.html": {
-"free": true
-},
-"https://elpais.com/gente/2027-01-01/los-famosos-celebran-la-llegada-del-ano-nuevo-karol-g-en-tokio-la-confesion-de-rebel-wilson-o-dabiz-munoz-con-pedroche-en-la-puerta-del-sol.html": {
-"free": true
-},
-"https://elpais.com/icon/2027-01-01/lukas-dhont-director-de-cine-cobarde-es-el-termino-que-el-patriarcado-usa-para-enviar-a-los-hombres-a-morir.html": {
-"free": true
-},
-"https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html": {
-"free": true
-},
-"https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html": {
+"https://elpais.com/ideas/2027-01-02/ignacio-sanchez-cuenca-politologo-la-gente-hoy-esta-mucho-mas-insatisfecha-que-en-los-anos-ochenta-y-no-esta-peor.html": {
 "free": false
 },
 "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html": {
@@ -509,40 +440,40 @@
 "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html": {
 "free": true
 },
-"https://elpais.com/planeta-futuro/2027-01-01/mujeres-desplazadas-en-camerun-convierten-los-residuos-agricolas-en-combustible-para-escapar-del-alcance-de-boko-haram.html": {
+"https://elpais.com/opinion/2027-01-02/aprender-como-un-nino.html": {
+"free": false
+},
+"https://elpais.com/opinion/2027-01-02/dos-que-se-querian.html": {
+"free": false
+},
+"https://elpais.com/opinion/2027-01-02/el-roto-un-ano-mas.html": {
 "free": true
 },
-"https://elpais.com/smoda/moda/2027-01-01/gemma-dauria-experta-en-lujo-por-primera-vez-hay-gente-que-ha-sustituido-el-comprar-un-bolso-por-una-pieza-de-joyeria.html": {
+"https://elpais.com/opinion/2027-01-02/espana-y-el-fantasma-de-las-navidades-futuras.html": {
+"free": false
+},
+"https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html": {
 "free": true
 },
-"https://elpais.com/smoda/placeres/2027-01-01/manuela-calle-nominada-al-goya-por-el-retrato-del-patronato-de-proteccion-a-la-mujer-lo-que-contamos-en-la-pelicula-se-queda-corto.html": {
+"https://elpais.com/opinion/2027-01-02/las-travesuras-de-cayetana-alvarez-de-toledo.html": {
+"free": false
+},
+"https://elpais.com/planeta-futuro/2027-01-02/adashi-el-sistema-de-ahorro-colectivo-al-que-recurren-las-mujeres-en-nigeria-para-hacer-frente-a-la-inflacion.html": {
 "free": true
 },
-"https://elpais.com/sociedad/2027-01-01/detenidos-cuatro-menores-y-un-adulto-por-violar-en-grupo-a-una-adolescente-en-mallorca.html": {
+"https://elpais.com/smoda/placeres/2027-01-02/no-echo-de-menos-el-sexo-las-mujeres-que-tras-dejar-de-tener-relaciones-sexuales-no-las-echan-en-falta.html": {
 "free": true
 },
 "https://elpais.com/sociedad/2027-01-01/la-paradoja-de-la-soledad-en-el-amazonas-vivir-rodeado-de-familiares-y-sentirse-solo.html": {
 "free": true
 },
-"https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html": {
+"https://elpais.com/sociedad/2027-01-02/ley-de-igualdad-veinte-anos-no-es-nada.html": {
 "free": false
 },
-"https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html": {
-"free": true
-},
-"https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html": {
-"free": true
-},
-"https://elpais.com/television/series/2027-01-01/yaga-y-los-crimenes-de-are-de-vancouver-al-centro-de-suecia.html": {
+"https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html": {
 "free": false
 },
 "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html": {
-"free": false
-},
-"https://elpais.com/us/2026-12-31/trump-nombra-a-un-embajador-interino-ante-la-onu-en-plena-tension-internacional-por-el-ataque-en-cuba.html": {
-"free": true
-},
-"https://elpais.com/us/2027-01-01/seis-claves-y-un-bonus-track-de-la-nba-en-el-primer-tercio-de-la-temporada.html": {
 "free": false
 },
 "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html": {
@@ -554,10 +485,25 @@
 "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html": {
 "free": true
 },
+"https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html": {
+"free": false
+},
+"https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html": {
+"free": true
+},
+"https://elpais.com/us/2027-01-02/varios-heridos-despues-de-que-un-avion-aterrice-con-la-nariz-tocando-la-pista-en-fort-lauderdale-en-florida.html": {
+"free": true
+},
 "https://metropoliabierta.elespanol.com/economia/20270101/inspeccion-trabajo-vuelve-abrir-acta-infraccion-polemica-wakeful-retrasos-nominas-sueldos-debajo-convenio/1003742823746_0.html": {
 "free": true
 },
 "https://metropoliabierta.elespanol.com/gran-barcelona/20270101/lucas-primer-bebe-catalunya-nace-hospital-germans-trias-pujol-badalona/1003742824645_0.html": {
+"free": true
+},
+"https://metropoliabierta.elespanol.com/gran-barcelona/20270102/prat-desbloquea-millones-eueros-iniciar-urbanizacion-futuro-macrobarrio-seda-paperera/1003742824316_0.html": {
+"free": true
+},
+"https://metropoliabierta.elespanol.com/gran-barcelona/20270102/santa-coloma-expropia-historica-masia-can-zam-millones-convertirla-equipamiento-cultural/1003742824320_0.html": {
 "free": true
 },
 "https://metropoliabierta.elespanol.com/horta-guinardo/20270101/barcelona-empezara-mes-obras-nuevo-edificio-ambulatorio-plantas-metros-cuadrados-millones-euros-inversion/1003742824670_0.html": {
@@ -569,16 +515,16 @@
 "https://metropoliabierta.elespanol.com/movilidad/20270101/linea-metro-barcelona-llegara-sant-feliu-esplugues-llobregat-ampliacion-kilometros-nuevas-estaciones-trt/1003742824659_0.html": {
 "free": true
 },
-"https://metropoliabierta.elespanol.com/opinion/20270101/ano-nuevo-refranero-viejo/1003742824269_12.html": {
-"free": true
-},
-"https://metropoliabierta.elespanol.com/recomendados/20270101/agobian-reuniones-navidenas-claves-aprender-gestionar-ansiedad-social/1003742821049_0.html": {
+"https://metropoliabierta.elespanol.com/opinion/20270102/victimas-no-defensor/1003742824691_12.html": {
 "free": true
 },
 "https://metropoliabierta.elespanol.com/sucesos/20270101/barcelona-registra-nochevieja-sin-muertos-carretera-detenidos-catalunya/1003742824634_0.html": {
 "free": true
 },
 "https://metropoliabierta.elespanol.com/sucesos/20270101/prision-hombre-acusado-atacar-navajazos-pareja-barcelona-acento-sudamericano/1003742824625_0.html": {
+"free": true
+},
+"https://metropoliabierta.elespanol.com/vivir-en-barcelona/20270101/borrasca-eric-golpea-barcelona-aviso-fuertes-rachas-viento-kmh-area-metropolitana/1003742824689_0.html": {
 "free": true
 },
 "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20270101/fuego-musica-esculturas-gigantes-primer-espectaculo-descubrir-nueva-rambla-barcelona/1003742824647_0.html": {
@@ -590,13 +536,7 @@
 "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20270101/playa-sant-sebastia-barcelona-acoge-tradicional-primer-bano-ano-solidario/1003742824658_0.html": {
 "free": true
 },
-"https://www.elconfidencial.com/espana/2027-01-01/accidente-trafico-pamplona-jovenes-heridos-1tna-1tps_4496991/": {
-"free": true
-},
-"https://www.elconfidencial.com/espana/2027-01-01/agresion-sexual-sineu-menores-1tna-1tps_4496974/": {
-"free": true
-},
-"https://www.elconfidencial.com/espana/2027-01-01/cuatro-heridos-colision-todoterreno-autobus-1tna-1tps_4496978/": {
+"https://metropoliabierta.elespanol.com/vivir-en-barcelona/20270102/fotogramas-cumple-anos-buen-salud/1003742824259_0.html": {
 "free": true
 },
 "https://www.elconfidencial.com/espana/2027-01-01/detenido-palma-agentes-ingreso-prision-1tna-1tps_4497069/": {
@@ -605,25 +545,28 @@
 "https://www.elconfidencial.com/espana/2027-01-01/detenido-robo-violencia-palma-sant-jordi-1tna-1tps_4497071/": {
 "free": true
 },
-"https://www.elconfidencial.com/espana/2027-01-01/dulce-tipico-menorca-cuscusso-nombre-risa-navidad-1qrt-1tna_4496242/": {
-"free": true
-},
-"https://www.elconfidencial.com/espana/2027-01-01/guardia-civil-intercepta-embarcacion-migrantes-ceuta-1tps_4496998/": {
-"free": true
-},
 "https://www.elconfidencial.com/espana/2027-01-01/herido-colision-coche-patinete-pamplona-1tna-1tps_4497083/": {
 "free": true
 },
 "https://www.elconfidencial.com/espana/2027-01-01/hombre-herido-arma-blanca-reyerta-cuenca-1tna-1tps_4497002/": {
 "free": true
 },
-"https://www.elconfidencial.com/espana/2027-01-01/proximo-festivo-tras-1-de-enero_4496706/": {
-"free": true
-},
 "https://www.elconfidencial.com/espana/2027-01-01/supremo-absuelve-capitan-acoso-soldados-1tps_4497042/": {
 "free": true
 },
+"https://www.elconfidencial.com/espana/andalucia/2027-01-02/juego-tronos-mijas-transfuguismo-vendettas-gobierno-minoria_4496395/": {
+"free": true
+},
+"https://www.elconfidencial.com/espana/cataluna/2027-01-02/comunes-municipales-cero-autocritica-colau_4496057/": {
+"free": true
+},
+"https://www.elconfidencial.com/espana/madrid/2027-01-02/arbol-1870-construccion-teatro-auditorio-san-lorenzo-escorial_4495516/": {
+"free": true
+},
 "https://www.elconfidencial.com/espana/madrid/2027-01-02/dura-es-la-nochevieja-madrilena_4496584/": {
+"free": true
+},
+"https://www.elconfidencial.com/espana/madrid/2027-01-02/mejores-libros-madrid-2026_4496252/": {
 "free": true
 },
 "https://www.elconfidencial.com/mundo/2027-01-01/ano-europa-su-guerra-a-la-vuelta-esquina-debemos-prepararnos-lo-peor_4496808/": {
@@ -659,10 +602,31 @@
 "https://www.elconfidencial.com/mundo/europa/2027-01-01/tormenta-eric-francia-cortes-electricidad-1tps_4497129/": {
 "free": true
 },
-"https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html": {
+"https://www.eldiario.es/andalucia/desdeelsur/renira-cayetana-mueca-desprecio-alguien-ataque-nina-9-anos_132_13766698.html": {
+"free": false
+},
+"https://www.eldiario.es/andalucia/granada/toma-granada-llega-primera-celebracion-designacion-ciudad-capital-europea-cultura-2031_1_13767842.html": {
 "free": true
 },
-"https://www.eldiario.es/andalucia/moreno-obvia-pacto-vox-mensaje-navideno-defender-modelo-moderacion-da-resultados_1_13768822.html": {
+"https://www.eldiario.es/aragon/sociedad/trabajar-nieve-dormir-furgoneta-cara-turismo-pirineo-aragones_1_13766496.html": {
+"free": true
+},
+"https://www.eldiario.es/ballenablanca/economia/moscas-flores-llenar-supermercados-polinizadores-mejoran-cultivos-pensaba_1_13756076.html": {
+"free": true
+},
+"https://www.eldiario.es/canariasahora/internacional/visados-denegados-consulado-dakar-personas-autorizacion-residencia-espana-vida-interrumpido_1_13768514.html": {
+"free": true
+},
+"https://www.eldiario.es/castilla-la-mancha/social/no-solitario-lince-pintan-mantiene-vinculos-familiares-vecindad-territorial-lazos-reproductivos_1_13756271.html": {
+"free": true
+},
+"https://www.eldiario.es/catalunya/regina-rodriguez-sirvent-escritora-humor-gran-brujula_128_13757867.html": {
+"free": true
+},
+"https://www.eldiario.es/comunitat-valenciana/antifraude-multa-300-000-euros-empresa-publica-almussafes-represalio-trabajadora-denuncio-alcalde-acoso_1_13768047.html": {
+"free": true
+},
+"https://www.eldiario.es/comunitat-valenciana/valencia/cooperativa-salvo-20-familias-valencia-riada-1957-lucha-evitar-derribo-viviendas_1_13757753.html": {
 "free": true
 },
 "https://www.eldiario.es/consumoclaro/empiezan-rebajas-2027-descuentos-llegan-enero-zara-mango-resto-tiendas_1_13765867.html": {
@@ -671,7 +635,13 @@
 "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html": {
 "free": true
 },
+"https://www.eldiario.es/cultura/cine/sera-cine-2027-shrek-scorsese-vengadores-pelicula-zelda_1_13765842.html": {
+"free": true
+},
 "https://www.eldiario.es/cultura/concierto-filarmonica-viena-visto-ojos-profanos_129_13769398.html": {
+"free": true
+},
+"https://www.eldiario.es/cultura/derrumbes-derribos-robos-2026-pasa-factura-patrimonio-espanol-fragil_1_13766378.html": {
 "free": true
 },
 "https://www.eldiario.es/cultura/muere-73-anos-louie-perez-fundadores-lobos-mitica-banda-triunfo-bamba_1_13769103.html": {
@@ -680,22 +650,31 @@
 "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html": {
 "free": true
 },
-"https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html": {
+"https://www.eldiario.es/economia/espana-encara-2027-reto-liderar-economias-avanzadas-cuarto-ano-pese-dudas-nuevo-gobierno_1_13766888.html": {
 "free": true
 },
-"https://www.eldiario.es/economia/tu-economia/cobra-paro-enero-2026-fechas-abono-banco_1_13761711.html": {
+"https://www.eldiario.es/economia/ia-abandona-espacio-confort-euforia-bursatil-cede-paso-riesgo-factura-billonaria_129_13762465.html": {
 "free": true
 },
-"https://www.eldiario.es/extremadura/politica/guardiola-pide-segunda-transicion-espana-defiende-blindar-servicios-publicos_1_13769242.html": {
+"https://www.eldiario.es/euskadi/annus-horribilis-tubos-reunidos-historica-empresa-vasca-hunde-deuda-investigacion-corrupcion_1_13768146.html": {
 "free": true
 },
-"https://www.eldiario.es/galicia/no-cuenta-epitafio-vecino-pontevedra-instala-tumbas-codigos-qr-biografia-fallecidos_1_13769350.html": {
+"https://www.eldiario.es/euskadi/consejo-azkoyen-nombra-seis-nuevos-consejeros-designa-manuel-nunez-presidente-no-ejecutivo_1_13762566.html": {
 "free": true
 },
-"https://www.eldiario.es/galicia/viajar-coruna-vigo-ap-9-1-20-euros-caro-1-enero_1_13769066.html": {
+"https://www.eldiario.es/euskadi/pp-sumar-vox-ea-critican-mensaje-ano-pradales-pse-ee-insiste-liderar-instituciones_1_13769282.html": {
+"free": true
+},
+"https://www.eldiario.es/euskadi/sueldos-60-000-euros-osakidetza-retener-mir-atraer-especialistas_1_13763382.html": {
+"free": true
+},
+"https://www.eldiario.es/galicia/atencion-pacientes-lesiones-cervix-coruna-acumula-quejas-llegue-llamar-170-veces-si-tenia-cancer_1_13763928.html": {
 "free": true
 },
 "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html": {
+"free": true
+},
+"https://www.eldiario.es/illes-balears/sociedad/profesores-enamorados-ibiza-hippy-franquista-cambiaron-vida-alumnos-iguales_1_13763489.html": {
 "free": true
 },
 "https://www.eldiario.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-militar-atacada-eeuu_1_13769649.html": {
@@ -719,22 +698,46 @@
 "https://www.eldiario.es/internacional/theguardian/robar-30-000-botellas-vino-romper-golpe-grande-limpio-historia-reciente-italia_1_13764016.html": {
 "free": false
 },
-"https://www.eldiario.es/madrid/ayuso-celebra-derrota-sanchez-deja-recado-profesores-huelga-discurso-final-ano_1_13768028.html": {
+"https://www.eldiario.es/motor/novedades/adrenalina-volante-aston-martin-vantage-s-roadster-superdeportivo-nuevo-007_1_13766781.html": {
 "free": true
 },
-"https://www.eldiario.es/motor/novedades/cupra-raval-estrena-tecnologia-alta-precision-garantizar-calidad-piezas_1_13766099.html": {
+"https://www.eldiario.es/opinion/2027_131_13769685.html": {
+"free": false
+},
+"https://www.eldiario.es/opinion/claudia-sheinbaum-sonidos-silencio_129_13768384.html": {
+"free": true
+},
+"https://www.eldiario.es/opinion/eduardo-galeano-balacera_129_13768343.html": {
+"free": true
+},
+"https://www.eldiario.es/opinion/tribuna-abierta/silla-vacia-espana_129_13764845.html": {
+"free": false
+},
+"https://www.eldiario.es/opinion/zona-critica/ano-nuevo-cosa_129_13768675.html": {
+"free": false
+},
+"https://www.eldiario.es/opinion/zona-critica/leona-ciega_129_13769560.html": {
+"free": false
+},
+"https://www.eldiario.es/opinion/zona-critica/nochevieja-pelicula_129_13769361.html": {
+"free": false
+},
+"https://www.eldiario.es/politica/constitucional-vs-supremo-choque-tribunales-juzgan-futuro-espana_1_13766473.html": {
+"free": true
+},
+"https://www.eldiario.es/politica/controladores-aereos-levantan-voz-urda-torres-privatizadas-vuelos-casos-somnolencia_1_13764947.html": {
+"free": true
+},
+"https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html": {
 "free": true
 },
 "https://www.eldiario.es/rastreador/pp-recupera-videos-ia-feijoo-felicitar-ano_132_13769531.html": {
 "free": true
 },
-"https://www.eldiario.es/sociedad/el-tiempo/tiempo-ano-nuevo-bajan-temperaturas-persisten-lluvias-viento-fuerte-norte-1-enero-pm_1_13768036.html": {
+"https://www.eldiario.es/sociedad/nomina-300-euros-tema-conversacion-compartes-pareja-huelga-educativa-madrid_1_13764843.html": {
 "free": true
 },
-"https://www.eldiario.es/sociedad/video-imagenes-destacadas-2026_1_13769117.html": {
-"free": true
-},
-"https://www.eldiario.es/spin/cientificos-fabricar-principal-ingrediente-cemento-apenas-20-segundos-utilizando-microondas-alcanzan-2-400-grados-pm_1_13767489.html": {
+"https://www.eldiario.es/spin/china-quiere-construir-tren-flote-vias-alcance-1-000-km-h-competir-aviones-comerciales-pm_1_13768562.html": {
 "free": true
 },
 "https://www.eldiario.es/spin/cuadrantidas-inauguran-calendario-astronomico-2027-ver-primera-gran-lluvia-estrellas-ano-pm_1_13767654.html": {
@@ -743,7 +746,7 @@
 "https://www.eldiario.es/spin/deportes/torneo-cuatro-trampolines-historica-competicion-saltos-esqui-estrena-categoria-femenina-pm_1_13767819.html": {
 "free": true
 },
-"https://www.eldiario.es/spin/leyenda-explica-vecinos-pequeno-pueblo-pirenaico-cuelgan-puertas-casas-flor-llamada-carlina-pm_1_13767728.html": {
+"https://www.eldiario.es/spin/milagro-navidad-evacuacion-hungnam-durante-guerra-corea-pm_1_13769118.html": {
 "free": true
 },
 "https://www.eldiario.es/viajes/burgos-abrio-puertas-1850-considerada-libreria-antigua-espana-pm_1_13767725.html": {
@@ -755,47 +758,68 @@
 "https://www.eldiario.es/viajes/comprar-mejor-roscon-reyes-provincia-busca-obrador-cercano_1_13768341.html": {
 "free": false
 },
+"https://www.eldiario.es/viajes/localidad-leonesa-visitar-castillo-gotico-casas-solariegas-edificio-recuerda-gaudi-pm_1_13767707.html": {
+"free": true
+},
 "https://www.eldiario.es/viajes/nuevo-museo-sorolla-palacio-siglo-xviii-espacios-culturales-descubrir-espana-2027-pm_1_13767646.html": {
 "free": true
 },
-"https://www.elespanol.com/corazon/casas-reales/20270101/felipe-vi-letizia-arrancan-mensaje-ano-nuevo-apela-respeto-cita-oficial-junto-leonor/1003744513405_0.html": {
+"https://www.elespanol.com/corazon/casas-reales/20270102/treinta-anos-sin-diana-gales-aniversario-clave-marcado-ruptura-hijos-homenaje-oficial-vista/1003744491510_0.html": {
 "free": true
 },
-"https://www.elespanol.com/corazon/famosos/20270101/cristina-pedroche-rayo-luz-campanadas-rompedor-diseno-luciernaga-metros-fibra-optica/1003744510450_0.html": {
+"https://www.elespanol.com/deportes/baloncesto/20270102/ano-nba-europa-clubes-daran-salto-pasa-euroliga-gana-batalla-ligas/1003744504819_0.html": {
 "free": true
 },
-"https://www.elespanol.com/deportes/baloncesto/20270101/barca-basket-destituye-aleksander-sekulic-plena-crisis-espera-llegada-paolo-galbati/1003744513426_0.html": {
-"free": true
-},
-"https://www.elespanol.com/deportes/baloncesto/20270101/escolta-johnny-davis-confirma-proxima-incorporacion-real-madrid-baloncesto/1003744513705_0.html": {
-"free": true
-},
-"https://www.elespanol.com/deportes/otros-deportes/20270101/nervios-emocion-san-silvestre-vallecana-sali-nervios-desaparecieron-fluyo/1003744513553_0.html": {
-"free": true
-},
-"https://www.elespanol.com/el-cultural/escenarios/musica/20270101/brillo-sojiev-coro-ninas-viena-coronan-concierto-ano-nuevo-tradicion-sorpresa/1003744513530_0.html": {
+"https://www.elespanol.com/el-cultural/blogs/en_plan_serie/20270102/kennedy-the-studio-series-no-puedes-perder/1003744511888_12.html": {
 "free": false
 },
-"https://www.elespanol.com/el-cultural/escenarios/musica/20270101/muere-anos-louie-perez-miembro-lobos-banda-rock-chicano-triunfo-bamba/1003744513374_0.html": {
+"https://www.elespanol.com/el-cultural/escenarios/teatro/20270102/pepon-nieto-actor-escenario-espacio-seguridad-siento-libre/1003744492922_0.html": {
+"free": false
+},
+"https://www.elespanol.com/el-cultural/letras/20270102/generacion-cumple-siglo-mezcla-perfecta-tradicion-vanguardia/1003744504273_0.html": {
 "free": true
 },
-"https://www.elespanol.com/espana/andalucia/20270101/nuevo-terremoto-granada-seismo-magnitud-sacude-capital-veintena-municipios/1003744513683_0.html": {
+"https://www.elespanol.com/enclave-ods/historias/20270102/trabajadores-usa-ia-miedo-quedarse-avanza-nadie-va-dar-media-jornada-aprender/1003744509137_0.html": {
 "free": true
 },
-"https://www.elespanol.com/espana/politica/20270101/pp-estimula-optimismo-ano-nuevo-video-estilo-anime-feijoo-promete-cumplir-promesa/1003744513518_0.html": {
+"https://www.elespanol.com/espana/andalucia/20270101/montero-minimiza-annus-horribilis-psoe-a-admite-reconstruir-seduccion-votante/1003744513330_0.html": {
+"free": true
+},
+"https://www.elespanol.com/espana/politica/20270102/mayoria-cree-vivienda-debe-prioridad-feijoo-votantes-pp-vox-anteponen-inmigracion-ilegal/1003744512764_0.html": {
+"free": false
+},
+"https://www.elespanol.com/espana/politica/20270102/normalidad-no-vuelto-ceuta-robos-violencia-disparan-asalto-caian/1003744510532_0.html": {
+"free": false
+},
+"https://www.elespanol.com/espana/politica/20270102/rocio-monasterio-cubanos-encantados-tutelados-eeuu-gracias-trump-cuba-va-libre/1003744509419_0.html": {
+"free": false
+},
+"https://www.elespanol.com/espana/politica/20270102/vox-desvincula-ronda-consultas-feijoo-calendario-negociacion-apurara-final/1003744513498_0.html": {
+"free": false
+},
+"https://www.elespanol.com/espana/tribunales/20270102/confirmada-condena-empresaria-vendio-chatarra-toneladas-metal-bien-cultural-andaluz/1003744513651_0.html": {
+"free": false
+},
+"https://www.elespanol.com/espana/tribunales/20270102/psoe-juega-imputacion-cloacas-ferraz-supuestas-irregularidades-cuentas/1003744497582_0.html": {
+"free": false
+},
+"https://www.elespanol.com/invertia/20270102/relevo-urgente-sepi-rtve-via-corredor-prepara-pp-cambio-empresas-publicas/1003744506637_0.html": {
 "free": true
 },
 "https://www.elespanol.com/invertia/economia/empleo/20270101/calendario-laboral-recoge-dias-festivos-comunes-pais/1003744513380_0.html": {
 "free": false
 },
-"https://www.elespanol.com/invertia/observatorios/vivienda/20270101/empresa-publica-vivienda-casa-solo-cerrado-contratos-alquiler-ofertado-ano/1003744513486_0.html": {
+"https://www.elespanol.com/invertia/observatorios/vivienda/20270102/falta-vivienda-lleva-limite-legal-procesos-seleccion-inquilinos-alquiler-espana/1003744510407_0.html": {
 "free": false
 },
-"https://www.elespanol.com/madrid/sociedad/20270101/vera-primera-bebe-nacida-madrid-llego-mundo-justo-horas-hospital-publico/1003744513403_0.html": {
+"https://www.elespanol.com/madrid/ocio/20270102/sebastian-tugores-policia-local-libros-candidato-planeta-vi-primero-asesinato-padre-hijo/1003744509472_0.html": {
 "free": true
 },
-"https://www.elespanol.com/mundo/20270101/celebraciones-ano-nuevo-mundo-chapuzones-bailes-fuegos-artificiales-empezar/1003744513268_3.html": {
+"https://www.elespanol.com/mujer/protagonistas/20270102/sofia-osborne-primera-mujer-presidir-empresa-familiar-anos-sin-evolucion-no/1003744508564_0.html": {
 "free": true
+},
+"https://www.elespanol.com/mundo/africa/20270102/nuevo-gobierno-israeli-ancla-respaldo-marruecos-consulado-sahara-envio-primer-embajador/1003744507468_0.html": {
+"free": false
 },
 "https://www.elespanol.com/mundo/america/20270101/cuba-reconoce-fabricaba-drones-defensivos-base-bombardeada-eeuu-apunta-respaldo-china-rusia/1003744513607_0.html": {
 "free": true
@@ -803,61 +827,79 @@
 "https://www.elespanol.com/mundo/america/20270101/presuntos-paramilitares-muertos-bombardeo-ejercito-colombiano-guajira/1003744513653_0.html": {
 "free": true
 },
-"https://www.elespanol.com/mundo/europa/20270101/leon-xiv-advierte-culto-poder-aceleracion-tecnologica-ningun-modo-pueden-garantizar-salvacion/1003744513504_0.html": {
-"free": true
-},
-"https://www.elespanol.com/mundo/oriente-proximo/20270101/muertos-heridos-bombardeo-saudi-fabrica-cemento-yemen/1003744513529_0.html": {
-"free": true
+"https://www.elespanol.com/mundo/europa/20270102/lisnard-roba-votos-derecha-tradicional-macronismo-pen-impulso-mediatico-magnate-bollore/1003744506907_0.html": {
+"free": false
 },
 "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html": {
 "free": true
 },
-"https://www.elespanol.com/omicrono/20270101/centro-dramatico-nacional-michelin-primeras-victimas-oleada-ciberataques/1003744513703_0.html": {
-"free": true
-},
-"https://www.elespanol.com/opinion/columnas/20270101/pedroche-cien-mil-euros-ande-sin-cobertura/1003744513290_12.html": {
+"https://www.elespanol.com/observatorio-defensa/20270102/kiev-moviliza-millones-ue-acelerar-rearme-blindar-industria/1003744512197_0.html": {
 "free": false
 },
-"https://www.elespanol.com/reportajes/20270101/ceuta-recibe-reyertas-incendios-ataques-bomberos-policia-movilizar-refuerzos/1003744513669_0.html": {
+"https://www.elespanol.com/omicrono/analisis-prueba-productos/20270102/sonos-ace-ultra-analisis-llevo-anos-probando-gadgets-tiempo-no-veia-auriculares-buenos/1003744512286_0.html": {
 "free": true
 },
-"https://www.lavanguardia.com/comer/al-dia/20270101/11715574/lentejas-moneda-escondida-pastel-sopa-libertad-asi-empieza-ano-mesa-otros-paises.html": {
+"https://www.elespanol.com/opinion/editoriales/20270102/feijoo-esperan-trabajos-hercules-vivienda-inmigracion-vasos-comunicantes/1003744513632_14.html": {
 "free": true
 },
-"https://www.lavanguardia.com/comprar/cultura-ocio/20270101/11713743/mejor-movistar-plus-enero-dos-partidos-fc-barcelona-liga-champions-bola-negra-mkt-movi.html": {
+"https://www.elespanol.com/quincemil/a-coruna/20270101/muere-hombre-incendio-vivienda-ciudad-vieja-coruna/1003744512784_0.html": {
 "free": true
 },
-"https://www.lavanguardia.com/deportes/futbol/20270101/11720582/muere-brasileno-arthur-sales-golpearse-cabeza-entrenamiento-quedar-coma.html": {
+"https://www.elespanol.com/reportajes/20270102/regreso-sierra-maestra-espanoles-quieren-resucitar-brigadas-internacionales-defender-cuba-trump/1003744513314_0.html": {
+"free": false
+},
+"https://www.elespanol.com/treintayseis/actualidad/o-salnes/20270101/conmocion-caldas-pontevedra-muerte-accidente-concejal-jose-acha/1003744513293_0.html": {
 "free": true
 },
-"https://www.lavanguardia.com/economia/20270101/11719809/ribera-d-ebre-ve-oportunidad-historica-gigafactoria-pese-criticas-opacidad.html": {
+"https://www.lavanguardia.com/comer/sitios/20270102/11720116/bar-sara-valls-judith-maseras.html": {
+"free": true
+},
+"https://www.lavanguardia.com/comprar/cultura-ocio/20270102/11718263/donde-ver-espanyol-fc-barcelona-dia-hora-derbi-catalan-laliga-mkt-dasp.html": {
+"free": true
+},
+"https://www.lavanguardia.com/cultura/20270102/11709421/estadi-olimpic-bate-records-golpe-giras-globales.html": {
+"free": false
+},
+"https://www.lavanguardia.com/cultura/culturas/20270102/11716348/guerra-ucrania-une.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/20270101/11720781/cielo-blanco-azul.html": {
+"free": false
+},
+"https://www.lavanguardia.com/deportes/20270101/11720789/aceitunas-rotas.html": {
+"free": false
+},
+"https://www.lavanguardia.com/deportes/20270102/11719500/laia-sanz-cristina-gutierrez-jutta-kleinschmidt-mujeres-dakar-rally-minoria-creciente-ainara-duran.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/baloncesto/20270102/11720626/paolo-galbiati-barca-entrenador.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/fc-barcelona/20270101/11720557/sarabia-flick-derbi-espanyol-entrenadores.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/futbol/20270101/11720567/flick-sobre-joan-garcia-sensaciones-mascara-son-buenas.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/futbol/20270102/11719479/inigo-vicente-invitado-inesperado-mesa-lamine-yamal-michael-olise-arda-gueler.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/futbol/20270102/11720612/lamine-yamal-maleficio-espanyol-dan-cita-cornella.html": {
+"free": true
+},
+"https://www.lavanguardia.com/deportes/rcde-espanyol/20270101/11720555/eder-sarabia-derbi-barcelona.html": {
 "free": true
 },
 "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html": {
 "free": false
 },
-"https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html": {
-"free": true
+"https://www.lavanguardia.com/economia/20270102/11720314/ibex-pierde-liderazgo-bolsa-mas-rentable-europa-favor-italia.html": {
+"free": false
 },
-"https://www.lavanguardia.com/economia/20270101/11720505/trump-aumenta-aranceles-automoviles-canadienses-25-35.html": {
-"free": true
+"https://www.lavanguardia.com/economia/20270102/11720317/catalunya-madrid-dos-locomotoras-productividad-gripada.html": {
+"free": false
 },
-"https://www.lavanguardia.com/economia/20270101/11720607/fallece-julio-seguro-expresidente-cnmv.html": {
-"free": true
-},
-"https://www.lavanguardia.com/fotos/20270101/11720345/bienvenida-ano-nuevo-2027-imagenes-dia.html": {
-"free": true
-},
-"https://www.lavanguardia.com/gente/20270101/11719713/estrellas-estrellados-2027.html": {
-"free": true
-},
-"https://www.lavanguardia.com/gente/20270101/11720470/espectacular-fiesta-2-7-millones-dolares-donald-trump-elon-musk-700-invitados.html": {
-"free": true
-},
-"https://www.lavanguardia.com/historiayvida/historia-contemporanea/20270101/11716980/euro-cumple-25-anos-bolsillos.html": {
-"free": true
-},
-"https://www.lavanguardia.com/internacional/20261231/11720426/trump-dice-gobierno-esta-trabajando-sacar-estadounidenses-cuba.html": {
+"https://www.lavanguardia.com/historiayvida/historia-contemporanea/20270102/11720822/patria-muerte-explosion-buque-cargado-municion-dio-municion-fidel-castro.html": {
 "free": true
 },
 "https://www.lavanguardia.com/internacional/20270101/11719549/recojo-basura-mundo-ataque-ee-uu-alcanza-cuba-pleno-colapso.html": {
@@ -887,16 +929,34 @@
 "https://www.lavanguardia.com/internacional/20270101/11720619/29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano.html": {
 "free": true
 },
+"https://www.lavanguardia.com/internacional/20270102/11719851/silencio-venezolano-mas-cerca-delcy-rodriguez-critica-trump.html": {
+"free": true
+},
+"https://www.lavanguardia.com/internacional/20270102/11720383/cuba-fia-defensa-capacidad-resistencia-movilizacion-popular.html": {
+"free": true
+},
+"https://www.lavanguardia.com/internacional/20270102/11720385/paternalismo-embargo-exilio-tres-claves-entender-encrucijada-cubana.html": {
+"free": false
+},
+"https://www.lavanguardia.com/internacional/20270102/11720392/moscu-restaura-torre-eiffel.html": {
+"free": false
+},
+"https://www.lavanguardia.com/internacional/20270102/11720418/sombra-guerra-invierno.html": {
+"free": false
+},
 "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html": {
 "free": true
 },
-"https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20270101/11708008/enigma-conciencia-ia.html": {
+"https://www.lavanguardia.com/internacional/20270102/11720824/iran-asegura-destruyo-sede-defensa-israeli-ataco-bases-ee-uu.html": {
 "free": true
 },
-"https://www.lavanguardia.com/lacontra/20270101/11720411/albert-campabadal-mas-me-equivoco-me-rompe-vida.html": {
-"free": false
+"https://www.lavanguardia.com/internacional/20270102/11720827/ee-uu-lanzo-iran-conocida-madre-todas-bombas.html": {
+"free": true
 },
-"https://www.lavanguardia.com/local/barcelona/20270101/11720459/115-000-barceloneses-espectaculo-pirotecnia-drones-nochevieja-barcelona.html": {
+"https://www.lavanguardia.com/internacional/20270102/11720829/representante-lider-supremo-iran-consejo-seguridad-muere-ataques.html": {
+"free": true
+},
+"https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20270101/11708008/enigma-conciencia-ia.html": {
 "free": true
 },
 "https://www.lavanguardia.com/local/barcelona/20270101/11720476/supremo-confirma-21-anos-carcel-crimen-menor-sant-hipolit-voltrega-2023.html": {
@@ -908,7 +968,19 @@
 "https://www.lavanguardia.com/local/barcelona/20270101/11720614/gobierno-alcalde-collboni-inaugurara-dos-veces-nueva-rambla-barcelona.html": {
 "free": true
 },
-"https://www.lavanguardia.com/local/lleida/20270101/11720570/mossos-vigilan-accesos-rave-autorizacion-granja-d-escarp.html": {
+"https://www.lavanguardia.com/local/barcelona/20270102/11715253/barcelona-dice-vecinos-pisos-son-locales-50-anos-construccion.html": {
+"free": false
+},
+"https://www.lavanguardia.com/local/barcelona/20270102/11718952/roscones-reyes-clasicos-son-favoritos.html": {
+"free": true
+},
+"https://www.lavanguardia.com/local/barcelona/20270102/11720104/nuevos-problemas-vecinales.html": {
+"free": false
+},
+"https://www.lavanguardia.com/local/barcelona/20270102/11720547/barcelona-dice-vecinos-eixample-pisos-levantados-50-anos-son-locales.html": {
+"free": true
+},
+"https://www.lavanguardia.com/local/catalunya/20270102/11720120/terrassa-sabadell-presumen-edificios-mas-ecoeficientes.html": {
 "free": true
 },
 "https://www.lavanguardia.com/local/maresme/20261230/11719805/llavaneres-proyecta-trasladar-policia-local-casa-modernista-inversion-2-9-millones.html": {
@@ -920,37 +992,25 @@
 "https://www.lavanguardia.com/local/paisvasco/20270101/11719046/pais-vasco-isla-politica-europa.html": {
 "free": true
 },
-"https://www.lavanguardia.com/local/valencia/20270101/11718350/monjas-campo-cebollas.html": {
-"free": true
-},
-"https://www.lavanguardia.com/local/valencia/20270101/11720527/dos-bebes-cinco-heridos-inhalacion-incendio-benetusser-valencia.html": {
-"free": true
-},
 "https://www.lavanguardia.com/local/valencia/20270101/11720559/fallece-bebe-18-meses-caer-piscina-domicilio-crevillent.html": {
 "free": true
 },
 "https://www.lavanguardia.com/local/valencia/20270101/11720565/valencia-cierra-parques-jardines-cementerios-suspende-actividades-alerta-viento.html": {
 "free": true
 },
-"https://www.lavanguardia.com/local/valencia/20270101/11720572/112-recibe-4-782-llamadas-gestiona-1-845-incidentes-nochevieja-valenciana.html": {
+"https://www.lavanguardia.com/local/valencia/20270102/11720118/como-ia-analiza-letras-canciones-musica-espanola-urbana-mas-misogina.html": {
 "free": true
 },
-"https://www.lavanguardia.com/lugaresdeaventura/20270101/11718395/que-ver-walt-disney-colores-pistas-esqui.html": {
-"free": true
+"https://www.lavanguardia.com/local/valencia/20270102/11720514/asfixiar-mar-menor.html": {
+"free": false
 },
-"https://www.lavanguardia.com/natural/20270101/11720558/activada-alerta-viento-fuerte-barcelona-tarragona-girona-sabado.html": {
+"https://www.lavanguardia.com/neo/ia/20270102/11712954/ana-maria-molina-empresaria-experta-robotica-agricola-humanoides-son-utiles-campo.html": {
 "free": true
 },
 "https://www.lavanguardia.com/opinion/20270101/11719331/noticias-psoe-sur-sede-vacante-guerra-civil.html": {
 "free": false
 },
 "https://www.lavanguardia.com/opinion/20270101/11720403/remigro-remigras.html": {
-"free": false
-},
-"https://www.lavanguardia.com/opinion/20270101/11720413/ano-incertidumbre-mundial.html": {
-"free": false
-},
-"https://www.lavanguardia.com/opinion/20270101/11720414/memoria-justicia.html": {
 "free": false
 },
 "https://www.lavanguardia.com/opinion/20270102/11720286/desorden-llego-2027.html": {
@@ -983,41 +1043,44 @@
 "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html": {
 "free": true
 },
-"https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html": {
+"https://www.lavanguardia.com/politica/20270102/11720246/pp-catalan-arranca-municipales-convoca-cuatro-congresos-provinciales.html": {
 "free": true
 },
 "https://www.lavanguardia.com/politica/20270102/11720309/boda-puigdemont-frente-catalan.html": {
 "free": false
 },
+"https://www.lavanguardia.com/politica/20270102/11720346/catalunya-euskadi-navarra-alian-preservar-politicas-vivienda.html": {
+"free": true
+},
 "https://www.lavanguardia.com/sucesos/20261231/11720108/agreden-centro-menores-implicados-robo-mortal-rosa-capilla.html": {
 "free": true
 },
-"https://www.lavanguardia.com/sucesos/20270101/11720487/detenidos-cinco-jovenes-mallorca-agresion-sexual-grupal-menor.html": {
+"https://www.lavanguardia.com/tecnologia/20270102/11720584/asi-son-drones-medicos-buscan-revolucionar-atencion-sanitaria-uganda.html": {
 "free": true
 },
 "https://www.lavanguardia.com/television/20270101/11719655/mejores-series-enero-thriller-psicologico-ciencia-ficcion-romance.html": {
 "free": true
 },
-"https://www.lavanguardia.com/television/20270101/11720475/pedroche-chicote-desesperan-dar-100-000-euros-campanadas-coged-telefono-favor-epm.html": {
-"free": true
-},
-"https://www.lavanguardia.com/television/20270101/11720503/asi-han-celebrado-nochevieja-2027-famosos-aitana-shakira-belen-esteban-taylor-swift-epm.html": {
-"free": true
-},
-"https://www.lavanguardia.com/vida/20270101/11714977/asesinatos-violencia-genero-vuelven-subir-tocar-minimo-2025.html": {
-"free": true
-},
 "https://www.lavanguardia.com/vida/20270101/11720543/calendario-dias-festivos-2027-dos-mega-puentes-vista.html": {
-"free": true
-},
-"https://www.lavanguardia.com/vida/20270101/11720562/muere-neurocientifico-portugues-antonio-damasio-premio-principe-asturias.html": {
 "free": true
 },
 "https://www.lavanguardia.com/vida/20270101/11720628/burbujas-pierden-josep-lluis-gramona.html": {
 "free": true
 },
-"https://www.lavanguardia.com/vivo/longevity/20270101/11711023/chapuzones-invierno-partir-60-anos-solemos-15-20-minutos-agua-balsamo-suelo-pillar-ningun-virus.html": {
+"https://www.lavanguardia.com/vida/20270102/11719738/veinte-placeres-culpables-2027.html": {
 "free": false
+},
+"https://www.lavanguardia.com/vida/20270102/11720519/2027-trae-eclipse-total-espana-sera-visible-sur-peninsula.html": {
+"free": true
+},
+"https://www.lavanguardia.com/vivo/longevity/20270102/11710904/estigma-obesidad-50-anos-te-pasa-vida-gordo-tuve-brote-artritis-27-dias-dieron-cuenta.html": {
+"free": false
+},
+"https://www.publico.es/ciencias/investigacion/muere-82-anos-neurocientifico-portugues-antonio-damasio-premio-principe-asturias.html": {
+"free": true,
+"summary": "Destacó por sus estudios sobre el papel de las emociones en la toma de decisiones.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37a16164b41.jpeg",
+"foreign": false
 },
 "https://www.publico.es/culturas/arte/claudia-pages-artista-izquierda-espanola-pecado-hablar-siempre-moral.html": {
 "free": false,
@@ -1053,6 +1116,12 @@
 "free": true,
 "summary": "Según el país caribeño, las aeronaves no tripuladas tienen \"un alcance de unos 10 kilómetros\", lo que impediría que pudieran alcanzar el territorio estadounidense, como sentenció la CIA....",
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37fd1fda1d6.jpeg",
+"foreign": false
+},
+"https://www.publico.es/internacional/eeuu-e-israel-atacan-nuevo-iran-responde-represalias-oriente-medio.html": {
+"free": true,
+"summary": "Despliegan en la madrugada de este sábado una nueva ofensiva militar contra múltiples objetivos en Irán, que, según medios del país persa, provocaron la muerte de Said Yalili, un líder del Consejo ...",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/02/6b3899b625857.jpeg",
 "foreign": false
 },
 "https://www.publico.es/internacional/europa/ucrania-rusia-acusan-mutuamente-violar-tregua-ano-nuevo.html": {
@@ -1091,6 +1160,12 @@
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2026/12/04/6b12aab368e46.jpeg",
 "foreign": false
 },
+"https://www.publico.es/politica/cinco-presidentes-autonomicos-pp-tres-psoe-subiran-sueldo-2027.html": {
+"free": true,
+"summary": "Isabel Díaz Ayuso (Madrid) y Fernando Clavijo (Canarias) han decidido congelar su salario.",
+"image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37a68ca59e4.jpeg",
+"foreign": false
+},
 "https://www.publico.es/politica/llegada-feijoo-moncloa-municipales-alianca-acecho-abren-nuevo-ciclo-politico-catalunya.html": {
 "free": false,
 "summary": "Illa pretende explorar una negociación con Feijóo para calibrar si hay margen para una nueva financiación para Catalunya mientras protege el autogobierno, con el objetivo de agotar la legislatura.",
@@ -1125,12 +1200,6 @@
 "free": false,
 "summary": "Las plataformas que nacieron para conectarnos con nuestros amigos recomiendan cada vez más los contenido de cuentas que no seguimos, pero que el algoritmo cree que pueden interesarnos....",
 "image": "https://www.publico.es/files/og_thumbnail/uploads/2027/01/01/6b37746193e48.jpeg",
-"foreign": false
-},
-"https://www.rtve.es/noticias/20261231/tugan-sojiev-debuta-concierto-ano-nuevo/17377394.shtml": {
-"free": true,
-"summary": "La música de la familia Strauss da la bienvenida a 2027 en el Concierto de Año Nuevo, donde el Coro de Niñas actuará junto a la Orquesta Filarmónica de Viena.",
-"image": "https://img.rtve.es/n/17377394?w=1200",
 "foreign": false
 },
 "https://www.rtve.es/noticias/20270101/25-anos-euro-cambio-pesetas-pagos-movil-dinero-digital/17369953.shtml": {
@@ -1203,12 +1272,6 @@
 "free": true,
 "summary": "Los logros sociales explican la fuerza histórica de un proyecto político que agoniza, pero que nunca dejará de ser un símbolo contra el imperialismo",
 "image": "https://img.rtve.es/n/17377671?w=1200",
-"foreign": true
-},
-"https://www.rtve.es/noticias/20270101/ecuador-toque-queda-nocturno-seis-provincias-4-10-enero/17380833.shtml": {
-"free": true,
-"summary": "La restricción de movilidad afectará a seis provincias especialmente golpeadas por la violencia y las lluvias, con excepciones para servicios esenciales.",
-"image": "https://img.rtve.es/n/17380833?w=1200",
 "foreign": true
 },
 "https://www.rtve.es/noticias/20270101/fabricante-frances-neumaticos-michelin-victima-ciberataque/17381306.shtml": {
@@ -1295,12 +1358,6 @@
 "image": "https://img.rtve.es/n/17380684?w=1200",
 "foreign": false
 },
-"https://www.rtve.es/noticias/20270101/trump-evacuacion-estadounidenses-varados-cuba/17380857.shtml": {
-"free": true,
-"summary": "Trump asegura que EE.UU. trabaja para sacar a sus ciudadanos de Cuba tras el ataque militar. La Embajada recomienda abandonar la isla",
-"image": "https://img.rtve.es/n/17380857?w=1200",
-"foreign": true
-},
 "https://www.rtve.es/noticias/20270101/trump-nombra-lee-zeldin-embajador-interino-eeuu-onu/17380864.shtml": {
 "free": true,
 "summary": "Donald Trump designa a Lee Zeldin, jefe de la EPA, embajador interino de Estados Unidos ante la ONU, en sustitución de Mike Waltz.",
@@ -1318,6 +1375,12 @@
 "summary": "En 2027 regresan grandes franquicias del videojuego como 'Fable', 'Final Fantasy', 'God of War' y 'Kingdom Hearts', junto a nuevas propuestas y remakes",
 "image": "https://img.rtve.es/n/17380168?w=1200",
 "foreign": false
+},
+"https://www.rtve.es/noticias/20270102/estados-unidos-israel-lanzan-nueva-oleada-ataques-contra-multiples-objetivos-iran/17381313.shtml": {
+"free": true,
+"summary": "Estados Unidos e Israel han lanzado una nueva oleada de ataques contra Irán, según han informado varios medios estadounidenses.",
+"image": "https://img.rtve.es/n/17381313?w=1200",
+"foreign": true
 },
 "https://www.rtve.es/noticias/20270102/iran-responde-ataques-lanzamientos-misiles-israel/17381327.shtml": {
 "free": true,
@@ -1345,19 +1408,29 @@
 "summary": "Danny Boyle lleva sus artificios al terreno del periodismo para buscar en la historia de 'The Sun' el origen del 'clickbait' y la desinformación",
 "foreign": false
 },
+"https://www.vozpopuli.com/altavoz/cultura/la-nueva-batalla-cultural-de-la-navidad.html": {
+"free": true,
+"summary": "La prensa progresista intenta hacer responsables a los españoles de haber abandonado el sentido religioso de las fiestas",
+"foreign": false
+},
 "https://www.vozpopuli.com/altavoz/cultura/la-politica-que-necesita-espana-en-2027-menos-muros-y-mas-dialogo.html": {
 "free": true,
 "summary": "Son muchas las voces que no han entendido que el PP y sus socios, la “ultraderecha”, quieren bajar el sufĺe de la crispación",
 "foreign": false
 },
-"https://www.vozpopuli.com/altavoz/cultura/ocho-libros-de-2026-que-seguiran-dando-que-hablar-mucho-tiempo.html": {
+"https://www.vozpopuli.com/altavoz/cultura/no-tengo-un-duro-25-anos-pagando-en-euros-pero-seguimos-hablamos-en-pesetas.html": {
 "free": true,
-"summary": "La sobredosis de producción libresca hace casi imposible una lista de 'mejores libros del año', pero podemos jurar que algunas novedades dan juego más allá de su ciclo comercial",
+"summary": "A la peseta le ocurrió lo mismo, nació en 1868, y los que la llevaban en el bolsillo decían que algo no valía un real y se quejaban de estar sin blanca, por una moneda del siglo XV",
 "foreign": false
 },
 "https://www.vozpopuli.com/altavoz/cultura/quien-es-tugan-sokhiev-director-de-orquesta-del-concierto-de-ano-nuevo-en-viena-su-relacion-con-espana-su-condena-a-la-guerra-y-el-boicot-sufrido-por-ucrania.html": {
 "free": true,
 "summary": "Nacido en Osetia del Norte ha estado al frente del teatro Bolshói de Moscú desde 2014 hasta 2022, cuando dimitió por la invasión a Ucrania",
+"foreign": false
+},
+"https://www.vozpopuli.com/bienestar/manuel-viso-medico-si-tomas-magnesio-para-dormir-mejor-para-relajarte-o-para-mejorar-tu-recuperacion-muscular-deberias-preguntarte-si-tus-rinones-son-capaces-de-eliminarlo.html": {
+"free": true,
+"summary": "Convertido en uno de los suplementos más populares, el magnesio puede poner en riesgo la salud si se desconoce cómo tomarlo. El doctor Manuel Viso nos da las claves para hacerlo correctamente y disfrutar de sus beneficios",
 "foreign": false
 },
 "https://www.vozpopuli.com/bienestar/sara-marin-berbell-doctora-si-tomas-canela-con-tu-cafe-cada-dia-puedes-estar-intoxicandote-pero-no-la-elimines-hay-una-solucion-facil-y-rica-para-disfrutar-de-ella.html": {
@@ -1370,14 +1443,9 @@
 "summary": "La superluna de enero, conjunciones planetarias y lunas entre las Pléyades: repaso completo a los mejores fenómenos astronómicos de 2027.",
 "foreign": false
 },
-"https://www.vozpopuli.com/dolcevita/asi-es-el-look-de-cristina-pedroche-en-las-campanadas-2026-un-vestido-luminico-de-isabel-sanchis-compuesto-por-cuatro-piezas-luces-led-fibra-optica-y-baterias-recargables.html": {
+"https://www.vozpopuli.com/economia/empleo/el-sepe-quita-el-subsidio-para-mayores-de-52-anos-a-un-desempleado-que-heredo-53521-euros-pero-la-justicia-limita-la-suspension-a-cinco-anos.html": {
 "free": true,
-"summary": "Cristina Pedroche ha vuelto a sorprender con su look de Nochevieja, un vestido lumínico con más de 200 horas de trabajo a cargo de la firma valenciana Isabel Sanchis en colaboración con AITEX",
-"foreign": false
-},
-"https://www.vozpopuli.com/economia/banco-santander-vs-bbva-que-gran-banco-del-ibex-35-ofrece-mas-potencial-para-2027.html": {
-"free": true,
-"summary": "Este es el potencial que los analistas fundamentales ven en las acciones de Banco Santander y BBVA para 2027.",
+"summary": "El hombre mantuvo ante el tribunal que una gran parte del dinero que había heredado estaba invertido en fondos por lo que no podía cobrarlos de inmediato.",
 "foreign": false
 },
 "https://www.vozpopuli.com/economia/empleo/pierde-su-empleo-tras-jubilarse-su-padre-monta-una-empresa-en-la-que-lo-incluye-como-socio-y-la-justicia-obliga-al-sepe-a-concederle-igualmente-el-pago-unico-del-paro.html": {
@@ -1395,6 +1463,16 @@
 "summary": "El selectivo español ha mostrado su robustez a pesar del contexto internacional negativo",
 "foreign": false
 },
+"https://www.vozpopuli.com/economia/empresas/florentino-perez-estrecha-contactos-con-el-pp-al-calor-de-su-apuesta-por-la-energia-nuclear.html": {
+"free": true,
+"summary": "El empresario, que mantiene desde hace años una relación de cercanía con Feijóo, refuerza la interlocución de ACS con figuras del entorno popular ante el giro energético que prepara el futuro Gobierno",
+"foreign": false
+},
+"https://www.vozpopuli.com/economia/empresas/los-gigantes-tecnologicos-se-juegan-en-2027-la-rentabilidad-de-la-ia-y-el-control-de-sus-modelos.html": {
+"free": true,
+"summary": "Las inversiones de los cinco grandes proveedores de infraestructura podrían rozar los 1.1 billones de euros mientras OpenAI sigue sin salir a Bolsa y Anthropic frena el desarrollo de su IA por seguridad",
+"foreign": false
+},
 "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-viernes-1-de-enero-precio-de-la-gasolina-y-gasolineras-mas-baratas-en-ano-nuevo.html": {
 "free": true,
 "summary": "Precio de la gasolina (1,471 €/l) y el diésel (1,597 €/l) hoy, viernes 1 de enero de 2027: provincias y gasolineras más baratas.",
@@ -1410,9 +1488,14 @@
 "summary": "Los mercados energéticos, los cambios fiscales y nueva normativa ambiental elevan el coste de la electricidad, el gas y los carburantes en el arranque de 2027",
 "foreign": false
 },
-"https://www.vozpopuli.com/economia/hemos-reducido-nuestra-posicion-en-nvidia-y-aprovechado-las-bajas-valoraciones-del-software.html": {
+"https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-sabado-2-de-enero-el-ano-comienza-con-subidas-en-los-carburantes.html": {
 "free": true,
-"summary": "Rubén García Páez, Director general para Iberia y Latinoamérica de Columbia Threadneedle Investment, considera que la reciente volatilidad en torno a la inteligencia artificial abre nuevas oportunidades para la gestión activa.",
+"summary": "Precio de la gasolina (1,477 €/l) y el diésel (1,597 €/l) hoy, sábado 2 de enero de 2027: provincias y gasolineras más baratas.",
+"foreign": false
+},
+"https://www.vozpopuli.com/economia/europa-tendra-que-pagar-mas-por-blindarse-frente-a-los-ciberataques-en-2027.html": {
+"free": true,
+"summary": "Bruselas prepara nuevas inversiones para proteger sus infraestructuras mientras las empresas afrontan el coste de adaptar sus sistemas a las exigencias de seguridad de la UE",
 "foreign": false
 },
 "https://www.vozpopuli.com/economia/inmobiliario/ano-nuevo-problemas-viejos-una-filtracion-del-bajo-dana-el-cargador-de-un-coche-electrico-la-comunidad-no-quiere-pagar-el-arreglo-y-la-ley-de-propiedad-horizontal-aclara-quien-debe-hacerse-cargo.html": {
@@ -1423,6 +1506,16 @@
 "https://www.vozpopuli.com/economia/la-envenenada-herencia-de-sanchez-las-pensiones-han-subido-siete-puntos-mas-que-los-precios.html": {
 "free": true,
 "summary": "Durante la “era Sánchez”, la pensión media ha subido un 38,52%, mientras que el Índice de Precios de Consumo lo ha hecho en un 32%",
+"foreign": false
+},
+"https://www.vozpopuli.com/economia/los-electricistas-coinciden-la-nueva-normativa-va-a-obligar-a-cambiar-el-cuadro-electrico-de-muchas-viviendas.html": {
+"free": true,
+"summary": "Salvador Orellana explica que el borrador de reforma exigirá nuevas protecciones contra sobretensiones y que algunos cuadros antiguos podrían necesitar ampliarse o sustituirse por falta de espacio.",
+"foreign": false
+},
+"https://www.vozpopuli.com/economia/macroeconomia/la-riqueza-inmobiliaria-de-los-hogares-aumenta-a-ritmos-anuales-del-12.html": {
+"free": true,
+"summary": "El Banco de España la valora en 8,186 billones de euros, un 36% más que hace apenas tres años",
 "foreign": false
 },
 "https://www.vozpopuli.com/economia/una-hija-consigue-anular-los-tres-ultimos-testamentos-de-su-padre-de-86-anos-tras-demostrar-que-su-cuidadora-le-impedia-visitarlo-y-lo-manipulo-para-quedarse-con-toda-la-herencia.html": {
@@ -1445,9 +1538,14 @@
 "summary": "Conocemos el avión de esta ONG para presenciar un día de llegada de cayucos a Canarias",
 "foreign": false
 },
-"https://www.vozpopuli.com/espana/canarias/clavijo-advierte-a-madrid-y-bruselas-ante-un-2027-complicado-y-pide-perdon-por-la-lentitud-en-vivienda.html": {
+"https://www.vozpopuli.com/espana/canarias/moscu-calcula-un-2027-de-friccion-fronteriza-en-ceuta-melilla-y-crisis-migratoria-en-africa-occidental.html": {
 "free": true,
-"summary": "El balance económico de cierre de legislatura se apoya en un dato histórico: Canarias cuenta por primera vez con \"casi un millón de personas trabajando\" pese a la inflación derivada de la guerra de Oriente Medio.",
+"summary": "Advierte de nuevos \"intentos de infiltración masiva\" y como posible herramienta de Rabat para presionar \"a sus socios europeos\"",
+"foreign": false
+},
+"https://www.vozpopuli.com/espana/coronel-balas-un-mando-para-que-la-uco-no-se-pusiera-de-perfil-ante-la-corrupcion-de-sanchez.html": {
+"free": true,
+"summary": "El mando al frente de las principales investigaciones ha decidido continuar al frente de su equipo pese a su ascenso",
 "foreign": false
 },
 "https://www.vozpopuli.com/espana/desasosiego-en-ceuta-ante-el-comienzo-del-ano-mas-incierto-cientos-de-inmigrantes-escapan-al-control-de-las-autoridades.html": {
@@ -1460,14 +1558,14 @@
 "summary": "Entre abrazos y lágrimas de felicidad las primeras familias de 2027 celebran el mejor comienzo posible para el nuevo año",
 "foreign": false
 },
+"https://www.vozpopuli.com/espana/feijoo-relevara-a-la-cupula-imputada-de-la-guardia-civil-y-respaldara-con-medios-a-la-uco.html": {
+"free": true,
+"summary": "Retomar la \"normalidad\" en el instituto armado es una de las prioridades del futuro presidente en Interior",
+"foreign": false
+},
 "https://www.vozpopuli.com/espana/los-40-minutos-de-desesperacion-de-chicote-y-pedroche-tras-las-campanadas-no-me-lo-puedo-creer.html": {
 "free": true,
 "summary": "José Villa, que celebraba la Nochevieja en Euskadi, se llevó el premio tras responder \"ande o no ande\" y rectificar en directo.",
-"foreign": false
-},
-"https://www.vozpopuli.com/espana/madrid/ayuso-despide-el-ano-apelando-a-la-reconstruccion-nacional-tras-el-sanchismo-madrid-sera-fundamental.html": {
-"free": true,
-"summary": "\"Somos la España de siempre, con más ganas que nunca\", ha asegurado la presidenta madrileña en su mensaje navideño",
 "foreign": false
 },
 "https://www.vozpopuli.com/espana/politica/ano-i-despues-de-sanchez-feijoo-tiene-doce-semanas-para-cuadrar-su-reconstruccion-nacional.html": {
@@ -1480,14 +1578,14 @@
 "summary": "El Gobierno mantuvo las compras de material militar a empresas israelíes después del 7-O, pese a sus promesas de ruptura. Diez contratos sumaban 817 millones y algunos incluían tecnología estratégica.",
 "foreign": false
 },
-"https://www.vozpopuli.com/espana/politica/el-psoe-se-arriesga-a-perder-un-puesto-en-la-mesa-del-congreso-si-armengol-acaba-sucediendo-a-sanchez.html": {
+"https://www.vozpopuli.com/espana/politica/la-corrupcion-deja-una-larga-agenda-judicial-para-2027-las-causas-que-siguen-abiertas-y-las-sentencias-de-2026.html": {
 "free": true,
-"summary": "La mayoría parlamentaria de la derecha permitiría a PP y Vox alterar la composición del órgano de gobierno de la Cámara",
+"summary": "Koldo, Leire Díez, Plus Ultra, Montoro y Begoña Gómez afrontan un nuevo año de investigaciones y trámites judiciales, mientras Kitchen, Pujol y la trama eólica dejan algunas de las principales condenas del ejercicio",
 "foreign": false
 },
-"https://www.vozpopuli.com/espana/politica/el-rearme-de-sanchez-30000-millones-en-contratos-militares-en-2026-y-94000-millones-comprometidos.html": {
+"https://www.vozpopuli.com/espana/politica/oscar-lopez-y-diana-morant-piensan-en-renunciar-a-madrid-y-valencia-si-el-sanchismo-no-logra-adelantar-la-sucesion-a-primavera.html": {
 "free": true,
-"summary": "El Gobierno acelera las inversiones en armamento con autorizaciones millonarias, créditos extraordinarios y programas plurianuales, mientras mantiene su rechazo al objetivo del 5% de la OTAN",
+"summary": "El ministro en funciones maniobra para controlar el censo a través del ‘fontanero’ Alfred Boix, designado en diciembre senador territorial por la ejecutiva socialista valenciana",
 "foreign": false
 },
 "https://www.vozpopuli.com/espana/politica/pp-y-vox-abren-las-puertas-a-una-coalicion-de-derechas-tras-ocho-anos-de-sanchismo.html": {
@@ -1498,6 +1596,11 @@
 "https://www.vozpopuli.com/horoscopo/horoscopo-2027-que-le-espera-a-cada-signo-del-zodiaco.html": {
 "free": true,
 "summary": "Júpiter cambia de signo en julio, Saturno sigue en Aries y un eclipse total de Sol marca el 2 de agosto",
+"foreign": false
+},
+"https://www.vozpopuli.com/horoscopo/horoscopo-de-hoy-sabado-2-de-enero-virgo-y-capricornio-con-el-dia-de-cara-para-hacer-planes.html": {
+"free": true,
+"summary": "A Leo y Acuario les toca hacer equilibrios con las expectativas ajenas, y los Reyes empiezan a pedir una lista en condiciones.",
 "foreign": false
 },
 "https://www.vozpopuli.com/horoscopo/horoscopo-de-hoy-viernes-1-de-enero-virgo-capricornio-y-cancer-estrenan-el-ano-con-buen-pie.html": {
@@ -1520,6 +1623,11 @@
 "summary": "La opositora venezolana cree que \"hay fuerzas oscuras\" que quieren evitar la democratización de Venezuela",
 "foreign": false
 },
+"https://www.vozpopuli.com/internacional/cuba-recaba-apoyos-entre-los-enemigos-de-eeuu-mientras-rescata-a-raul-castro-como-lider-moral.html": {
+"free": true,
+"summary": "Irán, Corea del Norte y Bielorrusia cierran filas con Díaz-Canel, mientras Venezuela evita pronunciarse y el exmandatario de 95 años reaparece con un mensaje de resistencia",
+"foreign": false
+},
 "https://www.vozpopuli.com/internacional/cuba-reconoce-que-fabricaba-drones-defensivos-en-la-instalacion-atacada-por-eeuu.html": {
 "free": true,
 "summary": "Las autoridades cubanas abren a la prensa la empresa militar bombardeada para negar que los aparatos amenazaran a Washington",
@@ -1533,6 +1641,11 @@
 "https://www.vozpopuli.com/internacional/eeuu-e-israel-lanzan-un-nuevo-ataque-a-gran-escala-contra-iran.html": {
 "free": true,
 "summary": "El actual líder supremo llegó al poder después de que al inicio de la guerra otro bombardeo matara a su padre y predecesor, Ali Jamenei",
+"foreign": false
+},
+"https://www.vozpopuli.com/internacional/los-diez-nombres-que-marcaran-la-agenda-de-2027-de-feijoo-y-le-pen-a-hernandez-de-cos-y-aitana-bonmati.html": {
+"free": true,
+"summary": "Un nuevo ciclo político en España y Europa, la incertidumbre sobre Ucrania y Cuba, la revolución de la inteligencia artificial y un Mundial femenino decisivo sitúan a estos diez protagonistas en el centro de las noticias del próximo año",
 "foreign": false
 },
 "https://www.vozpopuli.com/internacional/trump-descarta-ataques-inminentes-contra-iran-pero-advierte-de-que-el-gobierno-irani-se-esta-portando-mal.html": {
@@ -1550,6 +1663,11 @@
 "summary": "Una veintena de capitales de provincia introduce cambios en el recibo de residuos, con subidas como la de San Sebastián y congelaciones en Ferrol y Ourense",
 "foreign": false
 },
+"https://www.vozpopuli.com/sociedad/que-santo-se-celebra-hoy-2-de-enero-consulta-el-santoral-del-dia-san-basilio-magno-san-gregorio-nacianceno-y-san-silvestre.html": {
+"free": true,
+"summary": "El santoral celebra hoy, 2 de enero, a San Basilio Magno, obispo de Cesarea del siglo IV, recordado por su defensa de la fe de Nicea, su atención a los pobres y su impulso al monacato comunitario. También se conmemora a San Gregorio Nacianceno.",
+"foreign": false
+},
 "https://www.vozpopuli.com/sociedad/santoral-de-hoy-1-de-enero-santa-maria-madre-de-dios-y-san-odilon-de-cluny.html": {
 "free": true,
 "summary": "Este 1 de enero se celebra a Santa María, Madre de Dios. Se la recuerda por ser la madre de Jesús de Nazaret y por el título que le reconoció el Concilio de Éfeso en el año 431.",
@@ -1565,9 +1683,9 @@
 "summary": "La inteligencia artificial permite preparar engaños con menos esfuerzo, adaptarlos a cada víctima y multiplicar los intentos. El riesgo afecta tanto a las grandes empresas como a una pequeña tienda o a cualquiera que reciba una llamada aparentemente familiar",
 "foreign": false
 },
-"https://www.vozpopuli.com/tribunales/leire-diez-la-pieza-de-ferraz-en-la-partida-para-salvar-a-sanchez.html": {
+"https://www.vozpopuli.com/tecnologia/de-la-inteligencia-artificial-a-la-superinteligencia-el-horizonte-que-dibujan-sus-creadores-para-2027.html": {
 "free": true,
-"summary": "La exmilitante socialista es uno de los personajes del año y arrancará el 2027 con un interrogatorio clave en la Audiencia Nacional",
+"summary": "Las principales compañías de inteligencia artificial centran ahora sus esfuerzos en construir agentes autónomos capaces de resolver tareas cotidianas y problemas complejos",
 "foreign": false
 }
 }
